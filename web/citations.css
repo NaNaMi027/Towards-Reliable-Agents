@@ -1,0 +1,12 @@
+/* 补充样式：原文引句、视觉核验摘要及设置按钮换行。 */
+/* 回答中的引句折叠区，保留引用的换行并突出来源关系。 */
+.citations{margin-top:12px;font-size:12px}
+.citations summary{color:#146451;cursor:pointer}
+.citations small{display:block;margin-top:12px;color:#687474;overflow-wrap:anywhere}
+.citations blockquote{margin:6px 0;padding:6px 12px;border-left:2px solid #b5c9c1;background:#f4f7f6;white-space:pre-wrap}
+.delete svg{width:14px;height:14px}
+
+/* 视觉状态与最终回答状态分别展示，便于区分核验阶段。 */
+.vision-result{padding:0 0 18px;margin-bottom:18px;border-bottom:1px solid #e1e5e8;font-size:12px}
+.vision-result p,.vision-result small{font-size:11px;color:#687474;line-height:1.7}
+.dialog-actions{flex-wrap:wrap}

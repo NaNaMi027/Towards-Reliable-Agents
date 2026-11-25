@@ -1,0 +1,122 @@
+/* 主样式：全局字体与控件 → 三栏工作区 → 消息与证据 → 弹窗 → 响应式布局。 */
+/* 统一字体、基础字号和色彩变量，各模块复用。 */
+:root{font-family:Inter,"Microsoft YaHei",system-ui,sans-serif;color:#222a2b;background:#f7f8fa;font-size:14px;letter-spacing:0;--line:#e1e5e8;--green:#146451;--muted:#788184}
+*{box-sizing:border-box}
+.failure-diagnostics{margin-top:18px;font-size:12px;max-width:100%}
+.failure-diagnostics summary{cursor:pointer;color:var(--muted)}
+.failure-diagnostics pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:360px;overflow:auto}
+body{margin:0}
+button,input,textarea{font:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:white;border-radius:6px;padding:8px 12px;color:inherit}
+button:hover{background:#f0f5f3}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #29846f;outline-offset:2px}
+header{height:84px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;background:#fff}
+.brand{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:650}
+.brandmark{background:var(--green);color:white;width:38px;height:42px;display:grid;place-items:center;font-family:Georgia,serif;font-size:29px;border-radius:4px}
+.brand small{display:block;font-size:9px;color:var(--muted);margin-top:6px;font-weight:500}
+.header-actions{display:flex;gap:16px;align-items:center}
+.tag{font-size:11px;padding:5px 8px;background:#edf3f1;border-radius:4px;color:var(--green)}
+/* 桌面为文档库、问答区、证据区三列；minmax 防止内容挤出边界。 */
+main{display:grid;grid-template-columns:255px minmax(340px,1fr) 350px;min-height:calc(100vh - 84px)}
+.library{padding:26px 18px;position:relative;border-right:1px solid var(--line);background:#f1f3f5;min-width:0}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:20px}
+h2{font-size:15px;margin:0;font-weight:600}
+.section-title>span{font-size:12px;color:var(--muted)}
+.upload{display:block;background:white;text-align:center;border:1px dashed #b5c1bf;padding:13px 8px;border-radius:6px;cursor:pointer;color:var(--green);margin-bottom:20px}
+.upload input{display:none}
+.doc{display:grid;grid-template-columns:18px minmax(0,1fr) 26px;align-items:start;gap:7px;padding:12px 6px;border-bottom:1px solid #dfe4e5}
+.doc input{margin:4px 0;accent-color:var(--green)}
+.doc-name{border:0;background:none;text-align:left;padding:0;font-size:12px;overflow-wrap:anywhere;line-height:1.6}
+.doc small{display:block;color:var(--muted);font-size:10px;margin-top:5px}
+.doc .delete{padding:0;width:26px;height:26px;background:transparent;border:none;color:#8b9398}
+.library-footer{margin-top:36px;color:var(--muted);font-size:11px}
+.dot{display:inline-block;width:6px;height:6px;background:#2b8b70;border-radius:50%;margin-right:5px}
+/* 问答区固定视口高度，内部消息滚动，输入框保留在底部。 */
+.conversation{padding:32px 34px 20px;background:white;display:flex;flex-direction:column;min-width:0;height:calc(100vh - 84px)}
+.workspace-heading{display:flex;justify-content:space-between;align-items:center}
+.eyebrow{font-size:9px;color:var(--muted)}
+h1{font-size:25px;margin:8px 0 0}
+.workspace-heading button{border:none;font-size:24px}
+.empty{margin:auto;text-align:center;color:var(--muted);padding:35px 0}
+.empty-symbol{font-family:Georgia,serif;color:#195f52;font-size:64px;font-weight:400}
+.empty-symbol span{color:#c87964}
+.empty h2{font-size:20px;color:#344542;margin-top:22px}
+.empty p{font-size:12px;margin-top:14px}
+#messages{overflow:auto;flex:1;display:flex;flex-direction:column;gap:22px;padding:30px 0;min-height:200px}
+/* 消息状态用边线区分；长文本允许换行。 */
+.message{line-height:1.8;overflow-wrap:anywhere;font-size:14px}
+.message.user{align-self:flex-end;background:#f0f3f4;padding:12px 16px;border-radius:6px;max-width:90%;white-space:pre-wrap}
+.message.answer{border-left:2px solid #2a7b65;padding-left:16px}
+.message.review,.message.clarify{border-left:2px solid #c28b40;padding-left:16px}
+.message .status{display:block;font-size:10px;color:var(--muted);margin-bottom:8px}
+.message p{white-space:pre-wrap;margin:0}
+.message .view-record{font-size:11px;margin-top:10px;padding:3px 7px}
+#ask-form{border:1px solid #bccac4;border-radius:8px;padding:14px;background:#fff}
+textarea{resize:vertical}
+#question{border:0;outline:0;width:100%;min-height:62px;max-height:200px;background:transparent;line-height:1.6}
+.composer-footer{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.composer-footer span{font-size:10px;color:var(--muted)}
+#send{background:var(--green);color:#fff;width:34px;height:34px;font-size:22px;padding:0;border:0}
+.bottom-note{text-align:center;font-size:10px;color:var(--muted);padding-top:12px}
+/* 证据栏独立滚动，原图按容器宽度等比缩放。 */
+.evidence{border-left:1px solid var(--line);padding:26px 20px;min-width:0;height:calc(100vh - 84px);overflow:auto}
+.section-title button{font-size:18px;padding:2px 7px}
+.tabs{display:flex;border-bottom:1px solid var(--line);margin-bottom:22px;gap:24px}
+.tabs button{border:0;background:none;border-radius:0;font-size:12px;color:var(--muted);padding:0 0 12px}
+.tabs .active{color:var(--green);border-bottom:2px solid var(--green)}
+.placeholder{font-size:12px;color:var(--muted);margin-top:34px}
+.source{border-bottom:1px solid var(--line);padding:0 0 20px;margin-bottom:20px}
+.source h3{font-size:12px;line-height:1.6;overflow-wrap:anywhere;margin:0 0 6px}
+.source .loc{color:var(--green);font-size:11px}
+.source pre{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:12px;line-height:1.7;max-height:190px;overflow:auto;background:#fff;padding:10px;border:1px solid var(--line);border-radius:4px}
+.source img{width:100%;height:auto;border:1px solid var(--line);margin-top:10px;background:#fff}
+.source a{font-size:11px;color:var(--green)}
+.risk{color:#9a6425;font-size:10px;overflow-wrap:anywhere;margin-top:7px}
+.trace-step{border-left:1px solid #bdcec7;padding:0 0 22px 16px}
+.trace-step strong{font-size:12px}
+.trace-step p{font-size:11px;line-height:1.7;color:var(--muted);overflow-wrap:anywhere}
+.trace-step small{float:right;color:var(--muted);font-size:9px}
+/* 弹窗限制宽高，窄屏内保留边距。 */
+dialog{border:1px solid var(--line);border-radius:8px;padding:26px;width:440px;max-width:calc(100vw - 28px);max-height:88vh}
+dialog::backdrop{background:#14242155}
+dialog label{display:block;font-size:12px;margin:18px 0}
+dialog input:not([type=checkbox]),dialog textarea{width:100%;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:4px}
+.switch-row{display:flex;justify-content:space-between;align-items:center}
+.switch-row input{accent-color:var(--green);width:18px;height:18px}
+.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:22px}
+.primary{background:var(--green);color:white}
+.settings-note{font-size:11px;line-height:1.7;color:var(--muted)}
+#test-status,#upload-status{font-size:11px;line-height:1.7;color:var(--green);overflow-wrap:anywhere}
+#inspector{width:850px}
+#inspector-body{max-height:65vh;overflow:auto}
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#293634;color:white;padding:12px 20px;border-radius:6px;max-width:90vw;z-index:10}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+[hidden]{display:none!important}
+/* 宽屏扩大侧栏与内容留白。 */
+@media(min-width:1500px){main{grid-template-columns:280px minmax(420px,1fr) 420px}
+.conversation{padding-left:60px;padding-right:60px}
+}
+/* 中等屏幕把证据区移到主内容下方。 */
+@media(max-width:1050px){main{grid-template-columns:210px minmax(0,1fr)}
+.evidence{grid-column:1/-1;height:auto;min-height:200px;border-top:1px solid var(--line)}
+.conversation{height:760px}
+}
+/* 手机按文档库、问答、证据纵向排列。 */
+@media(max-width:640px){header{padding:0 16px;height:74px}
+.brand{font-size:16px}
+.brand small{font-size:8px}
+.header-actions{gap:6px}
+.tag{display:none}
+main{display:flex;flex-direction:column}
+.library{padding:18px;border-right:0;border-bottom:1px solid var(--line)}
+.library .section-title{margin-bottom:12px}
+.upload{margin-bottom:10px;padding:10px}
+.library-footer{display:none}
+#documents{max-height:190px;overflow:auto}
+.conversation{height:680px;padding:24px 18px 18px}
+.evidence{padding:24px 18px}
+.empty h2{font-size:18px}
+.doc{padding:8px 4px}
+.empty-symbol{font-size:48px}
+}

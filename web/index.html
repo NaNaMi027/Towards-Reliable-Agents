@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>可靠文档助手 · Evidence Desk</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="citations.css"></head>
+<body>
+<!-- 顶部显示工作台名称、当前调用模式和设置入口。 -->
+<header><div class="brand"><span class="brandmark">E</span><div>可靠文档助手<small>EVIDENCE DESK / 研究工作台</small></div></div><div class="header-actions"><span id="mode-label" class="tag">离线检索</span><button id="settings-button">API 设置</button></div></header>
+<main>
+<!-- 左侧文档库：上传、多选、查看解析与删除；实际内容由 ui.js 生成。 -->
+<aside class="library"><div class="section-title"><h2>文档库</h2><span id="doc-count">0</span></div><label class="upload" id="upload-label"><span>＋ 导入文档</span><input type="file" id="files" accept=".pdf,.txt,.md,.csv,.docx,.xlsx" multiple></label><div id="upload-status" role="status"></div><div id="documents"></div><div class="library-footer"><span class="dot"></span> 本地工作空间</div></aside>
+<!-- 中间问答区：历史消息与问题表单，aria-live 用于辅助技术通知。 -->
+<section class="conversation"><div class="workspace-heading"><div><span class="eyebrow">DOCUMENT INTELLIGENCE</span><h1>文档问答</h1></div><button id="clear" title="清空当前对话" aria-label="清空当前对话">↺</button></div>
+<div id="messages" aria-live="polite"><div class="empty"><div class="empty-symbol">E<span>·</span></div><h2>每个答案，都有出处。</h2><p id="empty-label">尚未开始对话</p></div></div>
+<form id="ask-form"><label for="question" class="sr-only">问题</label><textarea id="question" placeholder="输入你的问题…" rows="3" required maxlength="4000"></textarea><div class="composer-footer"><span id="selection-count">已选择 0 份文档</span><button id="send" type="submit" title="发送问题" aria-label="发送问题">↑</button></div></form>
+<div class="bottom-note">回答依据所选文档 · 重要结论请核对原文</div></section>
+<!-- 右侧证据区：展示原文与执行记录；下载按钮导出当前结果。 -->
+<aside class="evidence"><div class="section-title"><h2>证据与执行记录</h2><button id="export" title="导出本次记录" aria-label="导出本次记录" disabled>↓</button></div><div class="tabs"><button class="active" data-tab="sources">原文证据</button><button data-tab="trace">执行记录</button></div><div id="sources" class="tab-content"><p class="placeholder">等待检索结果</p></div><div id="trace" class="tab-content" hidden></div></aside>
+</main>
+<!-- 模型设置弹窗：输入只保留在内存，点击应用后用于后续提问。 -->
+<dialog id="settings"><form id="settings-form">
+<div class="section-title"><h2>模型连接</h2><button type="button" id="close-settings" aria-label="关闭">×</button></div>
+<label class="switch-row">调用大模型<input id="live" type="checkbox"></label>
+<label>API Base URL<input id="base-url" type="url" value="https://api.deepseek.com" required></label>
+<label>模型名称<input id="model" value="deepseek-flash" placeholder="填写服务商提供的模型 ID"></label>
+<label>API Key<input id="api-key" type="password" autocomplete="off" placeholder="仅在当前页面内存中保留"></label>
+<label class="switch-row">PDF 原页视觉核验<input id="vision-enabled" type="checkbox" checked></label>
+<label>视觉模型名称（可选）<input id="vision-model" placeholder="留空沿用上方模型，同一 API 地址与密钥"></label>
+<label>业务范围（可选）<textarea id="scope" rows="2" placeholder="例如：公司产品售后与保修政策"></textarea></label>
+<p class="settings-note">在线调用会发送问题与文档片段；视觉核验还会发送引用的 PDF 页面图像，并增加调用费用。</p>
+<div id="test-status" role="status"></div><div class="dialog-actions"><button type="button" id="test-model">测试连接</button><button type="button" id="test-vision">测试图片读取</button><button type="submit" class="primary">应用</button></div>
+</form></dialog>
+<!-- 解析检查弹窗：显示后端保存的片段及风险，不在此重新解析文档。 -->
+<dialog id="inspector"><div class="section-title"><h2 id="inspector-title">文档解析</h2><button id="close-inspector" aria-label="关闭">×</button></div><div id="inspector-body"></div></dialog>
+<!-- 先加载第三方 Lucide 图标库，再加载本项目交互逻辑。 -->
+<div id="toast" role="alert" hidden></div><script src="lucide.min.js"></script><script src="ui.js"></script>
+</body></html>

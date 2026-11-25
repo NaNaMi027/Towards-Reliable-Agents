@@ -1,0 +1,2 @@
+# The evaluation fixture refers to the exact bytes of this document.
+examples/warranty.txt -text

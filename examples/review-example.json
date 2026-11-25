@@ -1,0 +1,22 @@
+[
+  {
+    "id": "warranty-direct",
+    "document_sha256": "ae0b7526f367dbeb5d50107589dade2d66dc51456dc16b0f40629dbc2df83857",
+    "source_location": "段落 2",
+    "category": "direct",
+    "question": "星河相机的保修期是多久？",
+    "expected_status": "answer",
+    "expected_quotes": ["星河相机的保修期为购买之日起24个月。"],
+    "reviewed": true
+  },
+  {
+    "id": "warranty-missing",
+    "document_sha256": "ae0b7526f367dbeb5d50107589dade2d66dc51456dc16b0f40629dbc2df83857",
+    "source_location": "全文",
+    "category": "unanswerable",
+    "question": "星河相机的维修网点地址是什么？",
+    "expected_status": "not_found",
+    "expected_quotes": [],
+    "reviewed": true
+  }
+]

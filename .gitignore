@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+artifacts/
+.env
+node_modules/
+pytest-of-*/
+
+.env.*
+*.log
+*.py[cod]
+answer-record*.json

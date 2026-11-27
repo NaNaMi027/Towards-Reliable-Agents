@@ -45,7 +45,7 @@ def main():
     parser.add_argument("--pdf-dir", type=Path, help="Directory containing both original PDFs")
     parser.add_argument("--model", default="deepseek-flash")
     args = parser.parse_args()
-    folder = args.pdf_dir or next((p for p in [ROOT / "data", ROOT.parent / "01-原始材料"]
+    folder = args.pdf_dir or next((p for p in [ROOT / "benchmarks" / "pdfs", ROOT / "data", ROOT.parent / "01-原始材料"]
                                   if all((p / name).is_file() for name, _ in PDFS.values())), ROOT / "data")
     for name, digest in PDFS.values():
         path = folder / name

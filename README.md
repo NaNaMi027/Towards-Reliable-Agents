@@ -58,7 +58,7 @@ After completing the Windows setup above, run this command from the repository r
 .\.venv\Scripts\python.exe direct_80.py
 ```
 
-The script prompts for a DeepSeek API key or reads `DEEPSEEK_API_KEY`. The terminal hides the key as you type or paste it, so paste it once and press Enter even if the prompt looks blank. Supply the two original PDFs, `20231101-guide.pdf` and `bea.pdf`, under `data/` or pass their directory with `--pdf-dir`. The script also recognises the original course workspace. It checks both file hashes before uploading them.
+The script prompts for a DeepSeek API key or reads `DEEPSEEK_API_KEY`. The terminal hides the key as you type or paste it, so paste it once and press Enter even if the prompt looks blank. The script reads the bundled [HSBC tariff guide](benchmarks/pdfs/20231101-guide.pdf) and [Bank of East Asia tariff](benchmarks/pdfs/bea.pdf) by default. To use another copy of the same documents, pass its directory with `--pdf-dir`. It checks both file hashes before uploading them.
 
 Each run uploads both PDFs to DeepSeek and makes 80 paid chat requests, 40 per bank, with up to four requests in parallel. Each question starts a fresh conversation with its PDF attached. The script uses the original English questions and prompt. It bypasses the assistant's retrieval and verification steps. To use a different file-capable model, pass `--model MODEL_ID`.
 

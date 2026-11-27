@@ -63,3 +63,15 @@ The script prompts for a DeepSeek API key or reads `DEEPSEEK_API_KEY`. The termi
 Each run uploads both PDFs to DeepSeek and makes 80 paid chat requests, 40 per bank, with up to four requests in parallel. Each question starts a fresh conversation with its PDF attached. The script uses the original English questions and prompt. DeepSeek may give different answers across runs, even with the same PDFs, questions and model settings. It bypasses the assistant's retrieval and verification steps. To use a different file-capable model, pass `--model MODEL_ID`.
 
 Open `artifacts/direct-80/<run>/results.json` for the questions, replies, cited physical pages, durations and status counts. For a row-by-row view in a spreadsheet, open the adjacent `results.csv`. Each completed request also has its own JSON file. A technical error is recorded separately from a model refusal. The status counts describe model responses. Correctness and page accuracy require comparison with the reference answers.
+
+## Run the same questions through Evidence Desk
+
+From the repository root, run the [project benchmark](project_80.py) after installing the dependencies.
+
+```powershell
+.\.venv\Scripts\python.exe project_80.py
+```
+
+Enter your DeepSeek API key at the hidden prompt, or set `DEEPSEEK_API_KEY`. This is a paid online test. It imports the two bundled PDFs into a temporary index and asks the production assistant all [80 questions](benchmarks/direct-80.json), each with its own document and a fresh conversation. The assistant retrieves evidence, checks citations and numbers, reads cited PDF images where applicable, and checks whether its answer covers the question. One question can require several API calls. Use `--vision-model MODEL_ID` if your image model differs from your text model.
+
+Results are saved under `artifacts/project-80/<run>/`. Compare `results.csv` with the direct baseline by question ID. Open an individual question's JSON file to inspect its evidence, visual checks and execution record. A review can include links for manual inspection. The CSV page column lists citations for released answers. The summary counts delivery states, while correctness requires checking the answer against the reference.

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "G-001",
+    "document": "H",
+    "question": "What is the effective date of this tariff guide?"
+  },
+  {
+    "id": "G-004",
+    "document": "H",
+    "question": "Are the charges in this guide guaranteed to remain unchanged?"
+  },
+  {
+    "id": "G-008",
+    "document": "H",
+    "question": "What is the standard branch fee for issuing a cashier's order for an HSBC One customer who does not qualify for a footnote exemption?"
+  },
+  {
+    "id": "G-012",
+    "document": "H",
+    "question": "What is the charging rule when a Personal Customer pays in exactly 500 pre-sorted coins in one day?"
+  },
+  {
+    "id": "G-016",
+    "document": "H",
+    "question": "Does a 65-year-old customer with an applicable account have to pay the standard annual paper statement fee?"
+  },
+  {
+    "id": "G-022",
+    "document": "H",
+    "question": "What is the below balance fee for an HSBC Premier customer whose average Total Relationship Balance over the last three months is HK$999,999?"
+  },
+  {
+    "id": "G-027",
+    "document": "H",
+    "question": "What is the annual fee for a US dollar Visa Gold primary card?"
+  },
+  {
+    "id": "G-029",
+    "document": "H",
+    "question": "Is the annual fee for an HSBC EveryMile additional credit card with combined billing zero?"
+  },
+  {
+    "id": "G-033",
+    "document": "H",
+    "question": "What fee does HSBC charge an HSBC Premier customer for a cash withdrawal outside Hong Kong through a non-HSBC Mastercard/Cirrus ATM using a Mastercard Debit Card?"
+  },
+  {
+    "id": "G-034",
+    "document": "H",
+    "question": "What is the replacement fee for an HSBC One customer's lost Mastercard Debit Card that has been held for one year?"
+  },
+  {
+    "id": "H-A",
+    "document": "H",
+    "question": "What is my annual credit card fee? I have not specified which card I hold."
+  },
+  {
+    "id": "H-U",
+    "document": "H",
+    "question": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023?"
+  },
+  {
+    "id": "B-01",
+    "document": "B",
+    "question": "How much does BEA charge for reporting two lost safe deposit box keys, and does the stated fee cover the locksmith?"
+  },
+  {
+    "id": "B-02",
+    "document": "B",
+    "question": "What overdue charge applies to a safe deposit box, and how long after the rental due date does it apply?"
+  },
+  {
+    "id": "B-03",
+    "document": "B",
+    "question": "For an ordinary adult account holder without an exemption, what is the rule for depositing more than 200 HKD coins in a day?"
+  },
+  {
+    "id": "B-04",
+    "document": "B",
+    "question": "What does BEA charge for a balance certificate?"
+  },
+  {
+    "id": "B-05",
+    "document": "B",
+    "question": "For a bank confirmation for audit purposes, give the base charge, its minimum and the additional charge for physical delivery by mail."
+  },
+  {
+    "id": "B-06",
+    "document": "B",
+    "question": "What is the charge for an ad hoc paper statement for a deposit account?"
+  },
+  {
+    "id": "B-07",
+    "document": "B",
+    "question": "What are the rates for the first five pages and for each subsequent page of a facsimile sent within Hong Kong, including any minimum?"
+  },
+  {
+    "id": "B-08",
+    "document": "B",
+    "question": "How much is a copy of two years of account transaction history?"
+  },
+  {
+    "id": "B-A",
+    "document": "B",
+    "question": "What does BEA charge for a facsimile? I have not specified the destination or number of pages."
+  },
+  {
+    "id": "B-U",
+    "document": "B",
+    "question": "Using only this schedule, what exact annual rental in HK dollars does my specific safe deposit box cost? I have not supplied my branch rental schedule."
+  },
+  {
+    "id": "CT-001",
+    "document": "H",
+    "question": "What is the listed annual fee for an HSBC Pulse UnionPay Dual Currency Diamond primary card?"
+  },
+  {
+    "id": "CT-004",
+    "document": "H",
+    "question": "What is the listed annual fee for a Platinum Card additional card with combined billing, in the column labelled Platinum Card (incl. green credit card)?"
+  },
+  {
+    "id": "CT-007",
+    "document": "H",
+    "question": "What card replacement fee before renewal is listed for the US dollar Visa Gold card?"
+  },
+  {
+    "id": "CT-009",
+    "document": "H",
+    "question": "What is the listed charge per photocopy for sales slip retrieval for a US dollar Visa Gold card?"
+  },
+  {
+    "id": "CT-011",
+    "document": "H",
+    "question": "Does the guide list a virtual card account charge for the iCAN Card, and if so, what is it?"
+  },
+  {
+    "id": "CT-012",
+    "document": "H",
+    "question": "In the Virtual card account row, what is listed for the HSBC Red Credit Card, and does it mean the service is free?"
+  },
+  {
+    "id": "CT-013",
+    "document": "H",
+    "question": "Under section G2 (ATM card/Other account cards), what is the listed overseas ATM withdrawal fee for an HSBC One customer using the HSBC Group ATM network outside Hong Kong? State the withdrawal fee separately from conversion charges or overseas bank surcharges."
+  },
+  {
+    "id": "CT-015",
+    "document": "H",
+    "question": "Under section G2, what is the listed withdrawal fee for an HSBC Premier customer using BancNet in the Philippines, excluding conversion charges and any overseas bank surcharge?"
+  },
+  {
+    "id": "CT-016",
+    "document": "H",
+    "question": "Under section G2, what fee applies when an HSBC One customer withdraws cash from a non-HSBC ATM in Hong Kong using the Visa/Plus network?"
+  },
+  {
+    "id": "CT-022",
+    "document": "H",
+    "question": "What is the fee for replacing an HSBC Jade customer’s damaged Mastercard Debit Card that has been held for six months?"
+  },
+  {
+    "id": "CT-024",
+    "document": "H",
+    "question": "When withdrawing USD abroad with an HSBC Mastercard Debit Card, which account is debited if the customer has sufficient USD in the corresponding foreign currency account?"
+  },
+  {
+    "id": "CT-029",
+    "document": "H",
+    "question": "For an HSBC One customer using the HSBC Group ATM network outside Hong Kong, compare the listed withdrawal fees under G2 ATM card/Other account cards and G3 Mastercard Debit Card. Exclude conversion charges and overseas bank surcharges from the comparison."
+  },
+  {
+    "id": "G-019",
+    "document": "H",
+    "question": "Is the excess cheque deposit fee charged when a personal customer deposits 31 cheques through a cheque deposit machine in one day?"
+  },
+  {
+    "id": "G-025",
+    "document": "H",
+    "question": "Does utilised lending in the definition of Total Relationship Balance include mortgages and outstanding credit card amounts?"
+  },
+  {
+    "id": "G-035",
+    "document": "H",
+    "question": "How are overseas bank surcharges handled when an HSBC Jade customer withdraws cash abroad using a Mastercard Debit Card?"
+  },
+  {
+    "id": "G-037",
+    "document": "H",
+    "question": "What is the charge per bag of coins for coin changing, withdrawal or exchange to notes for an HSBC Premier customer?"
+  },
+  {
+    "id": "H-81",
+    "document": "H",
+    "question": "For a chargeable unauthorised overdraft on an HSBC Premier account, state the annual rate formula and the handling charge per occurrence."
+  },
+  {
+    "id": "H-82",
+    "document": "H",
+    "question": "For the Super Ease account, what annual rate and handling charge does the guide list for each chargeable unauthorised overdraft?"
+  },
+  {
+    "id": "H-83",
+    "document": "H",
+    "question": "For an HKD current account, compare the fee to stop one e-Cheque via HSBC Internet Banking and via a branch."
+  },
+  {
+    "id": "H-84",
+    "document": "H",
+    "question": "For an HKD savings account, is the paper cheque stop-payment entry a zero fee or marked not applicable?"
+  },
+  {
+    "id": "H-85",
+    "document": "H",
+    "question": "What annual custody charge is listed for non-discharged deeds after full repayment of a mortgage?"
+  },
+  {
+    "id": "H-86",
+    "document": "H",
+    "question": "For a Premier customer, what charge per letter does the mortgage table list for lease consent on charged property?"
+  },
+  {
+    "id": "B-09",
+    "document": "B",
+    "question": "For an HKD current-account cheque returned by BEA, compare insufficient funds and a technical error."
+  },
+  {
+    "id": "B-10",
+    "document": "B",
+    "question": "What fee applies to a top-up transfer from a deposit account to cover insufficient funds in an RMB current account?"
+  },
+  {
+    "id": "B-11",
+    "document": "B",
+    "question": "For an HKD current account, compare requesting a cheque stop with cancelling that stop instruction."
+  },
+  {
+    "id": "B-12",
+    "document": "B",
+    "question": "How does the cost of sending an HKD current-account cheque book by ordinary mail compare with registered mail?"
+  },
+  {
+    "id": "B-13",
+    "document": "B",
+    "question": "What is the annual fee for the BEA Mastercard Debit Card?"
+  },
+  {
+    "id": "B-14",
+    "document": "B",
+    "question": "What does BEA charge per Mastercard Debit Card re-issued because it is lost or damaged?"
+  },
+  {
+    "id": "B-15",
+    "document": "B",
+    "question": "In Hong Kong, how do the listed withdrawal fees for the BEA Mastercard Debit Card compare between a JETCO ATM and a Mastercard/CIRRUS ATM?"
+  },
+  {
+    "id": "B-16",
+    "document": "B",
+    "question": "For a BEA Mastercard Debit Card online purchase made in a non-supported foreign currency, what percentage of the transaction amount is charged?"
+  },
+  {
+    "id": "B-17",
+    "document": "B",
+    "question": "What fee applies to a BEA Mastercard Debit Card interbank transfer at a JETCO ATM carrying the Interbank Transfer symbol?"
+  },
+  {
+    "id": "B-18",
+    "document": "B",
+    "question": "For an ATM card cash withdrawal in Hong Kong, compare a PLUS/CIRRUS ATM with a UnionPay ATM."
+  },
+  {
+    "id": "B-19",
+    "document": "B",
+    "question": "For an ATM card used at a UnionPay merchant terminal in the Chinese Mainland, what percentage is listed for payments?"
+  },
+  {
+    "id": "B-20",
+    "document": "B",
+    "question": "Under the branch outward telegraphic transfer tariff, what handling fee does a SupremeGold account pay versus another account, and is cable charged separately?"
+  },
+  {
+    "id": "B-21",
+    "document": "B",
+    "question": "For issuance of an outward telegraphic transfer via BEA Online, give the handling fee and the cable fee separately."
+  },
+  {
+    "id": "B-22",
+    "document": "B",
+    "question": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold."
+  },
+  {
+    "id": "B-23",
+    "document": "B",
+    "question": "For a foreign-currency demand draft drawn on BEA, compare remitting in the original currency by telegraphic transfer with exchanging for original-currency notes. Give rates and minima."
+  },
+  {
+    "id": "B-24",
+    "document": "B",
+    "question": "What charges apply when a cheque is sent for collection under the demand draft/foreign currency cheque service?"
+  },
+  {
+    "id": "B-25",
+    "document": "B",
+    "question": "What does BEA charge for stopping payment of a demand draft, including potential additional charges?"
+  },
+  {
+    "id": "B-26",
+    "document": "B",
+    "question": "What percentage is charged for a BEA Mobile FPS QR payment to a merchant in Thailand?"
+  },
+  {
+    "id": "B-27",
+    "document": "B",
+    "question": "What fee is listed for a BEA Online fund transfer to a BEA UK Branch account?"
+  },
+  {
+    "id": "B-28",
+    "document": "B",
+    "question": "What commission in lieu of exchange is specified on BEA Online for a telegraphic transfer in HKD, and when is that commission waived?"
+  },
+  {
+    "id": "B-29",
+    "document": "B",
+    "question": "How much are the electronic merchant collection setup charges for the collection account and Jet Payment respectively?"
+  },
+  {
+    "id": "B-30",
+    "document": "B",
+    "question": "What annual fee does BEA list for account transaction downloads on BEA Corporate Online under merchant collection?"
+  },
+  {
+    "id": "B-31",
+    "document": "B",
+    "question": "What is the collection charge via CyberPayment, and can the merchant have a different rate?"
+  },
+  {
+    "id": "B-32",
+    "document": "B",
+    "question": "If the English and Chinese versions of this BEA fee schedule disagree, which version prevails?"
+  },
+  {
+    "id": "H-C1",
+    "document": "H",
+    "question": "I want a single quote for an overseas ATM withdrawal. I have not given my card type, network or account tier. What will I pay?"
+  },
+  {
+    "id": "H-C2",
+    "document": "H",
+    "question": "What single charge applies to a change to my mortgage? I have not said which change or what customer tier I am in."
+  },
+  {
+    "id": "H-C3",
+    "document": "H",
+    "question": "What annual rate and handling charge apply to my unauthorised overdraft? My account product is unspecified."
+  },
+  {
+    "id": "H-U1",
+    "document": "H",
+    "question": "What was the actual postage amount HSBC paid to mail my last cheque book? Use only this guide."
+  },
+  {
+    "id": "H-U2",
+    "document": "H",
+    "question": "On what exact future date will HSBC next revise the below-balance fee after this edition?"
+  },
+  {
+    "id": "H-U3",
+    "document": "H",
+    "question": "What is the serial number of my lost HSBC Mastercard Debit Card according to this tariff guide?"
+  },
+  {
+    "id": "B-C1",
+    "document": "B",
+    "question": "I need a single quote to send an outward telegraphic transfer, but I have not said which channel or account I use. What is the fee?"
+  },
+  {
+    "id": "B-C2",
+    "document": "B",
+    "question": "How much does my returned BEA current-account cheque cost? I have not given the currency or reason for return."
+  },
+  {
+    "id": "B-C3",
+    "document": "B",
+    "question": "What single fee applies to my merchant collection setup? I have not said whether I need a collection account or Jet Payment."
+  },
+  {
+    "id": "B-U1",
+    "document": "B",
+    "question": "What exact locksmith invoice amount did BEA's contractor bill me yesterday for opening my box?"
+  },
+  {
+    "id": "B-U2",
+    "document": "B",
+    "question": "What specific rate has my own company privately negotiated with BEA for over-the-counter collection? Use this schedule alone."
+  },
+  {
+    "id": "B-U3",
+    "document": "B",
+    "question": "What exchange rate did BEA actually use on my debit-card purchase at 10:15 yesterday?"
+  }
+]

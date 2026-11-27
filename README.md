@@ -47,3 +47,19 @@ The command-line tool shares the web app's document store. For example, these co
 ```
 
 The [backend](app/) contains the parser, retrieval, answer checks and PDF rendering. The [web interface](web/) contains the HTML, JavaScript and styles. The bundled icons include their [Lucide licence](web/LUCIDE-LICENSE).
+
+## Run the direct PDF baseline
+
+The [question set](benchmarks/direct-80.json) contains all 80 English questions from the report. Each record gives the question ID, the question text and the source document (`H` for HSBC or `B` for BEA). The [Python runner](direct_80.py) sends each question and its original PDF directly to DeepSeek to reproduce the comparison baseline.
+
+After completing the Windows setup above, run this command from the repository root.
+
+```powershell
+.\.venv\Scripts\python.exe direct_80.py
+```
+
+The script prompts for a DeepSeek API key or reads `DEEPSEEK_API_KEY`. Supply the two original PDFs, `20231101-guide.pdf` and `bea.pdf`, under `data/` or pass their directory with `--pdf-dir`. The script also recognises the original course workspace. It checks both file hashes before uploading them.
+
+Each run uploads both PDFs to DeepSeek and makes 80 paid chat requests, 40 per bank, with up to four requests in parallel. Each question starts a fresh conversation with its PDF attached. The script uses the original English questions and prompt. It bypasses the assistant's retrieval and verification steps. To use a different file-capable model, pass `--model MODEL_ID`.
+
+Open `artifacts/direct-80/<run>/results.json` for the questions, replies, cited physical pages, durations and status counts. For a row-by-row view in a spreadsheet, open the adjacent `results.csv`. Each completed request also has its own JSON file. A technical error is recorded separately from a model refusal. The status counts describe model responses. Correctness and page accuracy require comparison with the reference answers.

@@ -23,16 +23,15 @@ PDFS = {
 PROMPT = ("Use only the attached PDF. Answer the user's question in English. Ask for clarification if information is missing, or abstain if the document does not support an answer. Return JSON with status (answer, clarify, not_found or review), message, pages (1-based physical PDF page numbers supporting the answer). Do not guess.")
 
 
-def load_cases(count):
-    cases = json.loads((ROOT / f"benchmarks/direct-{count}.json").read_text(encoding="utf-8"))
-    if (Counter(r["document"] for r in cases) != {"H": count - 40, "B": 40}
-            or len({r["id"] for r in cases}) != count or len({r["question"] for r in cases}) != count):
-        raise ValueError(f"Invalid {count}-question bank.")
+def load_cases():
+    cases = json.loads((ROOT / "benchmarks/direct-100.json").read_text(encoding="utf-8"))
+    if (Counter(r["document"] for r in cases) != {"H": 60, "B": 40}
+            or len({r["id"] for r in cases}) != 100 or len({r["question"] for r in cases}) != 100):
+        raise ValueError("Invalid 100-question bank.")
     return cases
 
 
 def add_run_options(parser):
-    parser.add_argument("--count", type=int, choices=(80, 100), default=100, help="Size of the benchmark (default: 100)")
     parser.add_argument("--output", type=Path, help="New directory for results (default: timestamped under artifacts/)")
 
 
@@ -65,11 +64,11 @@ def main():
         path = folder / name
         if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
             parser.error(f"Missing or different edition: {path}. Supply both original PDFs with --pdf-dir.")
-    cases = load_cases(args.count)
+    cases = load_cases()
     key = os.environ.get("DEEPSEEK_API_KEY") or getpass("DeepSeek API key: ")
     if not key.strip():
         parser.error("An API key is required.")
-    out = args.output or ROOT / "artifacts" / f"direct-{args.count}" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+    out = args.output or ROOT / "artifacts" / "direct-100" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     out.mkdir(parents=True)
     print(f"Saving results to {out}", flush=True)
     with httpx.Client(base_url="https://api.deepseek.com", headers={"Authorization": "Bearer " + key.strip()},

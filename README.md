@@ -76,10 +76,10 @@ Run the scripts in PowerShell from the repository root after installing the depe
 .\.venv\Scripts\python.exe project_100.py
 ```
 
-Enter the DeepSeek API key at the hidden prompt and press Enter, or set `DEEPSEEK_API_KEY`. This is a paid online benchmark. A single project question can make several API calls. The scripts use the bundled PDFs under `benchmarks/pdfs` and validate both file hashes. `--count 80` selects the [original set](benchmarks/direct-80.json), and `--output` sets a new results directory. On the direct runner, `--pdf-dir` selects a directory with the same PDF editions. On the project runner, `--vision-model` selects a separate image-capable model.
+Enter the DeepSeek API key at the hidden prompt and press Enter, or set `DEEPSEEK_API_KEY`. This is a paid online benchmark. A single project question can make several API calls. The scripts use the bundled PDFs under `benchmarks/pdfs` and validate both file hashes. `--output` sets a new results directory. On the direct runner, `--pdf-dir` selects a directory with the same PDF editions. On the project runner, `--vision-model` selects a separate image-capable model.
 
-Each run saves `results.json`, `results.csv` and one JSON record per question. Compare the outputs by question ID against the [reference answers and physical page numbers](benchmarks/reference-100.csv). The [Chinese evaluation report](benchmarks/run-100/report.md) links the paired scores and per-question records.
+Each run saves `results.json`, `results.csv` and one JSON record per question. Compare the outputs by question ID against the [reference answers and physical page numbers](benchmarks/reference-100.csv). The [paired scores](benchmarks/run-100/comparison-100.csv) follow the final report.
 
 ## Final report
 
-[English report (PDF)](report/Report.pdf) and [LaTeX source](report/main.tex). The paper applies its unified scoring rubric to the 100 paired questions. The benchmark development notes retain their original scoring.
+[English report (PDF)](report/Report.pdf) and [LaTeX source](report/main.tex). The paper applies its unified scoring rubric to the 100 paired questions.

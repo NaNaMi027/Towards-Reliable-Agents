@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument("output", type=Path)
 parser.add_argument("--baseline", type=Path, help="Directory containing an original app/ snapshot")
-parser.add_argument("--remaining", action="store_true", help="Run the remaining 54 single-turn questions from the 80-question bank")
+parser.add_argument("--remaining", action="store_true", help="Run the remaining 74 single-turn questions from the 100-question bank")
 parser.add_argument("--holdout", action="store_true", help="Run 16 additional independent single-turn questions")
 parser.add_argument("--dialogs", action="store_true", help="Only the four conversation scenarios")
 parser.add_argument("--cases", nargs="+", metavar="ID", help="Run specified single-turn IDs from the question bank")
@@ -24,7 +24,7 @@ from app.qa import answer
 from app.store import Store
 from app.vision import PdfImages
 
-suite = json.loads((ROOT / "benchmarks/direct-80.json").read_text(encoding="utf8"))
+suite = json.loads((ROOT / "benchmarks/direct-100.json").read_text(encoding="utf8"))
 scenarios = {
     "fax": ("B", ["What do you charge for a facsimile? I have not specified the destination or length.",
                    "Within Hong Kong. Give me the first five pages' rate, the minimum and the subsequent rate."]),
@@ -46,7 +46,7 @@ if args.holdout or args.remaining:
     if args.remaining:
         ids = {c["id"] for c in suite} - ids - set(scenarios)
     scenarios = {c["id"]: (c["document"], [c["question"]]) for c in suite if c["id"] in ids}
-    assert len(scenarios) == (54 if args.remaining else 16)
+    assert len(scenarios) == (74 if args.remaining else 16)
 
 if args.cases:
     if args.dialogs or args.holdout or args.remaining:

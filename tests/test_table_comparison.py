@@ -4,8 +4,8 @@ from app.vision import targets_for
 from direct_100 import load_cases
 
 
-def test_original_questions_survive_expansion():
-    assert load_cases(100)[:80] == load_cases(80)
+def test_current_question_bank():
+    assert len(load_cases()) == 100
 
 
 def test_symbol_note_belongs_to_one_subitem_and_page():

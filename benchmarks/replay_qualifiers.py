@@ -21,7 +21,7 @@ def replay(record):
 
 if __name__ == '__main__':
     runs = ROOT / 'benchmarks/context-run'
-    labels = list(csv.DictReader((runs / 'paired-80.csv').open(encoding='utf-8-sig')))
+    labels = list(csv.DictReader((runs / 'replay-input-labels.csv').open(encoding='utf-8-sig')))
     records = {f.stem: f for folder in ('assessment-core', 'assessment-additional', 'assessment-remaining')
                for f in (runs / folder).glob('*.json')}
     fields = ['id', 'before_grade', 'before_status', 'after_status', 'reason', 'detail']

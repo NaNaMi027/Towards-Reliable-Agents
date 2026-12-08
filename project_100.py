@@ -23,13 +23,13 @@ def main():
     parser.add_argument("--vision-model", help="Image-capable model on the same endpoint (defaults to --model)")
     add_run_options(parser)
     args = parser.parse_args()
-    cases = load_cases(args.count)
+    cases = load_cases()
     key = os.getenv("DEEPSEEK_API_KEY") or getpass("DeepSeek API key (input is hidden): ")
     if not key.strip():
         parser.error("An API key is required.")
     config = ModelConfig(api_key=key.strip(), model=args.model, vision_enabled=True,
                          vision_model=args.vision_model or args.model, timeout=120)
-    out = args.output or ROOT / "artifacts" / f"project-{args.count}" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+    out = args.output or ROOT / "artifacts" / "project-100" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     out.mkdir(parents=True)
     print(f"Saving results to {out}", flush=True)
     with TemporaryDirectory(dir=out) as temp:

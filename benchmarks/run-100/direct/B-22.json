@@ -1,0 +1,27 @@
+{
+  "id": "B-22",
+  "document": "B",
+  "question": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"For local outward remittance via BEA Corporate Online in RMB: below CNY1,000,000 per transaction the charge is Nil, while at exactly CNY1,000,000 or above (equal to or over CNY1,000,000 per transaction) the charge is CNY30.\", \"pages\": [13]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11130,
+    "completion_tokens": 74,
+    "total_tokens": 11204,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 250
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For local outward remittance via BEA Corporate Online in RMB: below CNY1,000,000 per transaction the charge is Nil, while at exactly CNY1,000,000 or above (equal to or over CNY1,000,000 per transaction) the charge is CNY30.",
+    "pages": [
+      13
+    ]
+  },
+  "seconds": 0.72
+}

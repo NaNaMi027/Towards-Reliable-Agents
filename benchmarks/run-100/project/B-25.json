@@ -1,0 +1,236 @@
+{
+  "id": "B-25",
+  "document": "B",
+  "question": "What does BEA charge for stopping payment of a demand draft, including potential additional charges?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "BEA charges HK$300 for stopping payment of a demand draft.\n\nIn addition to the HK$300 fee, a cable charge and correspondent bank charges (if any) may apply.",
+    "evidence": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-375",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "6. Stop payment of demand draft \nHK$300 plus cable charge and \ncorrespondent bank charges (if any)",
+        "location": "PDF 第 14 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 14,
+        "bbox": [
+          93.64800262451172,
+          306.531982421875,
+          477.33880615234375,
+          328.0360107421875
+        ],
+        "score": 38.5984
+      }
+    ],
+    "claims": [
+      {
+        "text": "BEA charges HK$300 for stopping payment of a demand draft.",
+        "citations": [
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-375",
+            "quote": "6. Stop payment of demand draft \nHK$300 plus cable charge and \ncorrespondent bank charges (if any)"
+          }
+        ]
+      },
+      {
+        "text": "In addition to the HK$300 fee, a cable charge and correspondent bank charges (if any) may apply.",
+        "citations": [
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-375",
+            "quote": "6. Stop payment of demand draft \nHK$300 plus cable charge and \ncorrespondent bank charges (if any)"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What does BEA charge for stopping payment of a demand draft, including potential additional charges? BEA stop payment demand draft charges additional fees",
+        "ms": 1281
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，12646 字符",
+        "ms": 1281
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2453
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2453
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2453
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 4688
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5172
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5172
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p14:1",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 14,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "47ba75f8cbf73dd8c8f9676d1dee12e64d95696479b9f0bba5177155da258d15",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p14:2",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 14,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "250fefd9a340ec2f6034eba4dd135bd58c0b6fcb25c0b3efb08101581f1de8c9",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p14:3",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 14,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "647dd42960fcafdc50b276a41a04422898a299b995cda057c5a83cf6e8b3b40f",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p14:4",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 14,
+          "region": "引用区域 ae4a24e1d7c149a9a4a83cb8b45bc36f-375",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "0d0697e76c25aa7d683db32d1a78b68e5cdf9f1d7442d2e602e6f081aa5c7473",
+          "width": 1584,
+          "height": 135,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            87.64800262451172,
+            300.531982421875,
+            483.33880615234375,
+            334.0360107421875
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "6. Stop payment of demand draft: HK$300 plus cable charge and correspondent bank charges (if any)",
+          "row_label": "6. Stop payment of demand draft",
+          "column_label": "Charge per item",
+          "conditions": "plus cable charge and correspondent bank charges (if any)",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "6. Stop payment of demand draft: HK$300 plus cable charge and correspondent bank charges (if any)",
+          "row_label": "6. Stop payment of demand draft",
+          "column_label": "Charge per item",
+          "conditions": "plus cable charge and correspondent bank charges (if any)",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What does BEA charge for stopping payment of a demand draft, including potential additional charges?",
+    "resolved_question": "What does BEA charge for stopping payment of a demand draft, including potential additional charges?",
+    "documents": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      14
+    ]
+  },
+  "seconds": 5.17
+}

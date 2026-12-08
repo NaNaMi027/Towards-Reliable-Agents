@@ -1,0 +1,286 @@
+{
+  "id": "H-86",
+  "document": "H",
+  "question": "For a Premier customer, what charge per letter does the mortgage table list for lease consent on charged property?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For an HSBC Premier customer, the mortgage table lists a charge of HK$1,000 per letter for a lease consent letter on charged property.",
+    "evidence": [
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92-339",
+        "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "text": "Item | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | Personal Customer | Personal Integrated Account | HSBC One | HSBC Premier | HSBC Jade\nCancellation fee1\nEach application | 0.15% of the loan amount subject to a minimum of HK$5,000 | 0.15% of the loan amount subject to a minimum of HK$5,000 | 0.15% of the loan amount subject to a minimum of HK$5,000 | 0.15% of the loan amount subject to a minimum of HK$5,000 | 0.15% of the loan amount subject to a minimum of HK$5,000\nChange of Mortgage Plan | HK$1,500 per request | HK$1,500 per request | HK$1,500 per request | Waived | Waived\nChange of repayment plan\nGeneral change, e.g. instalment amount, loan tenure, repayment option/frequency | HK$1,000 | HK$1,000 | HK$1,000 | Waived | Waived\nChange of Guarantor / Mortgage Deed | HK$1,000 per request | HK$1,000 per request | HK$1,000 per request | HK$1,000 per request | Waived\nRequest for each extra copy of documents | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Statement / confirmation letter\n• Repayment schedule / rate change advice / facility letter\n• Mortgage/Deed of Assignment/Sale and Purchase Agreement/ Deed of Mutual Covenant\n• Confirmation of outstanding balance\n• Annual interest statement | HK$100\nHK$100\nHK$200 per set\nHK$150\nHK$100 | HK$50\nHK$50\nHK$100 per set\nHK$75\nHK$50 | HK$50\nHK$50\nHK$100 per set\nHK$75\nHK$50 | Waived\nWaived\nWaived\nWaived\nWaived | Waived\nWaived\nWaived\nWaived\nWaived\nLease consent letter on charged property | HK$1,000 per letter | HK$1,000 per letter | HK$1,000 per letter | HK$1,000 per letter | Waived\nCustody of non-discharged deeds after full loan repayment | [空白/合并] | HK$4,000 per year | HK$4,000 per year | [空白/合并] | [空白/合并]\nIssuance of redemption statement for existing account | HK$200 per copy | HK$200 per copy | HK$200 per copy | HK$200 per copy | Waived\nLate charge2 | [空白/合并] | HK$380 | HK$380 | [空白/合并] | [空白/合并]\nGeneral prepayment charge3 | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nFull prepayment charge | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• If within 1st year of drawdown | [空白/合并] | 3% of the original loan amount | 3% of the original loan amount | [空白/合并] | [空白/合并]\n• If within 2nd year of drawdown | [空白/合并] | 2% of the original loan amount | 2% of the original loan amount | [空白/合并] | [空白/合并]\n• If within 3rd year of drawdown | [空白/合并] | 1% of the original loan amount | 1% of the original loan amount | [空白/合并] | [空白/合并]\nPartial prepayment charge | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Within first 2 years from drawdown | [空白/合并] | 2 months’ interest on partial prepaid amount (minimum\nHK$50,000) | 2 months’ interest on partial prepaid amount (minimum\nHK$50,000) | [空白/合并] | [空白/合并]",
+        "location": "PDF 第 13 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 13,
+        "bbox": [
+          39.624000549316406,
+          58.08502197265625,
+          801.4359741210938,
+          301.11695861816406
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For an HSBC Premier customer, the mortgage table lists a charge of HK$1,000 per letter for a lease consent letter on charged property.",
+        "citations": [
+          {
+            "id": "33751d3f731c41c4b9a4e1093b56cb92-339",
+            "quote": "Lease consent letter on charged property | HK$1,000 per letter | HK$1,000 per letter | HK$1,000 per letter | HK$1,000 per letter | Waived"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "For a Premier customer, what charge per letter does the mortgage table list for lease consent on charged property? Premier customer mortgage table lease consent charged property charge per letter",
+        "ms": 969
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，25344 字符",
+        "ms": 984
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1953
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1953
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1953
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 5016
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5734
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5734
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p13:1",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 13,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "7b80c01247e4cdb9b472bf9a37f13889f17b36fe9a6db9afa6b5f82f67afdb10",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p13:2",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 13,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "d204adaf70320f57f592d673ea7de69bc1b25ba4d64eb2209a53012978c980cf",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p13:3",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 13,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "3f5aedef0134f87be769621d7477539b0c0e3117daa5d283d6e451b58c803fec",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p13:4",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 13,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "3fca9cad317886147187ed9baf44184aabdff39255596f21f8570288a4eebf7f",
+          "width": 1799,
+          "height": 575,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.624000549316406,
+            58.08502197265625,
+            496.7111846923828,
+            203.9041748046875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p13:5",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 13,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "4b14cafcd3911873c0621efb0cc4130bafeb84e36d6a6e4a0a2e322cd5598ab7",
+          "width": 1799,
+          "height": 575,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.624000549316406,
+            155.29779052734375,
+            496.7111846923828,
+            301.116943359375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p13:6",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 13,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "7f6a6111bacaafae86da926bbe5085be83e26d10a545583435b6c1543ead29ee",
+          "width": 1799,
+          "height": 575,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.34878997802736,
+            58.08502197265625,
+            801.4359741210938,
+            203.9041748046875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p13:7",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 13,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "dd3c0d5bc3b1c29324e5f4e9d90e2945a8f4e9d36c77af8418aa3a4ae2c6d737",
+          "width": 1799,
+          "height": 575,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.34878997802736,
+            155.29779052734375,
+            801.4359741210938,
+            301.116943359375
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Lease consent letter on charged property: HK$1,000 per letter",
+          "row_label": "Lease consent letter on charged property",
+          "column_label": "HSBC Premier",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "For a Premier customer, what charge per letter does the mortgage table list for lease consent on charged property?",
+    "resolved_question": "For a Premier customer, what charge per letter does the mortgage table list for lease consent on charged property?",
+    "documents": [
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      13
+    ]
+  },
+  "seconds": 5.73
+}

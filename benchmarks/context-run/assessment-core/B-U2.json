@@ -1,0 +1,119 @@
+[
+  {
+    "status": "not_found",
+    "message": "The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.",
+    "evidence": [
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-495",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "Over-the-counter collection through BEA \nbranches",
+        "location": "PDF 第 18 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 18,
+        "bbox": [
+          93.64800262451172,
+          277.7475891113281,
+          291.4757080078125,
+          300.5367736816406
+        ],
+        "score": 41.9872
+      },
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-482",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nMerchant collection service through\nelectronic channels\n1. Setup charge for\n- Collection account\n- Jet Payment (payable to Joint Electronic\nTeller Services Limited (“JETCO”))\n2. Collection via CyberPayment\n3. Collection via JETCO\n4. Account transaction download on BEA\nCorporate Online | [空白/合并] | [空白/合并] | HK$3,000\nHK$5,000\nHK$1 or individual pre-arrangement with\nthe Bank\nHK$3 or individual pre-arrangement with\nthe Bank\nHK$1,200 per year | HK$3,000\nHK$5,000\nHK$1 or individual pre-arrangement with\nthe Bank\nHK$3 or individual pre-arrangement with\nthe Bank\nHK$1,200 per year | HK$3,000\nHK$5,000\nHK$1 or individual pre-arrangement with\nthe Bank\nHK$3 or individual pre-arrangement with\nthe Bank\nHK$1,200 per year\nOver-the-counter collection through BEA\nbranches | Over-the-counter collection through BEA\nbranches | Over-the-counter collection through BEA\nbranches | Negotiable | Negotiable | Negotiable",
+        "location": "PDF 第 18 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 18,
+        "bbox": [
+          90.07085745675224,
+          68.58001708984375,
+          507.7956949869792,
+          304.41998291015625
+        ],
+        "score": 25.0435
+      },
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-252",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "Charge for over-the-counter payment 21, 22 \nHK$40 each transaction per credit \ncard",
+        "location": "PDF 第 9 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "visual_content_present"
+        ],
+        "page": 9,
+        "bbox": [
+          94.12799835205078,
+          321.8356018066406,
+          482.9325866699219,
+          347.3367919921875
+        ],
+        "score": 22.8204
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 16
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What specific rate has my own company privately negotiated with BEA for over-the-counter collection? Use this schedule alone. BEA over-the-counter collection privately negotiated rate schedule",
+        "ms": 1016
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，10126 字符",
+        "ms": 1016
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2062
+      },
+      {
+        "stage": "交付",
+        "detail": "not_found",
+        "ms": 2062
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "insufficient_evidence"
+      }
+    ],
+    "question": "What specific rate has my own company privately negotiated with BEA for over-the-counter collection? Use this schedule alone.",
+    "resolved_question": "What specific rate has my own company privately negotiated with BEA for over-the-counter collection? Use this schedule alone.",
+    "documents": [
+      {
+        "id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  }
+]

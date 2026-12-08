@@ -1,0 +1,27 @@
+{
+  "id": "B-27",
+  "document": "B",
+  "question": "What fee is listed for a BEA Online fund transfer to a BEA UK Branch account?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"The fee listed for a BEA Online fund transfer to a BEA UK Branch account is HK$100 (or its equivalent in other currencies).\", \"pages\": [15]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11117,
+    "completion_tokens": 46,
+    "total_tokens": 11163,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 237
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The fee listed for a BEA Online fund transfer to a BEA UK Branch account is HK$100 (or its equivalent in other currencies).",
+    "pages": [
+      15
+    ]
+  },
+  "seconds": 0.8
+}

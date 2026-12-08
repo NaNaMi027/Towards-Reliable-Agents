@@ -1,0 +1,27 @@
+{
+  "id": "T-094",
+  "document": "H",
+  "question": "For a non-Government-Housing-Scheme mortgage, compare the fee per extra set of mortgage deeds for an HSBC One customer and an HSBC Premier customer.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"For a non-Government-Housing-Scheme mortgage, the fee for each extra set of mortgage documents (Mortgage/Deed of Assignment/Sale and Purchase Agreement/Deed of Mutual Covenant) is waived for an HSBC One customer and also waived for an HSBC Premier customer. So both pay nothing for this item.\", \"pages\": [13]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35797,
+    "completion_tokens": 83,
+    "total_tokens": 35880,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 213
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For a non-Government-Housing-Scheme mortgage, the fee for each extra set of mortgage documents (Mortgage/Deed of Assignment/Sale and Purchase Agreement/Deed of Mutual Covenant) is waived for an HSBC One customer and also waived for an HSBC Premier customer. So both pay nothing for this item.",
+    "pages": [
+      13
+    ]
+  },
+  "seconds": 0.97
+}

@@ -1,0 +1,27 @@
+{
+  "id": "T-097",
+  "document": "H",
+  "question": "For an HSBC Pulse UnionPay Dual Currency Diamond Card, what minimum ATM cash-advance handling fee is printed for the HKD and RMB sub-accounts, and what percentage applies?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"not_found\",\"message\":\"The attached PDF does not state a specific minimum ATM cash-advance handling fee for the HSBC Pulse UnionPay Dual Currency Diamond Card's HKD and RMB sub-accounts. The credit card cash-advance fee is shown as a handling fee of 1% on the cash advance amount (minimum HK$100) for the cards listed, but the document does not provide a separate minimum for the Pulse UnionPay Dual Currency Diamond Card's HKD and RMB sub-accounts.\",\"pages\":[16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35801,
+    "completion_tokens": 111,
+    "total_tokens": 35912,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 217
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The attached PDF does not state a specific minimum ATM cash-advance handling fee for the HSBC Pulse UnionPay Dual Currency Diamond Card's HKD and RMB sub-accounts. The credit card cash-advance fee is shown as a handling fee of 1% on the cash advance amount (minimum HK$100) for the cards listed, but the document does not provide a separate minimum for the Pulse UnionPay Dual Currency Diamond Card's HKD and RMB sub-accounts.",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 1.09
+}

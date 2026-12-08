@@ -1,0 +1,27 @@
+{
+  "id": "T-095",
+  "document": "H",
+  "question": "For an ordinary mortgage outside the Government Housing Scheme, what early repayment charge is listed for a partial prepayment within the first two years from drawdown? State the basis and minimum.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For a partial prepayment within the first two years from drawdown, the charge is 2 months' interest on the partial prepaid amount (minimum HK$50,000).\",\"pages\":[13]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35799,
+    "completion_tokens": 48,
+    "total_tokens": 35847,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 215
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For a partial prepayment within the first two years from drawdown, the charge is 2 months' interest on the partial prepaid amount (minimum HK$50,000).",
+    "pages": [
+      13
+    ]
+  },
+  "seconds": 0.86
+}

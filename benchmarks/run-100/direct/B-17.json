@@ -1,0 +1,27 @@
+{
+  "id": "B-17",
+  "document": "B",
+  "question": "What fee applies to a BEA Mastercard Debit Card interbank transfer at a JETCO ATM carrying the Interbank Transfer symbol?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"HK$10 per transaction.\", \"pages\": [8]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11126,
+    "completion_tokens": 22,
+    "total_tokens": 11148,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 246
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "HK$10 per transaction.",
+    "pages": [
+      8
+    ]
+  },
+  "seconds": 0.78
+}

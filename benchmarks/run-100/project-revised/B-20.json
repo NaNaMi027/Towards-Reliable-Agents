@@ -1,0 +1,316 @@
+{
+  "id": "B-20",
+  "document": "B",
+  "question": "Under the branch outward telegraphic transfer tariff, what handling fee does a SupremeGold account pay versus another account, and is cable charged separately?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For issuance of a telegraphic transfer via branch, a SupremeGold account pays an HK$50 handling fee plus cable charge.\n\nFor issuance of a telegraphic transfer via branch, another account pays an HK$200 handling fee plus cable charge.\n\nCable charge is charged separately in addition to the handling fee for branch telegraphic transfer issuance.",
+    "evidence": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-277",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "• SupremeGold account \n \nHK$50 handling fee plus cable charge",
+        "location": "PDF 第 11 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 11,
+        "bbox": [
+          129.88999938964844,
+          277.7475891113281,
+          494.30224609375,
+          301.0772399902344
+        ],
+        "score": 42.4335
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-278",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "• Other account \nHK$200 handling fee plus cable charge",
+        "location": "PDF 第 11 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 11,
+        "bbox": [
+          129.88999938964844,
+          308.2095642089844,
+          499.8222351074219,
+          320.5172424316406
+        ],
+        "score": 31.5551
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-262",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nInward remittance\n1. Inward remittance credited to a BEA\naccount1,5 via telegraphic transfer\n2. Inward remittance credited to a BEA\naccount1,5 via Clearing House Automated\nTransfer System (“CHATS”)\n3. Inward remittance returned via telegraphic\ntransfer\n4. Inward remittance via CHATS returned | [空白/合并] | [空白/合并] | HK$65 (or its equivalent in other\ncurrencies)\nHK$15 (or its equivalent in other\ncurrencies)\nCable Charges and correspondent bank\ncharges (if any)\nHK$200 (or its equivalent in other\ncurrencies) | [空白/合并] | [空白/合并]\nOutward remittance2\n1. Issuance of telegraphic transfer3\n- Via branch\n• SupremeGold account\n• Other account\n- Via BEA Online / BEA Mobile\n- Via BEA Corporate Online\n- For payment details on telegraphic transfer\nin Chinese\n2. Cable charge\n- Telegraphic transfer to beneficiary’s\naccount with BEA overseas branches\n- Telegraphic transfer to beneficiary’s\naccount with other bank\n3. Commission in lieu of exchange\n4. Additional handling charge for instructing full\npayment amount to BEA’s correspondent\nbank4\n- Via branch\nWithin Hong Kong (local payment)\nOutside Hong Kong\n- EUR\n- GBP\n- JPY | [空白/合并] | [空白/合并] | HK$50 handling fee plus cable charge\nHK$200 handling fee plus cable charge\nHK$20 (or its equivalent in other\ncurrencies) handling fee plus HK$80 (or\nits equivalent in other currencies) cable\ncharge\nHK$20 (or its equivalent in other\ncurrencies) handling fee plus HK$100 (or\nits equivalent in other currencies) cable\ncharge\nAdditional HK$200\nHK$100\nHK$130\n- 0.25% of the remittance amount\n(minimum HK$100, maximum\nHK$1,000)\n- Waived for remitting HKD/ USD from\nHong Kong to the Chinese Mainland\nHK$250\n0.1% of the remittance amount\n(minimum EUR30, maximum EUR300)\nGBP20\n0.1% of the remittance amount\n(minimum HK$250) | [空白/合并] | [空白/合并]",
+        "location": "PDF 第 11 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 11,
+        "bbox": [
+          90.05741209142349,
+          68.58001708984375,
+          507.80997841030944,
+          795.8159484863281
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For issuance of a telegraphic transfer via branch, a SupremeGold account pays an HK$50 handling fee plus cable charge.",
+        "citations": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-277",
+            "quote": "• SupremeGold account \n \nHK$50 handling fee plus cable charge"
+          }
+        ]
+      },
+      {
+        "text": "For issuance of a telegraphic transfer via branch, another account pays an HK$200 handling fee plus cable charge.",
+        "citations": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-278",
+            "quote": "• Other account \nHK$200 handling fee plus cable charge"
+          }
+        ]
+      },
+      {
+        "text": "Cable charge is charged separately in addition to the handling fee for branch telegraphic transfer issuance.",
+        "citations": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-262",
+            "quote": "- Via branch\n• SupremeGold account\n• Other account\n- Via BEA Online / BEA Mobile\n- Via BEA Corporate Online\n- For payment details on telegraphic transfer\nin Chinese\n2. Cable charge"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 47
+      },
+      {
+        "stage": "问题规划",
+        "detail": "Under the branch outward telegraphic transfer tariff, what handling fee does a SupremeGold account pay versus another account, and is cable charged separately? branch outward telegraphic transfer tariff handling fee SupremeGold cable charge",
+        "ms": 656
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，20564 字符",
+        "ms": 656
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2125
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2125
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2125
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 5515
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 6047
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 6047
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p11:1",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 11,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "b29621c19c90a9b2e0a7257031ec146ecec96e7da5a2622dadd16f8672b8fda8",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p11:2",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 11,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "d3a18b7d8bcb0159d047a8628a988843fbd86bc6230ea4f0603544f36334d814",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p11:3",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 11,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "f05ebf85d506a0458662d5418aff68fb37a46aaf07f641fddea146121179e24a",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p11:4",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 11,
+          "region": "引用区域 a4bde25ebdca4413901e9beab44cf31f-277",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "1598788c9b4e607276a918d69edb560aeee6c1027c049b6d880056b220ca1057",
+          "width": 1507,
+          "height": 143,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            123.88999938964844,
+            271.7475891113281,
+            500.30224609375,
+            307.0772399902344
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p11:5",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 11,
+          "region": "引用区域 a4bde25ebdca4413901e9beab44cf31f-278",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "efb41e547a6cdd55b082967ab2654aef949b4a5ae7d12f68a4c46f5552a8e322",
+          "width": 1529,
+          "height": 99,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            123.88999938964844,
+            302.2095642089844,
+            505.8222351074219,
+            326.5172424316406
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "SupremeGold account HK$50 handling fee plus cable charge",
+          "row_label": "SupremeGold account",
+          "column_label": "Charge per item",
+          "conditions": "Via branch; Issuance of telegraphic transfer³; Outward remittance²",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "Other account HK$200 handling fee plus cable charge",
+          "row_label": "Other account",
+          "column_label": "Charge per item",
+          "conditions": "Via branch; Issuance of telegraphic transfer³; Outward remittance²",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v3",
+          "transcription": "Outward remittance² 1. Issuance of telegraphic transfer³ - Via branch • SupremeGold account: HK$50 handling fee plus cable charge • Other account: HK$200 handling fee plus cable charge - Via BEA Online / BEA Mobile: HK$20 (or its equivalent in other currencies) handling fee plus HK$80 (or its equivalent in other currencies) cable charge - Via BEA Corporate Online: HK$20 (or its equivalent in other currencies) handling fee plus HK$100 (or its equivalent in other currencies) cable charge - For payment details on telegraphic transfer in Chinese: Additional HK$200 2. Cable charge - Telegraphic transfer to beneficiary's account with BEA overseas branches: HK$100 - Telegraphic transfer to beneficiary's account with other bank: HK$130",
+          "row_label": "Issuance of telegraphic transfer³ - Via branch",
+          "column_label": "Charge per item",
+          "conditions": "Outward remittance²; cable charge is stated separately under item 2 Cable charge",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "Under the branch outward telegraphic transfer tariff, what handling fee does a SupremeGold account pay versus another account, and is cable charged separately?",
+    "resolved_question": "Under the branch outward telegraphic transfer tariff, what handling fee does a SupremeGold account pay versus another account, and is cable charged separately?",
+    "documents": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      11
+    ]
+  },
+  "seconds": 6.05
+}

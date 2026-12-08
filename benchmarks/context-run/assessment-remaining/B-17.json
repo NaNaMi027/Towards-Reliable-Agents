@@ -1,0 +1,315 @@
+[
+  {
+    "status": "answer",
+    "message": "For a BEA Mastercard Debit Card, an interbank transfer performed via a JETCO ATM carrying the Interbank Transfer symbol is charged HK$10 per transaction.",
+    "evidence": [
+      {
+        "id": "40db7b6ff8e34091bfec6d425e32c120-190",
+        "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+        "name": "bea.pdf",
+        "text": "Category | Charge per item\nBEA Mastercard Debit Card\n1. Annual fee\n2. Card re-issuance due to loss / damage of\ncard\n3. Cash withdrawal performed in Hong Kong\n- BEA ATM 1\n- JETCO ATM 1\n- Mastercard / CIRRUS ATM\n4. Cash withdrawal performed overseas via\nMastercard / CIRRUS ATM 2, 3, 4, 5\n5. Payment at Mastercard merchant Point-of-\nSale / Online purchase\n- For supported foreign currencies 3, 4\n- For non-supported foreign currencies 3, 5\n6. Interbank transfer performed via a JETCO\nATM carrying the Interbank Transfer symbol\n7. Transactions in Hong Kong dollars incurred\noutside of Hong Kong 6\n8. Chargeback handling fee 7, 8 | Waived\nHK$50 per card\nWaived\nWaived\nHK$30 per transaction\nWaived\nWaived\n1.95% of the transaction amount\nHK$10 per transaction\n1% of transaction fee on the relevant\ntransactions in Hong Kong dollars\nmade outside of Hong Kong or with any\nmerchant not registered in Hong Kong\n(e.g. internet transaction). This fee is\ncharged by Mastercard.\nHK$150 per transaction\nATM card\n1. Annual fee 9\n2. Card re-issuance due to loss of card\n3. Instant card re-issuance due to damage of\ncard 12\n- Cyberbanking Card\n- Dual Currency ATM Card\n4. Cash withdrawal performed via a BEA 13 /\nJETCO 14 ATM in Hong Kong\n5. Cash withdrawal performed via a JETCO\nATM in the Chinese Mainland or Macau 14\n6. Cash withdrawal performed via a BEAJETCO\nATM in the Chinese Mainland 13\n- ATM card or credit card (applicable to\ndeposit accounts linked to a credit card only)\nwith UnionPay symbol\n- Credit card with PLUS/CIRRUS symbol\n(applicable to deposit accounts linked to a\ncredit card only) | HK$50 per card 10\nHK$50 per card 11\nHK$50 per card\nCNY30 per card\nWaived\nHK$25 per transaction\nHK$15 per transaction\nHK$25 per transaction",
+        "location": "PDF 第 8 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 8,
+        "bbox": [
+          88.61843274987262,
+          69.1400146484375,
+          507.0891060207201,
+          766.0559692382812
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For a BEA Mastercard Debit Card, an interbank transfer performed via a JETCO ATM carrying the Interbank Transfer symbol is charged HK$10 per transaction.",
+        "citations": [
+          {
+            "id": "40db7b6ff8e34091bfec6d425e32c120-190",
+            "first_line": 2,
+            "last_line": 2,
+            "quote": "BEA Mastercard Debit Card"
+          },
+          {
+            "id": "40db7b6ff8e34091bfec6d425e32c120-190",
+            "first_line": 16,
+            "last_line": 17,
+            "quote": "6. Interbank transfer performed via a JETCO\nATM carrying the Interbank Transfer symbol"
+          },
+          {
+            "id": "40db7b6ff8e34091bfec6d425e32c120-190",
+            "first_line": 28,
+            "last_line": 28,
+            "quote": "HK$10 per transaction"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What fee applies to a BEA Mastercard Debit Card interbank transfer at a JETCO ATM carrying the Interbank Transfer symbol? BEA Mastercard Debit Card interbank transfer JETCO ATM fee",
+        "ms": 781
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，9870 字符",
+        "ms": 797
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1750
+      },
+      {
+        "stage": "引句复查",
+        "detail": "表格引句未逐字匹配，按原结论重新定位证据一次",
+        "ms": 1750
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 3266
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 3266
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 7047
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 8063
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 8063
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p8:1",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 8,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "495ae67006ddc6a7a0d63f9c738216891d8ea5e329ae0f7da48b4aaa23824ab1",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p8:2",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 8,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "57bf90a2822386e2bdfb158d369c38271a54d4690f848e33e74488fb7fb024dc",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p8:3",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 8,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "b63501d97390678f18dac56baa2a6167f18d23bb67ab8dd759d1ab03c0c1e5fc",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p8:4",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 8,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "d42c9ba2d7413ab43fa02c598663691a09d45179ef89424fa3162d45f6fdd5d1",
+          "width": 1005,
+          "height": 1674,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            88.6184310913086,
+            69.1400146484375,
+            339.7008392333984,
+            487.2895874023437
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p8:5",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 8,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "ff4082be030aa6f4f9661b79d13c6172b6f2b020b78c4fd89a4d90ffe7534742",
+          "width": 1005,
+          "height": 1674,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            88.6184310913086,
+            347.906396484375,
+            339.7008392333984,
+            766.0559692382812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p8:6",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 8,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "9c681209219990b90f884a64e3da0b40a63c7f05c7c098bab70babc3c2f6f678",
+          "width": 1005,
+          "height": 1674,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            256.00670318603517,
+            69.1400146484375,
+            507.089111328125,
+            487.2895874023437
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p8:7",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 8,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "a08d7b11dfd78e950ab9adb8ee16c2bb01661ad4ea77f05858f435d7c1247b77",
+          "width": 1005,
+          "height": 1674,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            256.00670318603517,
+            347.906396484375,
+            507.089111328125,
+            766.0559692382812
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "6. Interbank transfer performed via a JETCO ATM carrying the Interbank Transfer symbol — HK$10 per transaction",
+          "row_label": "6. Interbank transfer performed via a JETCO ATM carrying the Interbank Transfer symbol",
+          "column_label": "Charge per item",
+          "conditions": "BEA Mastercard Debit Card",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "6. Interbank transfer performed via a JETCO ATM carrying the Interbank Transfer symbol — HK$10 per transaction",
+          "row_label": "6. Interbank transfer performed via a JETCO ATM carrying the Interbank Transfer symbol",
+          "column_label": "Charge per item",
+          "conditions": "BEA Mastercard Debit Card",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v3",
+          "transcription": "6. Interbank transfer performed via a JETCO ATM carrying the Interbank Transfer symbol — HK$10 per transaction",
+          "row_label": "6. Interbank transfer performed via a JETCO ATM carrying the Interbank Transfer symbol",
+          "column_label": "Charge per item",
+          "conditions": "BEA Mastercard Debit Card",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What fee applies to a BEA Mastercard Debit Card interbank transfer at a JETCO ATM carrying the Interbank Transfer symbol?",
+    "resolved_question": "What fee applies to a BEA Mastercard Debit Card interbank transfer at a JETCO ATM carrying the Interbank Transfer symbol?",
+    "documents": [
+      {
+        "id": "40db7b6ff8e34091bfec6d425e32c120",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  }
+]

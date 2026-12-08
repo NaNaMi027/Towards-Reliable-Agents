@@ -1,0 +1,144 @@
+{
+  "id": "B-C3",
+  "document": "B",
+  "question": "What single fee applies to my merchant collection setup? I have not said whether I need a collection account or Jet Payment.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "clarify",
+    "message": "Please specify the following details: service.",
+    "evidence": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-486",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "Merchant collection service through \nelectronic channels",
+        "location": "PDF 第 18 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 18,
+        "bbox": [
+          93.64800262451172,
+          91.6976089477539,
+          268.2032775878906,
+          114.4567642211914
+        ],
+        "score": 33.6574
+      },
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-488",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "- Collection account \nHK$3,000",
+        "location": "PDF 第 18 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 18,
+        "bbox": [
+          93.64800262451172,
+          139.00759887695312,
+          369.6622314453125,
+          150.24681091308594
+        ],
+        "score": 27.606
+      },
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-482",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nMerchant collection service through\nelectronic channels\n1. Setup charge for\n- Collection account\n- Jet Payment (payable to Joint Electronic\nTeller Services Limited (“JETCO”))\n2. Collection via CyberPayment\n3. Collection via JETCO\n4. Account transaction download on BEA\nCorporate Online | [空白/合并] | [空白/合并] | HK$3,000\nHK$5,000\nHK$1 or individual pre-arrangement with\nthe Bank\nHK$3 or individual pre-arrangement with\nthe Bank\nHK$1,200 per year | HK$3,000\nHK$5,000\nHK$1 or individual pre-arrangement with\nthe Bank\nHK$3 or individual pre-arrangement with\nthe Bank\nHK$1,200 per year | HK$3,000\nHK$5,000\nHK$1 or individual pre-arrangement with\nthe Bank\nHK$3 or individual pre-arrangement with\nthe Bank\nHK$1,200 per year\nOver-the-counter collection through BEA\nbranches | Over-the-counter collection through BEA\nbranches | Over-the-counter collection through BEA\nbranches | Negotiable | Negotiable | Negotiable",
+        "location": "PDF 第 18 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 18,
+        "bbox": [
+          90.07085745675224,
+          68.58001708984375,
+          507.7956949869792,
+          304.41998291015625
+        ],
+        "score": 25.4018
+      },
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-484",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "Collection services",
+        "location": "PDF 第 18 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 18,
+        "bbox": [
+          85.48799896240234,
+          40.99998474121094,
+          201.64599609375,
+          68.05997467041016
+        ],
+        "score": 25.3478
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What single fee applies to my merchant collection setup? I have not said whether I need a collection account or Jet Payment. merchant collection setup single fee collection account Jet Payment",
+        "ms": 485
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，10533 字符",
+        "ms": 500
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1157
+      },
+      {
+        "stage": "交付",
+        "detail": "clarify",
+        "ms": 1157
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "missing_user_details"
+      }
+    ],
+    "question": "What single fee applies to my merchant collection setup? I have not said whether I need a collection account or Jet Payment.",
+    "resolved_question": "What single fee applies to my merchant collection setup? I have not said whether I need a collection account or Jet Payment.",
+    "documents": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 1.16
+}

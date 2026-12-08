@@ -1,0 +1,27 @@
+{
+  "id": "CT-015",
+  "document": "H",
+  "question": "Under section G2, what is the listed withdrawal fee for an HSBC Premier customer using BancNet in the Philippines, excluding conversion charges and any overseas bank surcharge?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"Under section G2, for overseas ATM cash withdrawal from overseas networks/sites (BancNet in the Philippines), the listed fee is HK$20 per transaction. This applies to HSBC Premier customers as well (the table shows HK$20 per transaction for that row across the account types).\", \"pages\": [17]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35797,
+    "completion_tokens": 76,
+    "total_tokens": 35873,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 213
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "Under section G2, for overseas ATM cash withdrawal from overseas networks/sites (BancNet in the Philippines), the listed fee is HK$20 per transaction. This applies to HSBC Premier customers as well (the table shows HK$20 per transaction for that row across the account types).",
+    "pages": [
+      17
+    ]
+  },
+  "seconds": 0.98
+}

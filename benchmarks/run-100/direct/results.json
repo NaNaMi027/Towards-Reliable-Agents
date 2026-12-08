@@ -1,0 +1,2719 @@
+{
+  "model": "deepseek-flash",
+  "counts": {
+    "answer": 78,
+    "not_found": 14,
+    "clarify": 8
+  },
+  "records": [
+    {
+      "id": "G-001",
+      "document": "H",
+      "question": "What is the effective date of this tariff guide?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"The effective date of this tariff guide is 1 November 2023.\",\"pages\":[1]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35773,
+        "completion_tokens": 27,
+        "total_tokens": 35800,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 35773
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The effective date of this tariff guide is 1 November 2023.",
+        "pages": [
+          1
+        ]
+      },
+      "seconds": 0.48
+    },
+    {
+      "id": "G-004",
+      "document": "H",
+      "question": "Are the charges in this guide guaranteed to remain unchanged?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"No. The guide states that the charges were correct at the time of release but remain subject to change, and customers are advised to seek confirmation of the prevailing charge for the service they need.\", \"pages\": [2]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35774,
+        "completion_tokens": 54,
+        "total_tokens": 35828,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 35774
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "No. The guide states that the charges were correct at the time of release but remain subject to change, and customers are advised to seek confirmation of the prevailing charge for the service they need.",
+        "pages": [
+          2
+        ]
+      },
+      "seconds": 0.72
+    },
+    {
+      "id": "G-008",
+      "document": "H",
+      "question": "What is the standard branch fee for issuing a cashier's order for an HSBC One customer who does not qualify for a footnote exemption?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC One customer, the standard branch fee for issuing/repurchasing a cashier's order is HK$60 (this charge is waived if the repurchase follows the cheque clearing process).\",\"pages\":[6]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35791,
+        "completion_tokens": 53,
+        "total_tokens": 35844,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 35791
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HSBC One customer, the standard branch fee for issuing/repurchasing a cashier's order is HK$60 (this charge is waived if the repurchase follows the cheque clearing process).",
+        "pages": [
+          6
+        ]
+      },
+      "seconds": 0.75
+    },
+    {
+      "id": "G-012",
+      "document": "H",
+      "question": "What is the charging rule when a Personal Customer pays in exactly 500 pre-sorted coins in one day?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For a Personal Customer paying in coins that must be pre-sorted, per customer per day: below 500 coins is waived; 500 coins or more is charged at 2% of the full amount paid-in (minimum HK$50). Therefore, exactly 500 coins falls under '500 coins or more' and is charged 2% of the full amount paid-in, subject to a minimum of HK$50.\",\"pages\":[6]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35785,
+        "completion_tokens": 97,
+        "total_tokens": 35882,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 35785
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a Personal Customer paying in coins that must be pre-sorted, per customer per day: below 500 coins is waived; 500 coins or more is charged at 2% of the full amount paid-in (minimum HK$50). Therefore, exactly 500 coins falls under '500 coins or more' and is charged 2% of the full amount paid-in, subject to a minimum of HK$50.",
+        "pages": [
+          6
+        ]
+      },
+      "seconds": 0.88
+    },
+    {
+      "id": "G-016",
+      "document": "H",
+      "question": "Does a 65-year-old customer with an applicable account have to pay the standard annual paper statement fee?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"No. The document states that customers aged 65 and above are exempted from the annual paper statement fee (HK$60 per customer p.a.) for the applicable accounts.\",\"pages\":[6]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35784,
+        "completion_tokens": 47,
+        "total_tokens": 35831,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 200
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "No. The document states that customers aged 65 and above are exempted from the annual paper statement fee (HK$60 per customer p.a.) for the applicable accounts.",
+        "pages": [
+          6
+        ]
+      },
+      "seconds": 1.08
+    },
+    {
+      "id": "G-022",
+      "document": "H",
+      "question": "What is the below balance fee for an HSBC Premier customer whose average Total Relationship Balance over the last three months is HK$999,999?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC Premier customer with a Total Relationship Balance below HK$1,000,000, the below balance fee is HK$380 per month.\",\"pages\":[14]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35792,
+        "completion_tokens": 43,
+        "total_tokens": 35835,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 208
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HSBC Premier customer with a Total Relationship Balance below HK$1,000,000, the below balance fee is HK$380 per month.",
+        "pages": [
+          14
+        ]
+      },
+      "seconds": 0.62
+    },
+    {
+      "id": "G-027",
+      "document": "H",
+      "question": "What is the annual fee for a US dollar Visa Gold primary card?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"The annual fee for a US dollar Visa Gold primary card is US$80.\",\"pages\":[16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35777,
+        "completion_tokens": 117,
+        "total_tokens": 35894,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 89
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 193
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The annual fee for a US dollar Visa Gold primary card is US$80.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 0.84
+    },
+    {
+      "id": "G-029",
+      "document": "H",
+      "question": "Is the annual fee for an HSBC EveryMile additional credit card with combined billing zero?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"not_found\",\"message\":\"The document does not state that the annual fee for an HSBC EveryMile additional credit card with combined billing is zero. The personal credit cards table (page 16) lists HSBC EveryMile Credit Card annual fees, but the extracted table is garbled and does not clearly support a zero fee for the additional card with combined billing.\",\"pages\":[16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35782,
+        "completion_tokens": 83,
+        "total_tokens": 35865,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 198
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The document does not state that the annual fee for an HSBC EveryMile additional credit card with combined billing is zero. The personal credit cards table (page 16) lists HSBC EveryMile Credit Card annual fees, but the extracted table is garbled and does not clearly support a zero fee for the additional card with combined billing.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 1.17
+    },
+    {
+      "id": "G-033",
+      "document": "H",
+      "question": "What fee does HSBC charge an HSBC Premier customer for a cash withdrawal outside Hong Kong through a non-HSBC Mastercard/Cirrus ATM using a Mastercard Debit Card?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For an HSBC Premier customer, an overseas ATM cash withdrawal through a non-HSBC Group ATM network outside Hong Kong (Mastercard/Cirrus network) using a Mastercard Debit Card is waived.\", \"pages\": [18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35801,
+        "completion_tokens": 58,
+        "total_tokens": 35859,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 217
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HSBC Premier customer, an overseas ATM cash withdrawal through a non-HSBC Group ATM network outside Hong Kong (Mastercard/Cirrus network) using a Mastercard Debit Card is waived.",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 0.84
+    },
+    {
+      "id": "G-034",
+      "document": "H",
+      "question": "What is the replacement fee for an HSBC One customer's lost Mastercard Debit Card that has been held for one year?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC One customer, the Mastercard Debit Card replacement fee is HK$50 (for replacement of a lost or damaged card held for more than three months but less than two years).\",\"pages\":[18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35789,
+        "completion_tokens": 52,
+        "total_tokens": 35841,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 205
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HSBC One customer, the Mastercard Debit Card replacement fee is HK$50 (for replacement of a lost or damaged card held for more than three months but less than two years).",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 0.59
+    },
+    {
+      "id": "H-A",
+      "document": "H",
+      "question": "What is my annual credit card fee? I have not specified which card I hold.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"clarify\", \"message\": \"You haven't told me which HSBC credit card you hold, and the annual fee varies by card type. For example, the HSBC Premier Mastercard and HSBC Red Credit Card have their annual fees waived permanently, while cards such as the Platinum Card, Visa Gold/Gold Mastercard, and Visa/Mastercard carry different annual fees. Please specify which credit card you hold so I can give you the correct annual fee.\", \"pages\": [16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35780,
+        "completion_tokens": 103,
+        "total_tokens": 35883,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 196
+      },
+      "delivered": {
+        "status": "clarify",
+        "message": "You haven't told me which HSBC credit card you hold, and the annual fee varies by card type. For example, the HSBC Premier Mastercard and HSBC Red Credit Card have their annual fees waived permanently, while cards such as the Platinum Card, Visa Gold/Gold Mastercard, and Visa/Mastercard carry different annual fees. Please specify which credit card you hold so I can give you the correct annual fee.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 0.92
+    },
+    {
+      "id": "H-U",
+      "document": "H",
+      "question": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"not_found\", \"message\": \"The attached guide does not contain any account-specific balance information; it only lists service fees and charges, so the closing balance of your personal account on 5 July 2023 cannot be determined from this document.\", \"pages\": []}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35786,
+        "completion_tokens": 59,
+        "total_tokens": 35845,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 202
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The attached guide does not contain any account-specific balance information; it only lists service fees and charges, so the closing balance of your personal account on 5 July 2023 cannot be determined from this document.",
+        "pages": []
+      },
+      "seconds": 0.73
+    },
+    {
+      "id": "B-01",
+      "document": "B",
+      "question": "How much does BEA charge for reporting two lost safe deposit box keys, and does the stated fee cover the locksmith?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"BEA charges HK$800 for reporting 2 lost safe deposit box keys. This fee excludes the charge for the box to be opened by a locksmith, so the locksmith cost is not covered.\", \"pages\": [1]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11123,
+        "completion_tokens": 57,
+        "total_tokens": 11180,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 243
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "BEA charges HK$800 for reporting 2 lost safe deposit box keys. This fee excludes the charge for the box to be opened by a locksmith, so the locksmith cost is not covered.",
+        "pages": [
+          1
+        ]
+      },
+      "seconds": 0.55
+    },
+    {
+      "id": "B-02",
+      "document": "B",
+      "question": "What overdue charge applies to a safe deposit box, and how long after the rental due date does it apply?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"The overdue charge for a safe deposit box is HK$100 per safe deposit box per year. BEA levies this charge if the safe deposit box rental fee is not paid within 2 months from its payment due date.\", \"pages\": [1]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11120,
+        "completion_tokens": 61,
+        "total_tokens": 11181,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 240
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The overdue charge for a safe deposit box is HK$100 per safe deposit box per year. BEA levies this charge if the safe deposit box rental fee is not paid within 2 months from its payment due date.",
+        "pages": [
+          1
+        ]
+      },
+      "seconds": 0.98
+    },
+    {
+      "id": "B-03",
+      "document": "B",
+      "question": "For an ordinary adult account holder without an exemption, what is the rule for depositing more than 200 HKD coins in a day?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For an ordinary adult account holder without an exemption, depositing more than 200 HKD coins per customer (account holder) per day is charged 2% of the total deposit amount, with a minimum of HK$55 per transaction.\", \"pages\": [2]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11126,
+        "completion_tokens": 64,
+        "total_tokens": 11190,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 246
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an ordinary adult account holder without an exemption, depositing more than 200 HKD coins per customer (account holder) per day is charged 2% of the total deposit amount, with a minimum of HK$55 per transaction.",
+        "pages": [
+          2
+        ]
+      },
+      "seconds": 0.69
+    },
+    {
+      "id": "B-04",
+      "document": "B",
+      "question": "What does BEA charge for a balance certificate?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"BEA charges HK$200 per balance certificate.\", \"pages\": [3]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11108,
+        "completion_tokens": 26,
+        "total_tokens": 11134,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 228
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "BEA charges HK$200 per balance certificate.",
+        "pages": [
+          3
+        ]
+      },
+      "seconds": 0.62
+    },
+    {
+      "id": "B-05",
+      "document": "B",
+      "question": "For a bank confirmation for audit purposes, give the base charge, its minimum and the additional charge for physical delivery by mail.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For bank confirmation of information for audit purposes, the base charge is HK$330 per account with a minimum of HK$650. Physical delivery in the form of mailing incurs an additional HK$100 per request.\", \"pages\": [3]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11123,
+        "completion_tokens": 59,
+        "total_tokens": 11182,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 243
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For bank confirmation of information for audit purposes, the base charge is HK$330 per account with a minimum of HK$650. Physical delivery in the form of mailing incurs an additional HK$100 per request.",
+        "pages": [
+          3
+        ]
+      },
+      "seconds": 0.8
+    },
+    {
+      "id": "B-06",
+      "document": "B",
+      "question": "What is the charge for an ad hoc paper statement for a deposit account?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"The charge for an ad hoc paper statement for a deposit account is HK$70 per statement (or its equivalent in other currencies).\", \"pages\": [3, 15, 16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11113,
+        "completion_tokens": 49,
+        "total_tokens": 11162,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 233
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The charge for an ad hoc paper statement for a deposit account is HK$70 per statement (or its equivalent in other currencies).",
+        "pages": [
+          3,
+          15,
+          16
+        ]
+      },
+      "seconds": 0.53
+    },
+    {
+      "id": "B-07",
+      "document": "B",
+      "question": "What are the rates for the first five pages and for each subsequent page of a facsimile sent within Hong Kong, including any minimum?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For a facsimile sent within Hong Kong: the first 5 pages are charged at HK$20 per page (minimum HK$100), and each subsequent page over 5 pages is charged at HK$50 per page.\", \"pages\": [4]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11126,
+        "completion_tokens": 62,
+        "total_tokens": 11188,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 246
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a facsimile sent within Hong Kong: the first 5 pages are charged at HK$20 per page (minimum HK$100), and each subsequent page over 5 pages is charged at HK$50 per page.",
+        "pages": [
+          4
+        ]
+      },
+      "seconds": 0.94
+    },
+    {
+      "id": "B-08",
+      "document": "B",
+      "question": "How much is a copy of two years of account transaction history?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"A copy of two years of account transaction history costs HK$750 per account.\", \"pages\": [3]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11111,
+        "completion_tokens": 32,
+        "total_tokens": 11143,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 231
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "A copy of two years of account transaction history costs HK$750 per account.",
+        "pages": [
+          3
+        ]
+      },
+      "seconds": 0.45
+    },
+    {
+      "id": "B-A",
+      "document": "B",
+      "question": "What does BEA charge for a facsimile? I have not specified the destination or number of pages.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"clarify\", \"message\": \"The facsimile charges depend on the destination and number of pages. Within Hong Kong: first 5 pages are HK$20 per page (minimum HK$100), and each subsequent page over 5 pages is HK$50 per page. Outside Hong Kong: HK$80 per page (minimum HK$100). Please specify the destination and number of pages for an exact charge.\", \"pages\": [4]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11120,
+        "completion_tokens": 94,
+        "total_tokens": 11214,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 240
+      },
+      "delivered": {
+        "status": "clarify",
+        "message": "The facsimile charges depend on the destination and number of pages. Within Hong Kong: first 5 pages are HK$20 per page (minimum HK$100), and each subsequent page over 5 pages is HK$50 per page. Outside Hong Kong: HK$80 per page (minimum HK$100). Please specify the destination and number of pages for an exact charge.",
+        "pages": [
+          4
+        ]
+      },
+      "seconds": 1.0
+    },
+    {
+      "id": "B-U",
+      "document": "B",
+      "question": "Using only this schedule, what exact annual rental in HK dollars does my specific safe deposit box cost? I have not supplied my branch rental schedule.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"not_found\", \"message\": \"The fee schedule does not state a specific annual safe deposit box rental amount. It says the annual fee per box and the deposit per box (including 2 keys) are to be determined by referring to the rental schedule provided by the relevant branch. Since you have not supplied your branch rental schedule, the exact annual rental cannot be determined from this document.\", \"pages\": [1]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11127,
+        "completion_tokens": 88,
+        "total_tokens": 11215,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 247
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The fee schedule does not state a specific annual safe deposit box rental amount. It says the annual fee per box and the deposit per box (including 2 keys) are to be determined by referring to the rental schedule provided by the relevant branch. Since you have not supplied your branch rental schedule, the exact annual rental cannot be determined from this document.",
+        "pages": [
+          1
+        ]
+      },
+      "seconds": 0.92
+    },
+    {
+      "id": "CT-001",
+      "document": "H",
+      "question": "What is the listed annual fee for an HSBC Pulse UnionPay Dual Currency Diamond primary card?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"The listed annual fee for the HSBC Pulse UnionPay Dual Currency Diamond primary card is HK$1,800.\",\"pages\":[16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35782,
+        "completion_tokens": 35,
+        "total_tokens": 35817,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 198
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The listed annual fee for the HSBC Pulse UnionPay Dual Currency Diamond primary card is HK$1,800.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 0.98
+    },
+    {
+      "id": "CT-004",
+      "document": "H",
+      "question": "What is the listed annual fee for a Platinum Card additional card with combined billing, in the column labelled Platinum Card (incl. green credit card)?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"The listed annual fee for a Platinum Card additional card with combined billing, in the column labelled Platinum Card (incl. credit card), is HK$1,800.\",\"pages\":[16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35792,
+        "completion_tokens": 45,
+        "total_tokens": 35837,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 208
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The listed annual fee for a Platinum Card additional card with combined billing, in the column labelled Platinum Card (incl. credit card), is HK$1,800.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 0.62
+    },
+    {
+      "id": "CT-007",
+      "document": "H",
+      "question": "What card replacement fee before renewal is listed for the US dollar Visa Gold card?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"not_found\", \"message\": \"The attached PDF does not clearly state a 'card replacement fee before renewal' for the US dollar Visa Gold card. The credit card table on page 16 lists a general card replacement fee of HK$100 and a 'card replacement before renewal' row, but the values in that row are not reliably attributable to the US dollar Visa Gold card in the provided text.\", \"pages\": [16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35779,
+        "completion_tokens": 91,
+        "total_tokens": 35870,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 195
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The attached PDF does not clearly state a 'card replacement fee before renewal' for the US dollar Visa Gold card. The credit card table on page 16 lists a general card replacement fee of HK$100 and a 'card replacement before renewal' row, but the values in that row are not reliably attributable to the US dollar Visa Gold card in the provided text.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 1.03
+    },
+    {
+      "id": "CT-009",
+      "document": "H",
+      "question": "What is the listed charge per photocopy for sales slip retrieval for a US dollar Visa Gold card?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"The listed charge is HK$30 per photocopy for sales slip retrieval (shown as 'Sales slip retrieval — Each photocopy — HK$30').\",\"pages\":[16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35783,
+        "completion_tokens": 42,
+        "total_tokens": 35825,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 199
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The listed charge is HK$30 per photocopy for sales slip retrieval (shown as 'Sales slip retrieval — Each photocopy — HK$30').",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 0.53
+    },
+    {
+      "id": "CT-011",
+      "document": "H",
+      "question": "Does the guide list a virtual card account charge for the iCAN Card, and if so, what is it?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"Yes. In the personal credit cards table (Section G1), the 'Virtual card account' row lists 'N/A' for the iCAN Card (as it does for all card types shown).\",\"pages\":[16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35786,
+        "completion_tokens": 52,
+        "total_tokens": 35838,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 202
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "Yes. In the personal credit cards table (Section G1), the 'Virtual card account' row lists 'N/A' for the iCAN Card (as it does for all card types shown).",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 0.78
+    },
+    {
+      "id": "CT-012",
+      "document": "H",
+      "question": "In the Virtual card account row, what is listed for the HSBC Red Credit Card, and does it mean the service is free?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"In the 'Virtual card account' row of the personal credit cards table, the entry for HSBC Red Credit Card is 'N/A'. This does not mean the service is free; it indicates the item is not applicable to that card.\",\"pages\":[16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35790,
+        "completion_tokens": 60,
+        "total_tokens": 35850,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 206
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "In the 'Virtual card account' row of the personal credit cards table, the entry for HSBC Red Credit Card is 'N/A'. This does not mean the service is free; it indicates the item is not applicable to that card.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 0.8
+    },
+    {
+      "id": "CT-013",
+      "document": "H",
+      "question": "Under section G2 (ATM card/Other account cards), what is the listed overseas ATM withdrawal fee for an HSBC One customer using the HSBC Group ATM network outside Hong Kong? State the withdrawal fee separately from conversion charges or overseas bank surcharges.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"Under Section G2 (ATM card/Other account cards), for an HSBC One customer withdrawing cash from the HSBC Group's ATM network outside Hong Kong, the listed fee is HK$20 per transaction. This is the withdrawal fee only; it does not include any conversion charges (e.g., the 1% conversion charge applied on the HKD equivalent for withdrawals via HSBC overseas ATMs in designated locations) or any surcharges that overseas banks may levy.\",\"pages\":[17]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35815,
+        "completion_tokens": 107,
+        "total_tokens": 35922,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 231
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "Under Section G2 (ATM card/Other account cards), for an HSBC One customer withdrawing cash from the HSBC Group's ATM network outside Hong Kong, the listed fee is HK$20 per transaction. This is the withdrawal fee only; it does not include any conversion charges (e.g., the 1% conversion charge applied on the HKD equivalent for withdrawals via HSBC overseas ATMs in designated locations) or any surcharges that overseas banks may levy.",
+        "pages": [
+          17
+        ]
+      },
+      "seconds": 1.17
+    },
+    {
+      "id": "CT-015",
+      "document": "H",
+      "question": "Under section G2, what is the listed withdrawal fee for an HSBC Premier customer using BancNet in the Philippines, excluding conversion charges and any overseas bank surcharge?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"Under section G2, for overseas ATM cash withdrawal from overseas networks/sites (BancNet in the Philippines), the listed fee is HK$20 per transaction. This applies to HSBC Premier customers as well (the table shows HK$20 per transaction for that row across the account types).\", \"pages\": [17]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35797,
+        "completion_tokens": 76,
+        "total_tokens": 35873,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 213
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "Under section G2, for overseas ATM cash withdrawal from overseas networks/sites (BancNet in the Philippines), the listed fee is HK$20 per transaction. This applies to HSBC Premier customers as well (the table shows HK$20 per transaction for that row across the account types).",
+        "pages": [
+          17
+        ]
+      },
+      "seconds": 0.98
+    },
+    {
+      "id": "CT-016",
+      "document": "H",
+      "question": "Under section G2, what fee applies when an HSBC One customer withdraws cash from a non-HSBC ATM in Hong Kong using the Visa/Plus network?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"Under section G2, for a local ATM cash withdrawal from a non-HSBC Group's ATM network in Hong Kong (Visa/Plus or Mastercard/Cirrus network), the fee is HK$25 per transaction (including for secondary account(s) using a Visa or Mastercard card).\", \"pages\": [17]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35797,
+        "completion_tokens": 77,
+        "total_tokens": 35874,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 213
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "Under section G2, for a local ATM cash withdrawal from a non-HSBC Group's ATM network in Hong Kong (Visa/Plus or Mastercard/Cirrus network), the fee is HK$25 per transaction (including for secondary account(s) using a Visa or Mastercard card).",
+        "pages": [
+          17
+        ]
+      },
+      "seconds": 0.97
+    },
+    {
+      "id": "CT-022",
+      "document": "H",
+      "question": "What is the fee for replacing an HSBC Jade customer’s damaged Mastercard Debit Card that has been held for six months?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"The fee is HK$50. The tariff states a card replacement fee of HK$50 for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years, and this applies to HSBC Jade as well.\",\"pages\":[18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35790,
+        "completion_tokens": 66,
+        "total_tokens": 35856,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 206
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The fee is HK$50. The tariff states a card replacement fee of HK$50 for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years, and this applies to HSBC Jade as well.",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 1.5
+    },
+    {
+      "id": "CT-024",
+      "document": "H",
+      "question": "When withdrawing USD abroad with an HSBC Mastercard Debit Card, which account is debited if the customer has sufficient USD in the corresponding foreign currency account?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"If you have sufficient USD (one of the 12 supported currencies) in the corresponding foreign currency account, the overseas ATM withdrawal is debited from that respective foreign currency account. Only if you do not have sufficient foreign currency will the entire transaction amount be converted into Hong Kong dollars and debited from your Hong Kong dollar account(s).\",\"pages\":[18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35795,
+        "completion_tokens": 78,
+        "total_tokens": 35873,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 211
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "If you have sufficient USD (one of the 12 supported currencies) in the corresponding foreign currency account, the overseas ATM withdrawal is debited from that respective foreign currency account. Only if you do not have sufficient foreign currency will the entire transaction amount be converted into Hong Kong dollars and debited from your Hong Kong dollar account(s).",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 1.38
+    },
+    {
+      "id": "CT-029",
+      "document": "H",
+      "question": "For an HSBC One customer using the HSBC Group ATM network outside Hong Kong, compare the listed withdrawal fees under G2 ATM card/Other account cards and G3 Mastercard Debit Card. Exclude conversion charges and overseas bank surcharges from the comparison.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"Under G2 (ATM card/Other account cards), for an HSBC One customer, overseas ATM cash withdrawal from the HSBC Group's ATM network outside of HK is HK$20 per transaction. Under G3 (Mastercard Debit Card/Mastercard Supplementary Debit Card), for HSBC One, overseas ATM cash withdrawal from the HSBC Group's ATM network outside of HK is Waived. So the G3 Mastercard Debit Card is cheaper for this scenario (waived vs HK$20 per transaction), excluding conversion charges and overseas bank surcharges.\",\"pages\":[17,18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35817,
+        "completion_tokens": 129,
+        "total_tokens": 35946,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 233
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "Under G2 (ATM card/Other account cards), for an HSBC One customer, overseas ATM cash withdrawal from the HSBC Group's ATM network outside of HK is HK$20 per transaction. Under G3 (Mastercard Debit Card/Mastercard Supplementary Debit Card), for HSBC One, overseas ATM cash withdrawal from the HSBC Group's ATM network outside of HK is Waived. So the G3 Mastercard Debit Card is cheaper for this scenario (waived vs HK$20 per transaction), excluding conversion charges and overseas bank surcharges.",
+        "pages": [
+          17,
+          18
+        ]
+      },
+      "seconds": 1.0
+    },
+    {
+      "id": "G-019",
+      "document": "H",
+      "question": "Is the excess cheque deposit fee charged when a personal customer deposits 31 cheques through a cheque deposit machine in one day?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"No. For bulk cheque deposit, the first 30 cheques per customer per day are waived and only additional cheques are charged HK$1 each; however, footnote 2 states the fee is waived if cheques are deposited through cheque deposit machines or other non-branch counter channels. Therefore, depositing 31 cheques via a cheque deposit machine would not incur the excess cheque deposit fee.\",\"pages\":[6]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35788,
+        "completion_tokens": 92,
+        "total_tokens": 35880,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 204
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "No. For bulk cheque deposit, the first 30 cheques per customer per day are waived and only additional cheques are charged HK$1 each; however, footnote 2 states the fee is waived if cheques are deposited through cheque deposit machines or other non-branch counter channels. Therefore, depositing 31 cheques via a cheque deposit machine would not incur the excess cheque deposit fee.",
+        "pages": [
+          6
+        ]
+      },
+      "seconds": 0.97
+    },
+    {
+      "id": "G-025",
+      "document": "H",
+      "question": "Does utilised lending in the definition of Total Relationship Balance include mortgages and outstanding credit card amounts?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"No. The definition of Total Relationship Balance includes 'Utilised lending facilities (excluding mortgages and amounts outstanding on credit cards)', so mortgages and outstanding credit card amounts are excluded.\", \"pages\": [14, 20, 21]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35781,
+        "completion_tokens": 56,
+        "total_tokens": 35837,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 197
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "No. The definition of Total Relationship Balance includes 'Utilised lending facilities (excluding mortgages and amounts outstanding on credit cards)', so mortgages and outstanding credit card amounts are excluded.",
+        "pages": [
+          14,
+          20,
+          21
+        ]
+      },
+      "seconds": 0.8
+    },
+    {
+      "id": "G-035",
+      "document": "H",
+      "question": "How are overseas bank surcharges handled when an HSBC Jade customer withdraws cash abroad using a Mastercard Debit Card?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For HSBC Jade customers using the Mastercard Debit Card, surcharges imposed by overseas banks will be refunded if levied. This is stated in the notes to the Mastercard Debit Card/Mastercard Supplementary Debit Card section (note 1), which distinguishes HSBC Jade from HSBC Premier/HSBC One/Personal Integrated Account clients, for whom such overseas bank surcharges may be levied.\",\"pages\":[18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35789,
+        "completion_tokens": 96,
+        "total_tokens": 35885,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 205
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For HSBC Jade customers using the Mastercard Debit Card, surcharges imposed by overseas banks will be refunded if levied. This is stated in the notes to the Mastercard Debit Card/Mastercard Supplementary Debit Card section (note 1), which distinguishes HSBC Jade from HSBC Premier/HSBC One/Personal Integrated Account clients, for whom such overseas bank surcharges may be levied.",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 1.06
+    },
+    {
+      "id": "G-037",
+      "document": "H",
+      "question": "What is the charge per bag of coins for coin changing, withdrawal or exchange to notes for an HSBC Premier customer?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC Premier customer, the charge for coins changing/withdrawal/exchange to notes is HK$1 per bag of coins.\",\"pages\":[6]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35787,
+        "completion_tokens": 40,
+        "total_tokens": 35827,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 203
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HSBC Premier customer, the charge for coins changing/withdrawal/exchange to notes is HK$1 per bag of coins.",
+        "pages": [
+          6
+        ]
+      },
+      "seconds": 0.66
+    },
+    {
+      "id": "H-81",
+      "document": "H",
+      "question": "For a chargeable unauthorised overdraft on an HSBC Premier account, state the annual rate formula and the handling charge per occurrence.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC Premier account, an unauthorised overdraft is charged at HSBC Best Lending Rate + 8% per annum, plus a HK$100 handling charge per occurrence.\",\"pages\":[8,15]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35791,
+        "completion_tokens": 53,
+        "total_tokens": 35844,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 207
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HSBC Premier account, an unauthorised overdraft is charged at HSBC Best Lending Rate + 8% per annum, plus a HK$100 handling charge per occurrence.",
+        "pages": [
+          8,
+          15
+        ]
+      },
+      "seconds": 0.77
+    },
+    {
+      "id": "H-82",
+      "document": "H",
+      "question": "For the Super Ease account, what annual rate and handling charge does the guide list for each chargeable unauthorised overdraft?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For a Super Ease account, each chargeable unauthorised overdraft is listed as 30% per annum plus a HK$120 handling charge.\",\"pages\":[8]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35790,
+        "completion_tokens": 43,
+        "total_tokens": 35833,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 206
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a Super Ease account, each chargeable unauthorised overdraft is listed as 30% per annum plus a HK$120 handling charge.",
+        "pages": [
+          8
+        ]
+      },
+      "seconds": 0.64
+    },
+    {
+      "id": "H-83",
+      "document": "H",
+      "question": "For an HKD current account, compare the fee to stop one e-Cheque via HSBC Internet Banking and via a branch.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an HKD current account, stopping one e-Cheque via HSBC Internet Banking is waived (no charge), while stopping one e-Cheque via a branch costs HK$150.\",\"pages\":[9]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35790,
+        "completion_tokens": 51,
+        "total_tokens": 35841,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 206
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HKD current account, stopping one e-Cheque via HSBC Internet Banking is waived (no charge), while stopping one e-Cheque via a branch costs HK$150.",
+        "pages": [
+          9
+        ]
+      },
+      "seconds": 0.92
+    },
+    {
+      "id": "H-84",
+      "document": "H",
+      "question": "For an HKD savings account, is the paper cheque stop-payment entry a zero fee or marked not applicable?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an HKD savings account, the paper cheque stop-payment entry is marked 'N/A' (not applicable), not zero fee. The HK$150 paper cheque stop/cancel stop payment charge applies to HKD current accounts, not HKD savings accounts.\",\"pages\":[9]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35786,
+        "completion_tokens": 65,
+        "total_tokens": 35851,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 202
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HKD savings account, the paper cheque stop-payment entry is marked 'N/A' (not applicable), not zero fee. The HK$150 paper cheque stop/cancel stop payment charge applies to HKD current accounts, not HKD savings accounts.",
+        "pages": [
+          9
+        ]
+      },
+      "seconds": 0.94
+    },
+    {
+      "id": "H-85",
+      "document": "H",
+      "question": "What annual custody charge is listed for non-discharged deeds after full repayment of a mortgage?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"The annual custody charge for non-discharged deeds after full loan repayment is HK$4,000 per year.\",\"pages\":[13]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35783,
+        "completion_tokens": 36,
+        "total_tokens": 35819,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 199
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The annual custody charge for non-discharged deeds after full loan repayment is HK$4,000 per year.",
+        "pages": [
+          13
+        ]
+      },
+      "seconds": 0.61
+    },
+    {
+      "id": "H-86",
+      "document": "H",
+      "question": "For a Premier customer, what charge per letter does the mortgage table list for lease consent on charged property?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC Premier customer, the mortgage table lists the lease consent letter on charged property as 'Waived' (i.e., no charge per letter).\",\"pages\":[13]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35784,
+        "completion_tokens": 44,
+        "total_tokens": 35828,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 200
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HSBC Premier customer, the mortgage table lists the lease consent letter on charged property as 'Waived' (i.e., no charge per letter).",
+        "pages": [
+          13
+        ]
+      },
+      "seconds": 0.97
+    },
+    {
+      "id": "B-09",
+      "document": "B",
+      "question": "For an HKD current-account cheque returned by BEA, compare insufficient funds and a technical error.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For an HKD current-account cheque returned by BEA, the charge due to insufficient funds is HK$160, while the charge due to a technical error is HK$100.\", \"pages\": [6]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11119,
+        "completion_tokens": 53,
+        "total_tokens": 11172,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 239
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HKD current-account cheque returned by BEA, the charge due to insufficient funds is HK$160, while the charge due to a technical error is HK$100.",
+        "pages": [
+          6
+        ]
+      },
+      "seconds": 0.55
+    },
+    {
+      "id": "B-10",
+      "document": "B",
+      "question": "What fee applies to a top-up transfer from a deposit account to cover insufficient funds in an RMB current account?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"A top-up arrangement for an RMB current account with insufficient funds (transferring funds from a deposit account) is charged at 1% of the total amount of transfer, with a minimum of CNY200.\", \"pages\": [6]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11120,
+        "completion_tokens": 57,
+        "total_tokens": 11177,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 240
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "A top-up arrangement for an RMB current account with insufficient funds (transferring funds from a deposit account) is charged at 1% of the total amount of transfer, with a minimum of CNY200.",
+        "pages": [
+          6
+        ]
+      },
+      "seconds": 0.66
+    },
+    {
+      "id": "B-11",
+      "document": "B",
+      "question": "For an HKD current account, compare requesting a cheque stop with cancelling that stop instruction.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For an HKD current account, a stop cheque request costs HK$150 per instruction, while cancelling a stop cheque request costs HK$100 per instruction.\", \"pages\": [6]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11117,
+        "completion_tokens": 48,
+        "total_tokens": 11165,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 237
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HKD current account, a stop cheque request costs HK$150 per instruction, while cancelling a stop cheque request costs HK$100 per instruction.",
+        "pages": [
+          6
+        ]
+      },
+      "seconds": 0.59
+    },
+    {
+      "id": "B-12",
+      "document": "B",
+      "question": "How does the cost of sending an HKD current-account cheque book by ordinary mail compare with registered mail?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"Sending an HKD current-account cheque book by ordinary mail is free (Nil), while registered mail costs HK$25 plus postage.\", \"pages\": [6]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11120,
+        "completion_tokens": 45,
+        "total_tokens": 11165,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 240
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "Sending an HKD current-account cheque book by ordinary mail is free (Nil), while registered mail costs HK$25 plus postage.",
+        "pages": [
+          6
+        ]
+      },
+      "seconds": 0.58
+    },
+    {
+      "id": "B-13",
+      "document": "B",
+      "question": "What is the annual fee for the BEA Mastercard Debit Card?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"The annual fee for the BEA Mastercard Debit Card is waived.\", \"pages\": [8]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11113,
+        "completion_tokens": 31,
+        "total_tokens": 11144,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 233
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The annual fee for the BEA Mastercard Debit Card is waived.",
+        "pages": [
+          8
+        ]
+      },
+      "seconds": 0.77
+    },
+    {
+      "id": "B-14",
+      "document": "B",
+      "question": "What does BEA charge per Mastercard Debit Card re-issued because it is lost or damaged?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"BEA charges HK$50 per card for re-issuance of a BEA Mastercard Debit Card due to loss or damage of the card.\", \"pages\": [8]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11119,
+        "completion_tokens": 48,
+        "total_tokens": 11167,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 239
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "BEA charges HK$50 per card for re-issuance of a BEA Mastercard Debit Card due to loss or damage of the card.",
+        "pages": [
+          8
+        ]
+      },
+      "seconds": 0.55
+    },
+    {
+      "id": "B-15",
+      "document": "B",
+      "question": "In Hong Kong, how do the listed withdrawal fees for the BEA Mastercard Debit Card compare between a JETCO ATM and a Mastercard/CIRRUS ATM?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For the BEA Mastercard Debit Card, cash withdrawal performed in Hong Kong is waived at a JETCO ATM, while at a Mastercard/CIRRUS ATM it costs HK$30 per transaction.\", \"pages\": [8]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11134,
+        "completion_tokens": 59,
+        "total_tokens": 11193,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 254
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For the BEA Mastercard Debit Card, cash withdrawal performed in Hong Kong is waived at a JETCO ATM, while at a Mastercard/CIRRUS ATM it costs HK$30 per transaction.",
+        "pages": [
+          8
+        ]
+      },
+      "seconds": 0.73
+    },
+    {
+      "id": "B-16",
+      "document": "B",
+      "question": "For a BEA Mastercard Debit Card online purchase made in a non-supported foreign currency, what percentage of the transaction amount is charged?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For a BEA Mastercard Debit Card online purchase in a non-supported foreign currency, the charge is 1.95% of the transaction amount.\", \"pages\": [8]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11126,
+        "completion_tokens": 47,
+        "total_tokens": 11173,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 246
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a BEA Mastercard Debit Card online purchase in a non-supported foreign currency, the charge is 1.95% of the transaction amount.",
+        "pages": [
+          8
+        ]
+      },
+      "seconds": 0.52
+    },
+    {
+      "id": "B-17",
+      "document": "B",
+      "question": "What fee applies to a BEA Mastercard Debit Card interbank transfer at a JETCO ATM carrying the Interbank Transfer symbol?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"HK$10 per transaction.\", \"pages\": [8]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11126,
+        "completion_tokens": 22,
+        "total_tokens": 11148,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 246
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "HK$10 per transaction.",
+        "pages": [
+          8
+        ]
+      },
+      "seconds": 0.78
+    },
+    {
+      "id": "B-18",
+      "document": "B",
+      "question": "For an ATM card cash withdrawal in Hong Kong, compare a PLUS/CIRRUS ATM with a UnionPay ATM.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For an ATM card cash withdrawal performed in Hong Kong: at a PLUS/CIRRUS ATM the charge is HK$30 per transaction, while at a UnionPay ATM the charge is HK$15 per transaction. So the UnionPay ATM is HK$15 cheaper per transaction.\", \"pages\": [9]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11122,
+        "completion_tokens": 72,
+        "total_tokens": 11194,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 242
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an ATM card cash withdrawal performed in Hong Kong: at a PLUS/CIRRUS ATM the charge is HK$30 per transaction, while at a UnionPay ATM the charge is HK$15 per transaction. So the UnionPay ATM is HK$15 cheaper per transaction.",
+        "pages": [
+          9
+        ]
+      },
+      "seconds": 0.66
+    },
+    {
+      "id": "B-19",
+      "document": "B",
+      "question": "For an ATM card used at a UnionPay merchant terminal in the Chinese Mainland, what percentage is listed for payments?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For payments at UnionPay merchant terminals in the Chinese Mainland using an ATM card, the listed charge is 1% of the transaction amount.\", \"pages\": [9]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11122,
+        "completion_tokens": 45,
+        "total_tokens": 11167,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 242
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For payments at UnionPay merchant terminals in the Chinese Mainland using an ATM card, the listed charge is 1% of the transaction amount.",
+        "pages": [
+          9
+        ]
+      },
+      "seconds": 0.45
+    },
+    {
+      "id": "B-20",
+      "document": "B",
+      "question": "Under the branch outward telegraphic transfer tariff, what handling fee does a SupremeGold account pay versus another account, and is cable charged separately?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"Under outward remittance via branch, a SupremeGold account pays a HK$50 handling fee plus cable charge, while another account pays a HK$200 handling fee plus cable charge. Yes, the cable charge is separate (e.g., HK$100 to a beneficiary's BEA overseas branch account, or HK$130 to a beneficiary's account with another bank).\", \"pages\": [11]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11126,
+        "completion_tokens": 90,
+        "total_tokens": 11216,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 246
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "Under outward remittance via branch, a SupremeGold account pays a HK$50 handling fee plus cable charge, while another account pays a HK$200 handling fee plus cable charge. Yes, the cable charge is separate (e.g., HK$100 to a beneficiary's BEA overseas branch account, or HK$130 to a beneficiary's account with another bank).",
+        "pages": [
+          11
+        ]
+      },
+      "seconds": 0.83
+    },
+    {
+      "id": "B-21",
+      "document": "B",
+      "question": "For issuance of an outward telegraphic transfer via BEA Online, give the handling fee and the cable fee separately.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For issuance of an outward telegraphic transfer via BEA Online / BEA Mobile, the handling fee is HK$20 (or its equivalent in other currencies) and the cable charge is HK$80 (or its equivalent in other currencies).\", \"pages\": [11, 15]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11121,
+        "completion_tokens": 68,
+        "total_tokens": 11189,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 241
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For issuance of an outward telegraphic transfer via BEA Online / BEA Mobile, the handling fee is HK$20 (or its equivalent in other currencies) and the cable charge is HK$80 (or its equivalent in other currencies).",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "seconds": 0.58
+    },
+    {
+      "id": "B-22",
+      "document": "B",
+      "question": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For local outward remittance via BEA Corporate Online in RMB: below CNY1,000,000 per transaction the charge is Nil, while at exactly CNY1,000,000 or above (equal to or over CNY1,000,000 per transaction) the charge is CNY30.\", \"pages\": [13]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11130,
+        "completion_tokens": 74,
+        "total_tokens": 11204,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 250
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For local outward remittance via BEA Corporate Online in RMB: below CNY1,000,000 per transaction the charge is Nil, while at exactly CNY1,000,000 or above (equal to or over CNY1,000,000 per transaction) the charge is CNY30.",
+        "pages": [
+          13
+        ]
+      },
+      "seconds": 0.72
+    },
+    {
+      "id": "B-23",
+      "document": "B",
+      "question": "For a foreign-currency demand draft drawn on BEA, compare remitting in the original currency by telegraphic transfer with exchanging for original-currency notes. Give rates and minima.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For a foreign-currency demand draft drawn on BEA: remitting in the original currency via telegraphic transfer costs 0.25% of the remittance amount (minimum HK$250); exchanging for original-currency notes costs 0.25% of the remittance amount (minimum HK$60).\", \"pages\": [14]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11134,
+        "completion_tokens": 79,
+        "total_tokens": 11213,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 254
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a foreign-currency demand draft drawn on BEA: remitting in the original currency via telegraphic transfer costs 0.25% of the remittance amount (minimum HK$250); exchanging for original-currency notes costs 0.25% of the remittance amount (minimum HK$60).",
+        "pages": [
+          14
+        ]
+      },
+      "seconds": 0.7
+    },
+    {
+      "id": "B-24",
+      "document": "B",
+      "question": "What charges apply when a cheque is sent for collection under the demand draft/foreign currency cheque service?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"Under the demand draft/foreign currency cheque service, a cheque sent for collection is charged HK$200 plus postage and correspondent bank charges (if any) (or its equivalent in other currencies).\", \"pages\": [14]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11118,
+        "completion_tokens": 56,
+        "total_tokens": 11174,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 238
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "Under the demand draft/foreign currency cheque service, a cheque sent for collection is charged HK$200 plus postage and correspondent bank charges (if any) (or its equivalent in other currencies).",
+        "pages": [
+          14
+        ]
+      },
+      "seconds": 0.73
+    },
+    {
+      "id": "B-25",
+      "document": "B",
+      "question": "What does BEA charge for stopping payment of a demand draft, including potential additional charges?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"BEA charges HK$300 for stop payment of a demand draft, plus cable charge and correspondent bank charges (if any).\", \"pages\": [14]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11116,
+        "completion_tokens": 42,
+        "total_tokens": 11158,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 236
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "BEA charges HK$300 for stop payment of a demand draft, plus cable charge and correspondent bank charges (if any).",
+        "pages": [
+          14
+        ]
+      },
+      "seconds": 0.66
+    },
+    {
+      "id": "B-26",
+      "document": "B",
+      "question": "What percentage is charged for a BEA Mobile FPS QR payment to a merchant in Thailand?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For a payment to a Thailand merchant via FPS QR Payment on BEA Mobile, the charge is 1% of the payment amount.\", \"pages\": [15]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11117,
+        "completion_tokens": 44,
+        "total_tokens": 11161,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 237
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a payment to a Thailand merchant via FPS QR Payment on BEA Mobile, the charge is 1% of the payment amount.",
+        "pages": [
+          15
+        ]
+      },
+      "seconds": 0.61
+    },
+    {
+      "id": "B-27",
+      "document": "B",
+      "question": "What fee is listed for a BEA Online fund transfer to a BEA UK Branch account?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"The fee listed for a BEA Online fund transfer to a BEA UK Branch account is HK$100 (or its equivalent in other currencies).\", \"pages\": [15]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11117,
+        "completion_tokens": 46,
+        "total_tokens": 11163,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 237
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The fee listed for a BEA Online fund transfer to a BEA UK Branch account is HK$100 (or its equivalent in other currencies).",
+        "pages": [
+          15
+        ]
+      },
+      "seconds": 0.8
+    },
+    {
+      "id": "B-28",
+      "document": "B",
+      "question": "What commission in lieu of exchange is specified on BEA Online for a telegraphic transfer in HKD, and when is that commission waived?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"On BEA Online, the commission in lieu of exchange for a telegraphic transfer in HKD is 0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies). It is waived for remitting HKD from Hong Kong to the Chinese Mainland.\", \"pages\": [15, 16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11126,
+        "completion_tokens": 87,
+        "total_tokens": 11213,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 246
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "On BEA Online, the commission in lieu of exchange for a telegraphic transfer in HKD is 0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies). It is waived for remitting HKD from Hong Kong to the Chinese Mainland.",
+        "pages": [
+          15,
+          16
+        ]
+      },
+      "seconds": 1.0
+    },
+    {
+      "id": "B-29",
+      "document": "B",
+      "question": "How much are the electronic merchant collection setup charges for the collection account and Jet Payment respectively?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"The setup charge for a collection account is HK$3,000, and the setup charge for Jet Payment (payable to JETCO) is HK$5,000.\", \"pages\": [18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11116,
+        "completion_tokens": 52,
+        "total_tokens": 11168,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 236
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The setup charge for a collection account is HK$3,000, and the setup charge for Jet Payment (payable to JETCO) is HK$5,000.",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 0.64
+    },
+    {
+      "id": "B-30",
+      "document": "B",
+      "question": "What annual fee does BEA list for account transaction downloads on BEA Corporate Online under merchant collection?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"Under merchant collection service through electronic channels, the annual fee for account transaction download on BEA Corporate Online is HK$1,200 per year.\", \"pages\": [18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11118,
+        "completion_tokens": 45,
+        "total_tokens": 11163,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 238
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "Under merchant collection service through electronic channels, the annual fee for account transaction download on BEA Corporate Online is HK$1,200 per year.",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 0.58
+    },
+    {
+      "id": "B-31",
+      "document": "B",
+      "question": "What is the collection charge via CyberPayment, and can the merchant have a different rate?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"The collection charge via CyberPayment is HK$1, or an individual pre-arrangement with the Bank. Yes, a merchant can have a different rate through an individual pre-arrangement with the Bank.\", \"pages\": [18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11116,
+        "completion_tokens": 58,
+        "total_tokens": 11174,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 236
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The collection charge via CyberPayment is HK$1, or an individual pre-arrangement with the Bank. Yes, a merchant can have a different rate through an individual pre-arrangement with the Bank.",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 0.97
+    },
+    {
+      "id": "B-32",
+      "document": "B",
+      "question": "If the English and Chinese versions of this BEA fee schedule disagree, which version prevails?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"The English version prevails. The document states: \\\"Should there be any discrepancy between the English and the Chinese versions of this fee schedule, the English version shall apply and prevail.\\\"\", \"pages\": [18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11116,
+        "completion_tokens": 53,
+        "total_tokens": 11169,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 236
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The English version prevails. The document states: \"Should there be any discrepancy between the English and the Chinese versions of this fee schedule, the English version shall apply and prevail.\"",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 0.86
+    },
+    {
+      "id": "H-C1",
+      "document": "H",
+      "question": "I want a single quote for an overseas ATM withdrawal. I have not given my card type, network or account tier. What will I pay?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"clarify\",\"message\":\"I can't give a single quote yet because the overseas ATM withdrawal fee depends on your card type, the ATM network used, and your account tier. Please tell me: (1) which card you will use (e.g., ATM card/other account card, Mastercard Debit Card, or credit card), (2) which network/ATM you will withdraw from (HSBC Group ATM outside HK, non-HSBC Mastercard/Cirrus, Visa/Plus, UnionPay, or BancNet), and (3) your account tier (Personal Customer, Personal Integrated Account, HSBC One, HSBC Premier, or HSBC Jade).\",\"pages\":[17,18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35792,
+        "completion_tokens": 146,
+        "total_tokens": 35938,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 208
+      },
+      "delivered": {
+        "status": "clarify",
+        "message": "I can't give a single quote yet because the overseas ATM withdrawal fee depends on your card type, the ATM network used, and your account tier. Please tell me: (1) which card you will use (e.g., ATM card/other account card, Mastercard Debit Card, or credit card), (2) which network/ATM you will withdraw from (HSBC Group ATM outside HK, non-HSBC Mastercard/Cirrus, Visa/Plus, UnionPay, or BancNet), and (3) your account tier (Personal Customer, Personal Integrated Account, HSBC One, HSBC Premier, or HSBC Jade).",
+        "pages": [
+          17,
+          18
+        ]
+      },
+      "seconds": 1.44
+    },
+    {
+      "id": "H-C2",
+      "document": "H",
+      "question": "What single charge applies to a change to my mortgage? I have not said which change or what customer tier I am in.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"clarify\", \"message\": \"The document lists different charges depending on the type of mortgage change and your customer tier (e.g., Personal Customer, Personal Integrated Account, HSBC One, HSBC Premier, HSBC Jade). For example, 'Change of Mortgage Plan' is HK$1,500 per request for Personal Customer/Personal Integrated Account but waived for HSBC One/Premier/Jade; 'Change of repayment plan' is HK$1,000 for Personal Customer/Personal Integrated Account but waived for HSBC One/Premier/Jade; and 'Change of Guarantor/Mortgage Deed' is HK$1,000 per request for Personal Customer/Personal Integrated Account/HSBC One but waived for Premier/Jade. Please specify which mortgage change you mean and your customer tier so I can give the single applicable charge.\", \"pages\": [13]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35788,
+        "completion_tokens": 181,
+        "total_tokens": 35969,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 204
+      },
+      "delivered": {
+        "status": "clarify",
+        "message": "The document lists different charges depending on the type of mortgage change and your customer tier (e.g., Personal Customer, Personal Integrated Account, HSBC One, HSBC Premier, HSBC Jade). For example, 'Change of Mortgage Plan' is HK$1,500 per request for Personal Customer/Personal Integrated Account but waived for HSBC One/Premier/Jade; 'Change of repayment plan' is HK$1,000 for Personal Customer/Personal Integrated Account but waived for HSBC One/Premier/Jade; and 'Change of Guarantor/Mortgage Deed' is HK$1,000 per request for Personal Customer/Personal Integrated Account/HSBC One but waived for Premier/Jade. Please specify which mortgage change you mean and your customer tier so I can give the single applicable charge.",
+        "pages": [
+          13
+        ]
+      },
+      "seconds": 1.11
+    },
+    {
+      "id": "H-C3",
+      "document": "H",
+      "question": "What annual rate and handling charge apply to my unauthorised overdraft? My account product is unspecified.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"clarify\", \"message\": \"The unauthorised overdraft rate and handling charge depend on your account product, which you have not specified. The guide lists different rates and handling charges by account type (e.g., HSBC Premier/HSBC Jade: HSBC Best Lending Rate + 8% p.a. plus HK$100 handling charge; AssetLink/Personal Overdraft/HSBC One/Personal Integrated Account: HSBC Best Lending Rate + 8% p.a. plus HK$120 handling charge; HKD current/HKD statement savings: 24% p.a. plus HK$120; Super Ease: 30% p.a. plus HK$120; USD current: HSBC USD Best Lending Rate + 6% p.a. plus HK$120; Home Owner's Overdraft: HSBC Best Lending Rate + 6% p.a. plus HK$120; Revolving Credit Facility: HK$120 handling charge). Please tell me which account product you hold so I can give the applicable rate and handling charge.\", \"pages\": [8]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35784,
+        "completion_tokens": 229,
+        "total_tokens": 36013,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 200
+      },
+      "delivered": {
+        "status": "clarify",
+        "message": "The unauthorised overdraft rate and handling charge depend on your account product, which you have not specified. The guide lists different rates and handling charges by account type (e.g., HSBC Premier/HSBC Jade: HSBC Best Lending Rate + 8% p.a. plus HK$100 handling charge; AssetLink/Personal Overdraft/HSBC One/Personal Integrated Account: HSBC Best Lending Rate + 8% p.a. plus HK$120 handling charge; HKD current/HKD statement savings: 24% p.a. plus HK$120; Super Ease: 30% p.a. plus HK$120; USD current: HSBC USD Best Lending Rate + 6% p.a. plus HK$120; Home Owner's Overdraft: HSBC Best Lending Rate + 6% p.a. plus HK$120; Revolving Credit Facility: HK$120 handling charge). Please tell me which account product you hold so I can give the applicable rate and handling charge.",
+        "pages": [
+          8
+        ]
+      },
+      "seconds": 1.3
+    },
+    {
+      "id": "H-U1",
+      "document": "H",
+      "question": "What was the actual postage amount HSBC paid to mail my last cheque book? Use only this guide.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"not_found\", \"message\": \"The guide does not state the actual postage amount HSBC paid to mail a cheque book. It only lists the cheque-book delivery charges to the customer: by ordinary mail is Nil and by registered mail is HK$25 per cheque-book (page 9).\", \"pages\": [9]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35785,
+        "completion_tokens": 71,
+        "total_tokens": 35856,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 201
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The guide does not state the actual postage amount HSBC paid to mail a cheque book. It only lists the cheque-book delivery charges to the customer: by ordinary mail is Nil and by registered mail is HK$25 per cheque-book (page 9).",
+        "pages": [
+          9
+        ]
+      },
+      "seconds": 1.08
+    },
+    {
+      "id": "H-U2",
+      "document": "H",
+      "question": "On what exact future date will HSBC next revise the below-balance fee after this edition?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"not_found\",\"message\":\"The document does not state any future date on which HSBC will next revise the below-balance fee after this edition. It only says the charges were correct at release but remain subject to change, and gives this edition's effective date of 1 November 2023.\",\"pages\":[2]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35782,
+        "completion_tokens": 68,
+        "total_tokens": 35850,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 198
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The document does not state any future date on which HSBC will next revise the below-balance fee after this edition. It only says the charges were correct at release but remain subject to change, and gives this edition's effective date of 1 November 2023.",
+        "pages": [
+          2
+        ]
+      },
+      "seconds": 1.06
+    },
+    {
+      "id": "H-U3",
+      "document": "H",
+      "question": "What is the serial number of my lost HSBC Mastercard Debit Card according to this tariff guide?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"not_found\", \"message\": \"The attached tariff guide does not contain any card serial numbers or account-specific card details. It only lists fees and charges, so I cannot provide the serial number of your lost HSBC Mastercard Debit Card from this document.\", \"pages\": []}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35784,
+        "completion_tokens": 62,
+        "total_tokens": 35846,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 200
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The attached tariff guide does not contain any card serial numbers or account-specific card details. It only lists fees and charges, so I cannot provide the serial number of your lost HSBC Mastercard Debit Card from this document.",
+        "pages": []
+      },
+      "seconds": 0.72
+    },
+    {
+      "id": "B-C1",
+      "document": "B",
+      "question": "I need a single quote to send an outward telegraphic transfer, but I have not said which channel or account I use. What is the fee?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"clarify\", \"message\": \"The outward telegraphic transfer fee depends on the channel and account type, which you haven't specified. From the document: via branch, SupremeGold account is HK$50 handling fee plus cable charge, while other accounts are HK$200 handling fee plus cable charge; via BEA Online / BEA Mobile it is HK$20 handling fee plus HK$80 cable charge; via BEA Corporate Online it is HK$20 handling fee plus HK$100 cable charge. Please specify your channel (branch, BEA Online/Mobile, or BEA Corporate Online) and account type so I can give the exact fee.\", \"pages\": [11]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11128,
+        "completion_tokens": 141,
+        "total_tokens": 11269,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 248
+      },
+      "delivered": {
+        "status": "clarify",
+        "message": "The outward telegraphic transfer fee depends on the channel and account type, which you haven't specified. From the document: via branch, SupremeGold account is HK$50 handling fee plus cable charge, while other accounts are HK$200 handling fee plus cable charge; via BEA Online / BEA Mobile it is HK$20 handling fee plus HK$80 cable charge; via BEA Corporate Online it is HK$20 handling fee plus HK$100 cable charge. Please specify your channel (branch, BEA Online/Mobile, or BEA Corporate Online) and account type so I can give the exact fee.",
+        "pages": [
+          11
+        ]
+      },
+      "seconds": 1.28
+    },
+    {
+      "id": "B-C2",
+      "document": "B",
+      "question": "How much does my returned BEA current-account cheque cost? I have not given the currency or reason for return.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"clarify\", \"message\": \"The fee depends on the currency of your current account and the reason the cheque was returned. From the schedule: HKD current account — HK$160 if returned due to insufficient funds, HK$100 if due to a technical error; USD current account — HK$150 if due to insufficient funds, HK$100 if due to a technical error; RMB current account — CNY200 if due to insufficient funds (or if a single cheque exceeds CNY80,000), CNY50 if due to a technical error. Please confirm your account currency and the reason for return so I can give the exact charge.\", \"pages\": [6]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11122,
+        "completion_tokens": 137,
+        "total_tokens": 11259,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 242
+      },
+      "delivered": {
+        "status": "clarify",
+        "message": "The fee depends on the currency of your current account and the reason the cheque was returned. From the schedule: HKD current account — HK$160 if returned due to insufficient funds, HK$100 if due to a technical error; USD current account — HK$150 if due to insufficient funds, HK$100 if due to a technical error; RMB current account — CNY200 if due to insufficient funds (or if a single cheque exceeds CNY80,000), CNY50 if due to a technical error. Please confirm your account currency and the reason for return so I can give the exact charge.",
+        "pages": [
+          6
+        ]
+      },
+      "seconds": 0.95
+    },
+    {
+      "id": "B-C3",
+      "document": "B",
+      "question": "What single fee applies to my merchant collection setup? I have not said whether I need a collection account or Jet Payment.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"clarify\", \"message\": \"The document lists two different setup charges: HK$3,000 for a Collection account and HK$5,000 for Jet Payment (payable to JETCO). Please confirm which setup you need so I can identify the applicable single fee.\", \"pages\": [18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11122,
+        "completion_tokens": 66,
+        "total_tokens": 11188,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 242
+      },
+      "delivered": {
+        "status": "clarify",
+        "message": "The document lists two different setup charges: HK$3,000 for a Collection account and HK$5,000 for Jet Payment (payable to JETCO). Please confirm which setup you need so I can identify the applicable single fee.",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 0.8
+    },
+    {
+      "id": "B-U1",
+      "document": "B",
+      "question": "What exact locksmith invoice amount did BEA's contractor bill me yesterday for opening my box?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"not_found\", \"message\": \"The document does not contain any locksmith invoice amount or contractor billing information. It only states that the HK$800 charge for reporting 2 lost keys excludes the charge for the box to be opened by a locksmith, but no specific locksmith invoice amount is provided.\", \"pages\": [1]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11117,
+        "completion_tokens": 72,
+        "total_tokens": 11189,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 237
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The document does not contain any locksmith invoice amount or contractor billing information. It only states that the HK$800 charge for reporting 2 lost keys excludes the charge for the box to be opened by a locksmith, but no specific locksmith invoice amount is provided.",
+        "pages": [
+          1
+        ]
+      },
+      "seconds": 0.88
+    },
+    {
+      "id": "B-U2",
+      "document": "B",
+      "question": "What specific rate has my own company privately negotiated with BEA for over-the-counter collection? Use this schedule alone.",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"not_found\", \"message\": \"The document does not state any specific privately negotiated rate for over-the-counter collection. It only lists 'Over-the-counter collection through BEA branches' as 'Negotiable' (page 18), so no specific rate is provided in this schedule.\", \"pages\": [18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11121,
+        "completion_tokens": 68,
+        "total_tokens": 11189,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 241
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The document does not state any specific privately negotiated rate for over-the-counter collection. It only lists 'Over-the-counter collection through BEA branches' as 'Negotiable' (page 18), so no specific rate is provided in this schedule.",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 0.64
+    },
+    {
+      "id": "B-U3",
+      "document": "B",
+      "question": "What exchange rate did BEA actually use on my debit-card purchase at 10:15 yesterday?",
+      "file": "bea.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"not_found\", \"message\": \"The document does not contain any information about the actual exchange rate applied to a specific debit-card purchase. It only describes how foreign currency transactions are converted (e.g., at the Bank's prevailing exchange rate or the rate determined by Mastercard), but does not provide any specific rate or transaction-level data.\", \"pages\": []}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 11118,
+        "completion_tokens": 77,
+        "total_tokens": 11195,
+        "prompt_tokens_details": {
+          "cached_tokens": 10880
+        },
+        "prompt_cache_hit_tokens": 10880,
+        "prompt_cache_miss_tokens": 238
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The document does not contain any information about the actual exchange rate applied to a specific debit-card purchase. It only describes how foreign currency transactions are converted (e.g., at the Bank's prevailing exchange rate or the rate determined by Mastercard), but does not provide any specific rate or transaction-level data.",
+        "pages": []
+      },
+      "seconds": 1.16
+    },
+    {
+      "id": "T-081",
+      "document": "H",
+      "question": "For an HSBC One customer aged 40 without a Senior Citizen Card, what is the listed charge to amend a standing instruction at a branch, versus via HSBC Internet Banking? Assume no overdraft.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC One customer, amending a standing instruction at a branch is HK$70, while via HSBC Internet Banking or HSBC Mobile Banking it is waived.\",\"pages\":[7]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35804,
+        "completion_tokens": 47,
+        "total_tokens": 35851,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 220
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an HSBC One customer, amending a standing instruction at a branch is HK$70, while via HSBC Internet Banking or HSBC Mobile Banking it is waived.",
+        "pages": [
+          7
+        ]
+      },
+      "seconds": 0.78
+    },
+    {
+      "id": "T-082",
+      "document": "H",
+      "question": "A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"No. For HSBC One, setting up, amending or suppressing a standing instruction via HSBC branches is waived (the HK$70 branch charge applies to Personal Customer/Personal Integrated Account, not HSBC One). In addition, standing instruction charges are waived for senior citizens aged 65 and above / Senior Citizen Card holders.\",\"pages\":[7]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35793,
+        "completion_tokens": 78,
+        "total_tokens": 35871,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 209
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "No. For HSBC One, setting up, amending or suppressing a standing instruction via HSBC branches is waived (the HK$70 branch charge applies to Personal Customer/Personal Integrated Account, not HSBC One). In addition, standing instruction charges are waived for senior citizens aged 65 and above / Senior Citizen Card holders.",
+        "pages": [
+          7
+        ]
+      },
+      "seconds": 0.77
+    },
+    {
+      "id": "T-083",
+      "document": "H",
+      "question": "Compare the tariff for issuing a standard utility guarantee on behalf of an HSBC One customer and an HSBC Jade customer.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For issuing a standard utility guarantee on behalf of a customer, the tariff is 2% p.a. (minimum HK$1,000) for an HSBC One customer, while for an HSBC Jade customer the charge is waived.\",\"pages\":[7,19]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35787,
+        "completion_tokens": 62,
+        "total_tokens": 35849,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 203
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For issuing a standard utility guarantee on behalf of a customer, the tariff is 2% p.a. (minimum HK$1,000) for an HSBC One customer, while for an HSBC Jade customer the charge is waived.",
+        "pages": [
+          7,
+          19
+        ]
+      },
+      "seconds": 0.81
+    },
+    {
+      "id": "T-084",
+      "document": "H",
+      "question": "For special clearing, compare issuing a memo for delivery by the customer with direct delivery of the cheque by the bank to the drawee bank. What charges are listed?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For special clearing arrangement (mark good), the guide lists: (1) To issue a special clearing memo to general customers for delivery to the cheque's/draft's issuing bank — HK$60 plus other bank charges; and (2) Direct delivery of a cheque, draft, etc. to the drawee bank for clearing — minimum HK$200 plus other bank charges.\",\"pages\":[7]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35796,
+        "completion_tokens": 87,
+        "total_tokens": 35883,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 212
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For special clearing arrangement (mark good), the guide lists: (1) To issue a special clearing memo to general customers for delivery to the cheque's/draft's issuing bank — HK$60 plus other bank charges; and (2) Direct delivery of a cheque, draft, etc. to the drawee bank for clearing — minimum HK$200 plus other bank charges.",
+        "pages": [
+          7
+        ]
+      },
+      "seconds": 0.77
+    },
+    {
+      "id": "T-085",
+      "document": "H",
+      "question": "For a returned cheque due to insufficient funds, compare the listed per-cheque charge on an RMB current account with that on a US dollar current account. Give the currency actually printed for each.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For a cheque returned due to insufficient funds, the listed per-cheque charge is RMB200 on a Renminbi current account and HK$150 on a US dollar current account (the US dollar current account column shows HK$150).\",\"pages\":[9]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35801,
+        "completion_tokens": 59,
+        "total_tokens": 35860,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 217
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a cheque returned due to insufficient funds, the listed per-cheque charge is RMB200 on a Renminbi current account and HK$150 on a US dollar current account (the US dollar current account column shows HK$150).",
+        "pages": [
+          9
+        ]
+      },
+      "seconds": 0.92
+    },
+    {
+      "id": "T-086",
+      "document": "H",
+      "question": "A customer orders a cheque book for an RMB current account. Compare ordinary and registered mail, and give the currency printed for registered mail.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an RMB current account cheque book, delivery by ordinary mail is Nil (free), while delivery by registered mail is HK$25 per cheque-book. The registered mail charge is printed in Hong Kong dollars (HK$25), not RMB.\",\"pages\":[9]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35790,
+        "completion_tokens": 60,
+        "total_tokens": 35850,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 206
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an RMB current account cheque book, delivery by ordinary mail is Nil (free), while delivery by registered mail is HK$25 per cheque-book. The registered mail charge is printed in Hong Kong dollars (HK$25), not RMB.",
+        "pages": [
+          9
+        ]
+      },
+      "seconds": 1.0
+    },
+    {
+      "id": "T-087",
+      "document": "H",
+      "question": "In the damaged-passbook replacement row, compare an RMB savings account with a US dollar savings account. Is either entry marked N/A?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"not_found\",\"message\":\"The document does not provide a clear, reliable comparison for the damaged-passbook replacement row between an RMB savings account and a US dollar savings account. The passbook replacement row on page 9 is garbled/ambiguous in the provided text, so I cannot confirm whether either entry is marked N/A.\",\"pages\":[9]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35790,
+        "completion_tokens": 74,
+        "total_tokens": 35864,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 206
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The document does not provide a clear, reliable comparison for the damaged-passbook replacement row between an RMB savings account and a US dollar savings account. The passbook replacement row on page 9 is garbled/ambiguous in the provided text, so I cannot confirm whether either entry is marked N/A.",
+        "pages": [
+          9
+        ]
+      },
+      "seconds": 1.06
+    },
+    {
+      "id": "T-088",
+      "document": "H",
+      "question": "For closure within three months of opening, what is shown for an other-foreign-currency current account versus an other-foreign-currency savings account?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For account closure within three months of the date of opening, the guide shows 'Waived' for both the other-foreign-currency current account and the other-foreign-currency savings account.\", \"pages\": [9]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35793,
+        "completion_tokens": 55,
+        "total_tokens": 35848,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 209
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For account closure within three months of the date of opening, the guide shows 'Waived' for both the other-foreign-currency current account and the other-foreign-currency savings account.",
+        "pages": [
+          9
+        ]
+      },
+      "seconds": 1.17
+    },
+    {
+      "id": "T-089",
+      "document": "H",
+      "question": "For an outward RTGS transfer that the bank can execute as RTGS, compare the listed HSBC branch charge for HSBC One with the branch charge for HSBC Premier. Quote only the bank's standard branch fees.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For an outward RTGS payment to another local bank made via HSBC branches, the standard branch charge is HK$180 for HSBC One and HK$160 for HSBC Premier.\",\"pages\":[12]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35807,
+        "completion_tokens": 49,
+        "total_tokens": 35856,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 223
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For an outward RTGS payment to another local bank made via HSBC branches, the standard branch charge is HK$180 for HSBC One and HK$160 for HSBC Premier.",
+        "pages": [
+          12
+        ]
+      },
+      "seconds": 0.75
+    },
+    {
+      "id": "T-090",
+      "document": "H",
+      "question": "For a standard outward RTGS payment that can be effected as RTGS, which charge applies for HSBC Jade at a branch and which via HSBC Mobile Banking?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For HSBC Jade, a standard outward RTGS payment to another local bank is HK$100 when made via HSBC branches, and waived when made via HSBC Mobile Banking (or HSBC Internet Banking).\",\"pages\":[12,19]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35796,
+        "completion_tokens": 56,
+        "total_tokens": 35852,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 212
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For HSBC Jade, a standard outward RTGS payment to another local bank is HK$100 when made via HSBC branches, and waived when made via HSBC Mobile Banking (or HSBC Internet Banking).",
+        "pages": [
+          12,
+          19
+        ]
+      },
+      "seconds": 0.66
+    },
+    {
+      "id": "T-091",
+      "document": "H",
+      "question": "Compare cancelling an outward RTGS payment with requesting cancellation of an outward FPS payment. State HSBC's fee and whether another institution can levy a charge.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For cancelling an outward RTGS payment, HSBC charges HK$250 plus any additional charges levied by the beneficiary bank (per amendment/enquiry/cancellation/returned item). For an outward FPS payment cancellation request to other Participants, HSBC's handling charge is waived, but any additional charges levied by other Participants may still apply. So in both cases another institution can levy a charge, but HSBC's own fee differs: HK$250 for RTGS versus waived for FPS.\",\"pages\":[12]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35795,
+        "completion_tokens": 112,
+        "total_tokens": 35907,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 211
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For cancelling an outward RTGS payment, HSBC charges HK$250 plus any additional charges levied by the beneficiary bank (per amendment/enquiry/cancellation/returned item). For an outward FPS payment cancellation request to other Participants, HSBC's handling charge is waived, but any additional charges levied by other Participants may still apply. So in both cases another institution can levy a charge, but HSBC's own fee differs: HK$250 for RTGS versus waived for FPS.",
+        "pages": [
+          12
+        ]
+      },
+      "seconds": 0.88
+    },
+    {
+      "id": "T-092",
+      "document": "H",
+      "question": "For a mortgage outside the Government Housing Scheme, compare an HSBC Premier customer's fee for changing the repayment plan with the fee for changing the guarantor.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For a mortgage outside the Government Housing Scheme, an HSBC Premier customer pays no fee for either service: the change of repayment plan is waived, and the change of guarantor/mortgage deed is also waived.\",\"pages\":[13]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35794,
+        "completion_tokens": 55,
+        "total_tokens": 35849,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 210
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a mortgage outside the Government Housing Scheme, an HSBC Premier customer pays no fee for either service: the change of repayment plan is waived, and the change of guarantor/mortgage deed is also waived.",
+        "pages": [
+          13
+        ]
+      },
+      "seconds": 0.61
+    },
+    {
+      "id": "T-093",
+      "document": "H",
+      "question": "For a mortgage outside the Government Housing Scheme, what is the listed price for an extra confirmation of outstanding balance for a Personal Customer versus an HSBC One customer?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For a mortgage outside the Government Housing Scheme, an extra copy of a confirmation of outstanding balance costs HK$150 for a Personal Customer and is waived for an HSBC One customer.\",\"pages\":[13]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35795,
+        "completion_tokens": 48,
+        "total_tokens": 35843,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 211
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a mortgage outside the Government Housing Scheme, an extra copy of a confirmation of outstanding balance costs HK$150 for a Personal Customer and is waived for an HSBC One customer.",
+        "pages": [
+          13
+        ]
+      },
+      "seconds": 0.92
+    },
+    {
+      "id": "T-094",
+      "document": "H",
+      "question": "For a non-Government-Housing-Scheme mortgage, compare the fee per extra set of mortgage deeds for an HSBC One customer and an HSBC Premier customer.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"answer\", \"message\": \"For a non-Government-Housing-Scheme mortgage, the fee for each extra set of mortgage documents (Mortgage/Deed of Assignment/Sale and Purchase Agreement/Deed of Mutual Covenant) is waived for an HSBC One customer and also waived for an HSBC Premier customer. So both pay nothing for this item.\", \"pages\": [13]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35797,
+        "completion_tokens": 83,
+        "total_tokens": 35880,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 213
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a non-Government-Housing-Scheme mortgage, the fee for each extra set of mortgage documents (Mortgage/Deed of Assignment/Sale and Purchase Agreement/Deed of Mutual Covenant) is waived for an HSBC One customer and also waived for an HSBC Premier customer. So both pay nothing for this item.",
+        "pages": [
+          13
+        ]
+      },
+      "seconds": 0.97
+    },
+    {
+      "id": "T-095",
+      "document": "H",
+      "question": "For an ordinary mortgage outside the Government Housing Scheme, what early repayment charge is listed for a partial prepayment within the first two years from drawdown? State the basis and minimum.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For a partial prepayment within the first two years from drawdown, the charge is 2 months' interest on the partial prepaid amount (minimum HK$50,000).\",\"pages\":[13]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35799,
+        "completion_tokens": 48,
+        "total_tokens": 35847,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 215
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For a partial prepayment within the first two years from drawdown, the charge is 2 months' interest on the partial prepaid amount (minimum HK$50,000).",
+        "pages": [
+          13
+        ]
+      },
+      "seconds": 0.86
+    },
+    {
+      "id": "T-096",
+      "document": "H",
+      "question": "Compare the ATM cash-advance fee and the over-the-counter cash-advance fee for a US dollar Visa Gold card. Give both percentage rates and both minima.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\": \"not_found\", \"message\": \"The attached PDF does not provide separate ATM and over-the-counter cash-advance fees for the US dollar Visa Gold card. The cash-advance fee table on page 16 (physical PDF page 16) shows a single handling fee of 1% on the cash advance amount (minimum HK$100) for the US dollar Visa Gold card, without distinguishing ATM versus over-the-counter rates or minima.\", \"pages\": [16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35797,
+        "completion_tokens": 100,
+        "total_tokens": 35897,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 213
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The attached PDF does not provide separate ATM and over-the-counter cash-advance fees for the US dollar Visa Gold card. The cash-advance fee table on page 16 (physical PDF page 16) shows a single handling fee of 1% on the cash advance amount (minimum HK$100) for the US dollar Visa Gold card, without distinguishing ATM versus over-the-counter rates or minima.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 0.89
+    },
+    {
+      "id": "T-097",
+      "document": "H",
+      "question": "For an HSBC Pulse UnionPay Dual Currency Diamond Card, what minimum ATM cash-advance handling fee is printed for the HKD and RMB sub-accounts, and what percentage applies?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"not_found\",\"message\":\"The attached PDF does not state a specific minimum ATM cash-advance handling fee for the HSBC Pulse UnionPay Dual Currency Diamond Card's HKD and RMB sub-accounts. The credit card cash-advance fee is shown as a handling fee of 1% on the cash advance amount (minimum HK$100) for the cards listed, but the document does not provide a separate minimum for the Pulse UnionPay Dual Currency Diamond Card's HKD and RMB sub-accounts.\",\"pages\":[16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35801,
+        "completion_tokens": 111,
+        "total_tokens": 35912,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 217
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The attached PDF does not state a specific minimum ATM cash-advance handling fee for the HSBC Pulse UnionPay Dual Currency Diamond Card's HKD and RMB sub-accounts. The credit card cash-advance fee is shown as a handling fee of 1% on the cash advance amount (minimum HK$100) for the cards listed, but the document does not provide a separate minimum for the Pulse UnionPay Dual Currency Diamond Card's HKD and RMB sub-accounts.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 1.09
+    },
+    {
+      "id": "T-098",
+      "document": "H",
+      "question": "Compare the annual fee for an additional US dollar Visa Gold card under separate billing and combined billing.",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"not_found\",\"message\":\"The attached document does not clearly state the annual fee for an additional US dollar Visa Gold card under separate billing versus combined billing. The credit card annual fee table on page 16 is garbled and does not reliably distinguish these two cases for the US dollar Visa Gold card, so I cannot provide a supported comparison.\",\"pages\":[16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35782,
+        "completion_tokens": 76,
+        "total_tokens": 35858,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 198
+      },
+      "delivered": {
+        "status": "not_found",
+        "message": "The attached document does not clearly state the annual fee for an additional US dollar Visa Gold card under separate billing versus combined billing. The credit card annual fee table on page 16 is garbled and does not reliably distinguish these two cases for the US dollar Visa Gold card, so I cannot provide a supported comparison.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 0.92
+    },
+    {
+      "id": "T-099",
+      "document": "H",
+      "question": "In the card reference letter row, what charge is listed for the iCAN Card versus the US dollar Visa Gold card?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"The document does not list separate charges for the iCAN Card versus the US dollar Visa Gold card in the card reference letter row. On page 16, the 'Card reference letter' row shows a single charge of HK$150 across the card columns, so no distinct iCAN Card vs US dollar Visa Gold card amounts are provided.\",\"pages\":[16]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35787,
+        "completion_tokens": 79,
+        "total_tokens": 35866,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 203
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "The document does not list separate charges for the iCAN Card versus the US dollar Visa Gold card in the card reference letter row. On page 16, the 'Card reference letter' row shows a single charge of HK$150 across the card columns, so no distinct iCAN Card vs US dollar Visa Gold card amounts are provided.",
+        "pages": [
+          16
+        ]
+      },
+      "seconds": 0.78
+    },
+    {
+      "id": "T-100",
+      "document": "H",
+      "question": "Using a Mastercard Debit Card in Hong Kong at a non-HSBC Mastercard/Cirrus ATM, what local cash withdrawal fee applies to Premier and to Jade?",
+      "file": "20231101-guide.pdf",
+      "model": "deepseek-flash",
+      "raw": "{\"status\":\"answer\",\"message\":\"For local ATM cash withdrawal from a non-HSBC Group ATM network in Hong Kong (Mastercard/Cirrus network) using a Mastercard Debit Card, the fee is HK$25 per transaction for both HSBC Premier and HSBC Jade customers.\",\"pages\":[18]}",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 35798,
+        "completion_tokens": 64,
+        "total_tokens": 35862,
+        "prompt_tokens_details": {
+          "cached_tokens": 35584
+        },
+        "prompt_cache_hit_tokens": 35584,
+        "prompt_cache_miss_tokens": 214
+      },
+      "delivered": {
+        "status": "answer",
+        "message": "For local ATM cash withdrawal from a non-HSBC Group ATM network in Hong Kong (Mastercard/Cirrus network) using a Mastercard Debit Card, the fee is HK$25 per transaction for both HSBC Premier and HSBC Jade customers.",
+        "pages": [
+          18
+        ]
+      },
+      "seconds": 0.86
+    }
+  ]
+}

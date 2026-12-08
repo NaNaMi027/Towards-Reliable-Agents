@@ -1,0 +1,27 @@
+{
+  "id": "T-096",
+  "document": "H",
+  "question": "Compare the ATM cash-advance fee and the over-the-counter cash-advance fee for a US dollar Visa Gold card. Give both percentage rates and both minima.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"not_found\", \"message\": \"The attached PDF does not provide separate ATM and over-the-counter cash-advance fees for the US dollar Visa Gold card. The cash-advance fee table on page 16 (physical PDF page 16) shows a single handling fee of 1% on the cash advance amount (minimum HK$100) for the US dollar Visa Gold card, without distinguishing ATM versus over-the-counter rates or minima.\", \"pages\": [16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35797,
+    "completion_tokens": 100,
+    "total_tokens": 35897,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 213
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The attached PDF does not provide separate ATM and over-the-counter cash-advance fees for the US dollar Visa Gold card. The cash-advance fee table on page 16 (physical PDF page 16) shows a single handling fee of 1% on the cash advance amount (minimum HK$100) for the US dollar Visa Gold card, without distinguishing ATM versus over-the-counter rates or minima.",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 0.89
+}

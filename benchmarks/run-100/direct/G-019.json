@@ -1,0 +1,27 @@
+{
+  "id": "G-019",
+  "document": "H",
+  "question": "Is the excess cheque deposit fee charged when a personal customer deposits 31 cheques through a cheque deposit machine in one day?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"No. For bulk cheque deposit, the first 30 cheques per customer per day are waived and only additional cheques are charged HK$1 each; however, footnote 2 states the fee is waived if cheques are deposited through cheque deposit machines or other non-branch counter channels. Therefore, depositing 31 cheques via a cheque deposit machine would not incur the excess cheque deposit fee.\",\"pages\":[6]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35788,
+    "completion_tokens": 92,
+    "total_tokens": 35880,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 204
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "No. For bulk cheque deposit, the first 30 cheques per customer per day are waived and only additional cheques are charged HK$1 each; however, footnote 2 states the fee is waived if cheques are deposited through cheque deposit machines or other non-branch counter channels. Therefore, depositing 31 cheques via a cheque deposit machine would not incur the excess cheque deposit fee.",
+    "pages": [
+      6
+    ]
+  },
+  "seconds": 0.97
+}

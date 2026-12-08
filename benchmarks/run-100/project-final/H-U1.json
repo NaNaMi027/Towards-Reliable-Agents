@@ -1,0 +1,124 @@
+{
+  "id": "H-U1",
+  "document": "H",
+  "question": "What was the actual postage amount HSBC paid to mail my last cheque book? Use only this guide.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "not_found",
+    "message": "The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.",
+    "evidence": [
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72-738",
+        "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "text": "Cheque-book delivery by registered mail",
+        "location": "PDF 第 21 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 21,
+        "bbox": [
+          39.685089111328125,
+          440.1643981933594,
+          180.2437286376953,
+          449.25738525390625
+        ],
+        "score": 28.6269
+      },
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72-207",
+        "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "text": "Cheque-book delivery (per cheque-book)",
+        "location": "PDF 第 9 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 9,
+        "bbox": [
+          39.7001953125,
+          203.5592041015625,
+          180.72850036621094,
+          212.65219116210938
+        ],
+        "score": 26.334
+      },
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72-653",
+        "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "text": "To set up, amend or suppress payment(s) upon each instruction \nWaived\nCheque-book delivery by registered mail",
+        "location": "PDF 第 19 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 19,
+        "bbox": [
+          460.81890869140625,
+          403.1564025878906,
+          706.0149536132812,
+          421.3913879394531
+        ],
+        "score": 24.0936
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What was the actual postage amount HSBC paid to mail my last cheque book? Use only this guide. HSBC cheque book mailing postage amount",
+        "ms": 766
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，14454 字符",
+        "ms": 781
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1828
+      },
+      {
+        "stage": "交付",
+        "detail": "not_found",
+        "ms": 1828
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v10-table-notes",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "insufficient_evidence"
+      }
+    ],
+    "question": "What was the actual postage amount HSBC paid to mail my last cheque book? Use only this guide.",
+    "resolved_question": "What was the actual postage amount HSBC paid to mail my last cheque book? Use only this guide.",
+    "documents": [
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 1.83
+}

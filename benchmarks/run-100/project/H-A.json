@@ -1,0 +1,144 @@
+{
+  "id": "H-A",
+  "document": "H",
+  "question": "What is my annual credit card fee? I have not specified which card I hold.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "clarify",
+    "message": "Please specify the following details: product or account type.",
+    "evidence": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-617",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "HSBC Premier Mastercard® Credit Card\n•\tPrimary card annual fee\nWaived",
+        "location": "PDF 第 19 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 19,
+        "bbox": [
+          39.87510681152344,
+          401.4527282714844,
+          277.5736083984375,
+          419.11322021484375
+        ],
+        "score": 32.01
+      },
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-697",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "HSBC Premier Mastercard® Credit Card\n•\tPrimary card annual fee\nWaived",
+        "location": "PDF 第 20 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 20,
+        "bbox": [
+          461.9941711425781,
+          413.9700622558594,
+          721.294921875,
+          431.8494873046875
+        ],
+        "score": 32.01
+      },
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-34",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "8\t Credit card charge \nBecome an HSBC Jade /HSBC Premier customer and your HSBC Premier Mastercard® credit card \nannual fee will be waived permanently. All customers can also enjoy perpetual annual fee waiver with \nHSBC Red Credit Card.",
+        "location": "PDF 第 3 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 3,
+        "bbox": [
+          41.10240173339844,
+          347.7538146972656,
+          376.9747314453125,
+          390.14532470703125
+        ],
+        "score": 29.9536
+      },
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-442",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "Card\nAnnual fee",
+        "location": "PDF 第 16 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "extractor_disagreement"
+        ],
+        "page": 16,
+        "bbox": [
+          39.68510055541992,
+          57.972694396972656,
+          771.866455078125,
+          73.98007202148438
+        ],
+        "score": 26.9887
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What is my annual credit card fee? I have not specified which card I hold. annual credit card fee",
+        "ms": 547
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，21624 字符",
+        "ms": 547
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1047
+      },
+      {
+        "stage": "交付",
+        "detail": "clarify",
+        "ms": 1047
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "unspecified"
+      }
+    ],
+    "question": "What is my annual credit card fee? I have not specified which card I hold.",
+    "resolved_question": "What is my annual credit card fee? I have not specified which card I hold.",
+    "documents": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 1.05
+}

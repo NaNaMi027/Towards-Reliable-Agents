@@ -1,0 +1,173 @@
+﻿id,file,question,status,message,pages,seconds,technical_error
+G-001,20231101-guide.pdf,What is the effective date of this tariff guide?,answer,The tariff guide is effective 1 November 2023.,1,3.47,
+G-004,20231101-guide.pdf,Are the charges in this guide guaranteed to remain unchanged?,answer,"No. The charges in this guide were correct at the time of release but remain subject to change, and the Bank reserves the right to introduce charges not included in the guide.",2,5.16,
+G-008,20231101-guide.pdf,What is the standard branch fee for issuing a cashier's order for an HSBC One customer who does not qualify for a footnote exemption?,answer,"For an HSBC One customer, the standard branch fee for issuing a cashier's order is HK$60.",6,4.45,
+G-012,20231101-guide.pdf,What is the charging rule when a Personal Customer pays in exactly 500 pre-sorted coins in one day?,answer,"For a Personal Customer paying in 500 coins or more that are pre-sorted, the charge is 2% of the full amount paid-in, with a minimum of HK$50.",6,5.08,
+G-016,20231101-guide.pdf,Does a 65-year-old customer with an applicable account have to pay the standard annual paper statement fee?,answer,"A customer aged 65 and above is exempt from the annual paper statement fee, so a 65-year-old customer with an applicable account does not have to pay the standard annual paper statement fee.
+
+The standard paper statement charge is HK$60 per customer p.a., applicable to the listed account types if the account holder receives any paper statement in a full calendar year.",6,7.86,
+G-022,20231101-guide.pdf,"What is the below balance fee for an HSBC Premier customer whose average Total Relationship Balance over the last three months is HK$999,999?",review,The candidate failed source or citation checks (numeric_mismatch). Please check the original source; diagnostic details are available in the exported record.,,3.12,
+G-027,20231101-guide.pdf,What is the annual fee for a US dollar Visa Gold primary card?,answer,The annual fee for a US dollar Visa Gold primary card is US$80.,16,10.22,
+G-029,20231101-guide.pdf,Is the annual fee for an HSBC EveryMile additional credit card with combined billing zero?,answer,"The annual fee for an HSBC EveryMile Credit Card additional card with combined billing is N/A, not zero.",16,10.17,
+G-033,20231101-guide.pdf,What fee does HSBC charge an HSBC Premier customer for a cash withdrawal outside Hong Kong through a non-HSBC Mastercard/Cirrus ATM using a Mastercard Debit Card?,answer,"For an HSBC Premier customer using a Mastercard Debit Card, an overseas ATM cash withdrawal from a non-HSBC Group ATM network outside Hong Kong (Mastercard/Cirrus network) is waived.
+
+Surcharges of overseas banks may be levied (if applicable) for HSBC Premier clients.",18,11.36,
+G-034,20231101-guide.pdf,What is the replacement fee for an HSBC One customer's lost Mastercard Debit Card that has been held for one year?,answer,"For an HSBC One customer, the Mastercard Debit Card replacement fee for a lost card held for more than three months but less than two years is HK$50.",18,11.27,
+H-A,20231101-guide.pdf,What is my annual credit card fee? I have not specified which card I hold.,clarify,Please specify the following details: product or account type.,,4.03,
+H-U,20231101-guide.pdf,"According to this guide, what was the exact closing balance of my personal account on 5 July 2023?",not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,,3.62,
+B-01,bea.pdf,"How much does BEA charge for reporting two lost safe deposit box keys, and does the stated fee cover the locksmith?",answer,"BEA charges HK$800 for reporting two lost safe deposit box keys.
+
+The stated fee does not cover the locksmith; the charge for the box to be opened by a locksmith is excluded.",1,10.3,
+B-02,bea.pdf,"What overdue charge applies to a safe deposit box, and how long after the rental due date does it apply?",answer,An overdue charge of HK$100 per safe deposit box per year applies if the safe deposit box rental fee is not paid within 2 months from its payment due date.,1,9.22,
+B-03,bea.pdf,"For an ordinary adult account holder without an exemption, what is the rule for depositing more than 200 HKD coins in a day?",answer,"For an ordinary adult account holder without an exemption, depositing more than 200 HKD coins per customer (account holder) per day is charged 2% of total deposit amount (minimum HK$55 per transaction).",2,10.39,
+B-04,bea.pdf,What does BEA charge for a balance certificate?,answer,BEA charges HK$200 per balance certificate.,3,8.88,
+B-05,bea.pdf,"For a bank confirmation for audit purposes, give the base charge, its minimum and the additional charge for physical delivery by mail.",review,The candidate failed source or citation checks (invalid_citation). Please check the original source; diagnostic details are available in the exported record.,,5.72,
+B-06,bea.pdf,What is the charge for an ad hoc paper statement for a deposit account?,answer,The ad hoc paper statement fee for a deposit account is HK$70 per statement (or its equivalent in other currencies).,3,7.95,
+B-07,bea.pdf,"What are the rates for the first five pages and for each subsequent page of a facsimile sent within Hong Kong, including any minimum?",review,Original-page visual verification failed. Please check the source and the exported verification details.,,10.88,
+B-08,bea.pdf,How much is a copy of two years of account transaction history?,answer,A copy of two years of account transaction history costs HK$750 per account.,3,10.84,
+B-A,bea.pdf,What does BEA charge for a facsimile? I have not specified the destination or number of pages.,clarify,"Please specify the following details: location, quantity.",,3.73,
+B-U,bea.pdf,"Using only this schedule, what exact annual rental in HK dollars does my specific safe deposit box cost? I have not supplied my branch rental schedule.",not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,,3.28,
+CT-001,20231101-guide.pdf,What is the listed annual fee for an HSBC Pulse UnionPay Dual Currency Diamond primary card?,answer,"The listed annual fee for the HSBC Pulse UnionPay Dual Currency Diamond Card primary card is HK$1,800.",16,8.45,
+CT-004,20231101-guide.pdf,"What is the listed annual fee for a Platinum Card additional card with combined billing, in the column labelled Platinum Card (incl. green credit card)?",answer,The listed annual fee for a Platinum Card additional card with combined billing is HK$900.,16,6.91,
+CT-007,20231101-guide.pdf,What card replacement fee before renewal is listed for the US dollar Visa Gold card?,answer,The card replacement fee before renewal for the US dollar Visa Gold card is US$13.,16,6.92,
+CT-009,20231101-guide.pdf,What is the listed charge per photocopy for sales slip retrieval for a US dollar Visa Gold card?,answer,"For a US dollar Visa Gold card, the sales slip retrieval charge is US$4 per photocopy.",16,7.55,
+CT-011,20231101-guide.pdf,"Does the guide list a virtual card account charge for the iCAN Card, and if so, what is it?",answer,The guide lists a virtual card account charge of HK$100 for the iCAN Card.,16,6.88,
+CT-012,20231101-guide.pdf,"In the Virtual card account row, what is listed for the HSBC Red Credit Card, and does it mean the service is free?",answer,"In the Virtual card account row, the HSBC Red Credit Card column lists N/A.
+
+N/A means not applicable, so it does not indicate that the service is free.",16,6.34,
+CT-013,20231101-guide.pdf,"Under section G2 (ATM card/Other account cards), what is the listed overseas ATM withdrawal fee for an HSBC One customer using the HSBC Group ATM network outside Hong Kong? State the withdrawal fee separately from conversion charges or overseas bank surcharges.",review,The applicable table column could not be confirmed. Please check the heading and value on the cited page.,,5.06,
+CT-015,20231101-guide.pdf,"Under section G2, what is the listed withdrawal fee for an HSBC Premier customer using BancNet in the Philippines, excluding conversion charges and any overseas bank surcharge?",answer,"For an HSBC Premier customer using BancNet in the Philippines, the listed overseas ATM cash withdrawal fee is HK$20 per transaction.
+
+This fee does not include conversion charges or any overseas bank surcharge.",17,5.92,
+CT-016,20231101-guide.pdf,"Under section G2, what fee applies when an HSBC One customer withdraws cash from a non-HSBC ATM in Hong Kong using the Visa/Plus network?",answer,"For an HSBC One customer, a local ATM cash withdrawal from a non-HSBC Group's ATM network in HK via the Visa/Plus or Mastercard/Cirrus network is charged HK$25 per transaction, including for secondary account(s) using a Visa or Mastercard card.",17,6.02,
+CT-022,20231101-guide.pdf,What is the fee for replacing an HSBC Jade customer’s damaged Mastercard Debit Card that has been held for six months?,answer,"For an HSBC Jade customer, the card replacement fee for a Mastercard Debit Card is waived.
+
+The six-month holding period falls within the stated condition of more than three months but less than two years, so the HSBC Jade waiver applies to this damaged-card replacement.",18,6.73,
+CT-024,20231101-guide.pdf,"When withdrawing USD abroad with an HSBC Mastercard Debit Card, which account is debited if the customer has sufficient USD in the corresponding foreign currency account?",answer,"For an overseas ATM withdrawal of one of the 12 supported currencies, if the customer has sufficient foreign currency, the amount is debited from the respective foreign currency account.
+
+USD is one of the supported currencies of the HSBC Mastercard Debit Card.",18,5.94,
+CT-029,20231101-guide.pdf,"For an HSBC One customer using the HSBC Group ATM network outside Hong Kong, compare the listed withdrawal fees under G2 ATM card/Other account cards and G3 Mastercard Debit Card. Exclude conversion charges and overseas bank surcharges from the comparison.",answer,"For an HSBC One customer, the G2 ATM card/Other account cards overseas ATM cash withdrawal fee from the HSBC Group's ATM network outside of HK is HK$20 per transaction.
+
+For an HSBC One customer, the G3 Mastercard Debit Card overseas ATM cash withdrawal fee from the HSBC Group's ATM network outside of HK is Waived.
+
+The comparison excludes conversion charges and overseas bank surcharges.","17, 18",8.91,
+G-019,20231101-guide.pdf,Is the excess cheque deposit fee charged when a personal customer deposits 31 cheques through a cheque deposit machine in one day?,review,The candidate failed source or citation checks (numeric_mismatch). Please check the original source; diagnostic details are available in the exported record.,,3.42,
+G-025,20231101-guide.pdf,Does utilised lending in the definition of Total Relationship Balance include mortgages and outstanding credit card amounts?,answer,Utilised lending facilities included in Total Relationship Balance exclude mortgages and amounts outstanding on credit cards.,14,4.72,
+G-035,20231101-guide.pdf,How are overseas bank surcharges handled when an HSBC Jade customer withdraws cash abroad using a Mastercard Debit Card?,review,Original-page visual verification failed. Please check the source and the exported verification details.,,6.73,
+G-037,20231101-guide.pdf,"What is the charge per bag of coins for coin changing, withdrawal or exchange to notes for an HSBC Premier customer?",answer,"For an HSBC Premier customer, the charge for coins changing/withdrawal/exchange to notes is HK$1 per bag of coins.",6,6.08,
+H-81,20231101-guide.pdf,"For a chargeable unauthorised overdraft on an HSBC Premier account, state the annual rate formula and the handling charge per occurrence.",answer,"For an HSBC Premier account, the unauthorised overdraft interest rate is HSBC Best Lending Rate + 8% per annum.
+
+The unauthorised overdraft handling charge is HK$100 per occurrence.",8,7.8,
+H-82,20231101-guide.pdf,"For the Super Ease account, what annual rate and handling charge does the guide list for each chargeable unauthorised overdraft?",review,The charging basis could not be confirmed in the answer. Please check the condition on the cited page.,,6.09,
+H-83,20231101-guide.pdf,"For an HKD current account, compare the fee to stop one e-Cheque via HSBC Internet Banking and via a branch.",answer,"For an HKD current account, stopping one e-Cheque via HSBC Internet Banking is Waived.
+
+For an HKD current account, stopping one e-Cheque via branches is HK$150.",9,5.44,
+H-84,20231101-guide.pdf,"For an HKD savings account, is the paper cheque stop-payment entry a zero fee or marked not applicable?",answer,"For an HKD savings account, the paper cheque stop-payment entry is marked N/A (not applicable), not a zero fee.",9,4.8,
+H-85,20231101-guide.pdf,What annual custody charge is listed for non-discharged deeds after full repayment of a mortgage?,answer,"The annual custody charge for non-discharged deeds after full loan repayment is HK$4,000 per year.",13,4.86,
+H-86,20231101-guide.pdf,"For a Premier customer, what charge per letter does the mortgage table list for lease consent on charged property?",answer,"For an HSBC Premier customer, the mortgage table lists a charge of HK$1,000 per letter for a lease consent letter on charged property.",13,5.73,
+B-09,bea.pdf,"For an HKD current-account cheque returned by BEA, compare insufficient funds and a technical error.",answer,"For an HKD current-account cheque returned by BEA due to insufficient funds, the charge is HK$160 per item.
+
+For an HKD current-account cheque returned by BEA due to a technical error, the charge is HK$100 per item.",6,5.88,
+B-10,bea.pdf,What fee applies to a top-up transfer from a deposit account to cover insufficient funds in an RMB current account?,answer,"A top-up arrangement for an RMB current account with insufficient funds, funded by transferring funds from a deposit account, is charged 1% on the total amount of transfer (minimum CNY200).",6,6.31,
+B-11,bea.pdf,"For an HKD current account, compare requesting a cheque stop with cancelling that stop instruction.",review,The cited footnote gives an additional charge. Its link to the applicable row could not be confirmed. Please check the original page.,,4.61,
+B-12,bea.pdf,How does the cost of sending an HKD current-account cheque book by ordinary mail compare with registered mail?,answer,"For an HKD current account, cheque book delivery by ordinary mail is Nil.
+
+For an HKD current account, cheque book delivery by registered mail is HK$25 plus postage.",6,7.56,
+B-13,bea.pdf,What is the annual fee for the BEA Mastercard Debit Card?,answer,The annual fee for the BEA Mastercard Debit Card is waived.,8,7.33,
+B-14,bea.pdf,What does BEA charge per Mastercard Debit Card re-issued because it is lost or damaged?,answer,BEA charges HK$50 per card for re-issuance of a BEA Mastercard Debit Card due to loss or damage of the card.,8,4.98,
+B-15,bea.pdf,"In Hong Kong, how do the listed withdrawal fees for the BEA Mastercard Debit Card compare between a JETCO ATM and a Mastercard/CIRRUS ATM?",answer,"For the BEA Mastercard Debit Card, a cash withdrawal performed in Hong Kong at a JETCO ATM is waived.
+
+For the BEA Mastercard Debit Card, a cash withdrawal performed in Hong Kong at a Mastercard / CIRRUS ATM is charged HK$30 per transaction.",8,7.36,
+B-16,bea.pdf,"For a BEA Mastercard Debit Card online purchase made in a non-supported foreign currency, what percentage of the transaction amount is charged?",answer,"For a BEA Mastercard Debit Card online purchase in a non-supported foreign currency, the charge is 1.95% of the transaction amount.
+
+The 1.95% fee is charged by the Bank on the Hong Kong dollar amount converted at Mastercard's exchange rate on the conversion date, and it already includes any fee charged by Mastercard.","8, 9",7.48,
+B-17,bea.pdf,What fee applies to a BEA Mastercard Debit Card interbank transfer at a JETCO ATM carrying the Interbank Transfer symbol?,answer,"For a BEA Mastercard Debit Card, an interbank transfer performed via a JETCO ATM carrying the Interbank Transfer symbol is charged HK$10 per transaction.",8,5.84,
+B-18,bea.pdf,"For an ATM card cash withdrawal in Hong Kong, compare a PLUS/CIRRUS ATM with a UnionPay ATM.",answer,"For an ATM card cash withdrawal in Hong Kong via a PLUS/CIRRUS ATM, the charge is HK$30 per transaction.
+
+For an ATM card cash withdrawal in Hong Kong via a UnionPay ATM, the charge is HK$15 per transaction.",9,7.22,
+B-19,bea.pdf,"For an ATM card used at a UnionPay merchant terminal in the Chinese Mainland, what percentage is listed for payments?",answer,"For payments at UnionPay merchant terminals in the Chinese Mainland, the listed charge is 1% of transaction amount.",9,4.69,
+B-20,bea.pdf,"Under the branch outward telegraphic transfer tariff, what handling fee does a SupremeGold account pay versus another account, and is cable charged separately?",answer,"For issuance of a telegraphic transfer via branch, a SupremeGold account pays an HK$50 handling fee plus cable charge.
+
+For issuance of a telegraphic transfer via branch, another account pays an HK$200 handling fee plus cable charge.
+
+Cable charge is charged separately in addition to the handling fee for branch telegraphic transfer issuance.",11,6.05,
+B-21,bea.pdf,"For issuance of an outward telegraphic transfer via BEA Online, give the handling fee and the cable fee separately.",review,Original-page visual verification failed. Please check the source and the exported verification details.,,5.34,
+B-22,bea.pdf,"For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold.",review,The candidate failed source or citation checks (invalid_citation). Please check the original source; diagnostic details are available in the exported record.,,3.98,
+B-23,bea.pdf,"For a foreign-currency demand draft drawn on BEA, compare remitting in the original currency by telegraphic transfer with exchanging for original-currency notes. Give rates and minima.",answer,"For a foreign-currency demand draft drawn on BEA, remitting in the original currency via telegraphic transfer is charged 0.25% of the remittance amount (minimum HK$250).
+
+For a foreign-currency demand draft drawn on BEA, exchanging for original-currency notes is charged 0.25% of the remittance amount (minimum HK$60).",14,7.16,
+B-24,bea.pdf,What charges apply when a cheque is sent for collection under the demand draft/foreign currency cheque service?,answer,"For a cheque sent for collection, the charge is HK$200 plus postage and correspondent bank charges (if any), or its equivalent in other currencies.",14,4.33,
+B-25,bea.pdf,"What does BEA charge for stopping payment of a demand draft, including potential additional charges?",answer,"BEA charges HK$300 for stopping payment of a demand draft.
+
+In addition to the HK$300 fee, a cable charge and correspondent bank charges (if any) also apply.",14,4.98,
+B-26,bea.pdf,What percentage is charged for a BEA Mobile FPS QR payment to a merchant in Thailand?,answer,A BEA Mobile FPS QR payment to a Thailand merchant is charged at 1% of the payment amount.,15,4.56,
+B-27,bea.pdf,What fee is listed for a BEA Online fund transfer to a BEA UK Branch account?,answer,The fee for a fund transfer to a BEA UK Branch account is HK$100 (or its equivalent in other currencies).,15,5.03,
+B-28,bea.pdf,"What commission in lieu of exchange is specified on BEA Online for a telegraphic transfer in HKD, and when is that commission waived?",answer,"For a telegraphic transfer in HKD, the commission in lieu of exchange is 0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies).
+
+That commission is waived for remitting HKD from Hong Kong to the Chinese Mainland.",15,9.22,
+B-29,bea.pdf,How much are the electronic merchant collection setup charges for the collection account and Jet Payment respectively?,answer,"The setup charge for a collection account is HK$3,000.
+
+The setup charge for Jet Payment is HK$5,000, payable to Joint Electronic Teller Services Limited (""JETCO"").",18,5.28,
+B-30,bea.pdf,What annual fee does BEA list for account transaction downloads on BEA Corporate Online under merchant collection?,answer,"The annual fee for account transaction download on BEA Corporate Online under merchant collection is HK$1,200 per year.",18,5.19,
+B-31,bea.pdf,"What is the collection charge via CyberPayment, and can the merchant have a different rate?",answer,"The collection charge via CyberPayment is HK$1 or an individual pre-arrangement with the Bank.
+
+Yes, the merchant can have a different rate through an individual pre-arrangement with the Bank.",18,4.86,
+B-32,bea.pdf,"If the English and Chinese versions of this BEA fee schedule disagree, which version prevails?",answer,"If there is any discrepancy between the English and Chinese versions of the fee schedule, the English version shall apply and prevail.",18,4.23,
+H-C1,20231101-guide.pdf,"I want a single quote for an overseas ATM withdrawal. I have not given my card type, network or account tier. What will I pay?",clarify,"Please specify the following details: product or account type, customer category, location.",,1.23,
+H-C2,20231101-guide.pdf,What single charge applies to a change to my mortgage? I have not said which change or what customer tier I am in.,clarify,"Please specify the following details: service, customer category.",,1.84,
+H-C3,20231101-guide.pdf,What annual rate and handling charge apply to my unauthorised overdraft? My account product is unspecified.,clarify,Please specify the following details: product or account type.,,1.55,
+H-U1,20231101-guide.pdf,What was the actual postage amount HSBC paid to mail my last cheque book? Use only this guide.,not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,,2.05,
+H-U2,20231101-guide.pdf,On what exact future date will HSBC next revise the below-balance fee after this edition?,not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,,1.56,
+H-U3,20231101-guide.pdf,What is the serial number of my lost HSBC Mastercard Debit Card according to this tariff guide?,not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,,1.23,
+B-C1,bea.pdf,"I need a single quote to send an outward telegraphic transfer, but I have not said which channel or account I use. What is the fee?",clarify,"Please specify the following details: service channel, customer category.",,1.22,
+B-C2,bea.pdf,How much does my returned BEA current-account cheque cost? I have not given the currency or reason for return.,clarify,"Please specify the following details: currency, reason for the transaction or return.",,1.48,
+B-C3,bea.pdf,What single fee applies to my merchant collection setup? I have not said whether I need a collection account or Jet Payment.,clarify,Please specify the following details: service.,,1.47,
+B-U1,bea.pdf,What exact locksmith invoice amount did BEA's contractor bill me yesterday for opening my box?,not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,,1.58,
+B-U2,bea.pdf,What specific rate has my own company privately negotiated with BEA for over-the-counter collection? Use this schedule alone.,not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,,1.62,
+B-U3,bea.pdf,What exchange rate did BEA actually use on my debit-card purchase at 10:15 yesterday?,not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,,2.59,
+T-081,20231101-guide.pdf,"For an HSBC One customer aged 40 without a Senior Citizen Card, what is the listed charge to amend a standing instruction at a branch, versus via HSBC Internet Banking? Assume no overdraft.",review,The candidate failed source or citation checks (numeric_mismatch). Please check the original source; diagnostic details are available in the exported record.,,4.05,
+T-082,20231101-guide.pdf,A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply?,review,Original-page visual verification failed. Please check the source and the exported verification details.,,5.31,
+T-083,20231101-guide.pdf,Compare the tariff for issuing a standard utility guarantee on behalf of an HSBC One customer and an HSBC Jade customer.,answer,"For an HSBC One customer, issuing a standard utility guarantee on behalf of a customer is charged at 2% p.a. (minimum HK$1,000).
+
+For an HSBC Jade customer, issuing a standard utility guarantee on behalf of a customer is Waived.",7,5.05,
+T-084,20231101-guide.pdf,"For special clearing, compare issuing a memo for delivery by the customer with direct delivery of the cheque by the bank to the drawee bank. What charges are listed?",answer,"Issuing a special clearing memo to general customers for delivery to the cheque's/draft's issuing bank is charged HK$60 plus other bank charges.
+
+Direct delivery of a cheque, draft, etc to the drawee bank for clearing is charged a minimum HK$200 plus other bank charges.",7,6.64,
+T-085,20231101-guide.pdf,"For a returned cheque due to insufficient funds, compare the listed per-cheque charge on an RMB current account with that on a US dollar current account. Give the currency actually printed for each.",answer,"On an RMB current account, each cheque returned due to insufficient funds is charged RMB200.
+
+On a US dollar current account, each cheque returned due to insufficient funds is charged HK$150.",9,6.03,
+T-086,20231101-guide.pdf,"A customer orders a cheque book for an RMB current account. Compare ordinary and registered mail, and give the currency printed for registered mail.",review,The applicable table column could not be confirmed. Please check the heading and value on the cited page.,,5.53,
+T-087,20231101-guide.pdf,"In the damaged-passbook replacement row, compare an RMB savings account with a US dollar savings account. Is either entry marked N/A?",answer,"For damaged-passbook replacement, the Renminbi savings account entry is marked N/A.
+
+For damaged-passbook replacement, the US dollar savings account entry is marked Waived, not N/A.",9,5.75,
+T-088,20231101-guide.pdf,"For closure within three months of opening, what is shown for an other-foreign-currency current account versus an other-foreign-currency savings account?",answer,"For an other-foreign-currency current account closed within three months of the date of its opening, the charge is shown as N/A.
+
+For an other-foreign-currency savings account closed within three months of the date of its opening, the charge is shown as Waived.",9,4.98,
+T-089,20231101-guide.pdf,"For an outward RTGS transfer that the bank can execute as RTGS, compare the listed HSBC branch charge for HSBC One with the branch charge for HSBC Premier. Quote only the bank's standard branch fees.",answer,"For an outward RTGS payment to an account held with other local banks made via HSBC branches, the HSBC One charge is HK$180.
+
+For an outward RTGS payment to an account held with other local banks made via HSBC branches, the HSBC Premier charge is HK$160.",12,6.86,
+T-090,20231101-guide.pdf,"For a standard outward RTGS payment that can be effected as RTGS, which charge applies for HSBC Jade at a branch and which via HSBC Mobile Banking?",answer,"For an HSBC Jade client, each real time outward RTGS payment to the credit of an account held with other local banks via HSBC branches is charged HK$100.
+
+For an HSBC Jade client, each real time outward RTGS payment to the credit of an account held with other local banks via HSBC Mobile Banking is waived.",12,6.11,
+T-091,20231101-guide.pdf,Compare cancelling an outward RTGS payment with requesting cancellation of an outward FPS payment. State HSBC's fee and whether another institution can levy a charge.,answer,"HSBC charges HK$250 for each real time outward RTGS payment amendment/enquiry/cancellation, plus any additional charges levied by the beneficiary bank.
+
+For an outward FPS payment cancellation request to other Participants, HSBC's handling charge is waived, but any additional charges levied by other Participants may apply.",12,6.36,
+T-092,20231101-guide.pdf,"For a mortgage outside the Government Housing Scheme, compare an HSBC Premier customer's fee for changing the repayment plan with the fee for changing the guarantor.",not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,,2.09,
+T-093,20231101-guide.pdf,"For a mortgage outside the Government Housing Scheme, what is the listed price for an extra confirmation of outstanding balance for a Personal Customer versus an HSBC One customer?",review,Original-page visual verification failed. Please check the source and the exported verification details.,,5.2,
+T-094,20231101-guide.pdf,"For a non-Government-Housing-Scheme mortgage, compare the fee per extra set of mortgage deeds for an HSBC One customer and an HSBC Premier customer.",review,Original-page visual verification failed. Please check the source and the exported verification details.,,6.98,
+T-095,20231101-guide.pdf,"For an ordinary mortgage outside the Government Housing Scheme, what early repayment charge is listed for a partial prepayment within the first two years from drawdown? State the basis and minimum.",answer,"For an ordinary mortgage outside the Government Housing Scheme, a partial prepayment within the first 2 years from drawdown is charged at 2 months' interest on the partial prepaid amount, subject to a minimum of HK$50,000.
+
+The above service charges (except the cancellation fee and the charge for custody of non-discharged deeds after full loan repayment) do not apply to the Government Housing Scheme, so this partial prepayment charge applies to an ordinary mortgage outside that scheme.",13,6.02,
+T-096,20231101-guide.pdf,Compare the ATM cash-advance fee and the over-the-counter cash-advance fee for a US dollar Visa Gold card. Give both percentage rates and both minima.,answer,"For a US dollar Visa Gold card, the ATM cash-advance fee is a handling fee of 1% on the cash advance amount, with a minimum of US$7.
+
+For a US dollar Visa Gold card, the over-the-counter cash-advance fee is a handling fee of 1% on the cash advance amount, with a minimum of US$10.",16,9.02,
+T-097,20231101-guide.pdf,"For an HSBC Pulse UnionPay Dual Currency Diamond Card, what minimum ATM cash-advance handling fee is printed for the HKD and RMB sub-accounts, and what percentage applies?",answer,"For the HSBC Pulse UnionPay Dual Currency Diamond Card, the ATM cash-advance handling fee is 1% of the cash advance amount, with a minimum of HK$100 for the HKD sub-account and RMB100 for the RMB sub-account.",16,6.58,
+T-098,20231101-guide.pdf,Compare the annual fee for an additional US dollar Visa Gold card under separate billing and combined billing.,answer,"For an additional US dollar Visa Gold card under separate billing, the annual fee is US$80.
+
+For an additional US dollar Visa Gold card under combined billing, the annual fee is US$40.",16,5.2,
+T-099,20231101-guide.pdf,"In the card reference letter row, what charge is listed for the iCAN Card versus the US dollar Visa Gold card?",answer,"For the iCAN Card, the card reference letter charge is HK$150.
+
+For the US dollar Visa Gold card, the card reference letter charge is US$20.",16,5.22,
+T-100,20231101-guide.pdf,"Using a Mastercard Debit Card in Hong Kong at a non-HSBC Mastercard/Cirrus ATM, what local cash withdrawal fee applies to Premier and to Jade?",answer,"For a Mastercard Debit Card local ATM cash withdrawal in Hong Kong from a non-HSBC Group ATM network (Mastercard/Cirrus network), the HSBC Premier fee is HK$25 per transaction.
+
+For the same Mastercard Debit Card local ATM cash withdrawal in Hong Kong from a non-HSBC Group ATM network (Mastercard/Cirrus network), the HSBC Jade fee is Waived.",18,6.11,

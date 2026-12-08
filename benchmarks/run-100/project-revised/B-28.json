@@ -1,0 +1,330 @@
+{
+  "id": "B-28",
+  "document": "B",
+  "question": "What commission in lieu of exchange is specified on BEA Online for a telegraphic transfer in HKD, and when is that commission waived?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For a telegraphic transfer in HKD, the commission in lieu of exchange is 0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies).\n\nThat commission is waived for remitting HKD from Hong Kong to the Chinese Mainland.",
+    "evidence": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-400",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nFund transfer\n1. To a local BEA account\n2. To a BEA China account\n3. To a BEA UK Branch account\n4. To Thailand merchant via FPS QR Payment | Fund transfer\n1. To a local BEA account\n2. To a BEA China account\n3. To a BEA UK Branch account\n4. To Thailand merchant via FPS QR Payment | Fund transfer\n1. To a local BEA account\n2. To a BEA China account\n3. To a BEA UK Branch account\n4. To Thailand merchant via FPS QR Payment | Nil\nHK$100 (or its equivalent in other\ncurrencies)\nHK$100 (or its equivalent in other\ncurrencies)\nBEA Mobile\n1% of the payment amount | Nil\nHK$100 (or its equivalent in other\ncurrencies)\nHK$100 (or its equivalent in other\ncurrencies)\nBEA Mobile\n1% of the payment amount | Nil\nHK$100 (or its equivalent in other\ncurrencies)\nHK$100 (or its equivalent in other\ncurrencies)\nBEA Mobile\n1% of the payment amount\nRemittance\n1. Telegraphic transfer\n- Issuance\n- Cable charge\n- Commission in lieu of exchange (for\ntelegraphic transfer in HKD only)\n2. For local outward remittance\n- In HKD\n- In RMB | [空白/合并] | [空白/合并] | HK$20 (or its equivalent in other\ncurrencies) per transfer\nHK$80 (or its equivalent in other\ncurrencies) per transfer\n- 0.25% of the remittance amount\n(minimum HK$100, maximum\nHK$1,000) (or its equivalent in other\ncurrencies)\n- Waived for remitting HKD from Hong\nKong to the Chinese Mainland\nNil\nNil | [空白/合并] | [空白/合并]\nCheque\n1. Stop cheque request\n2. Cheque book delivery\n- By ordinary mail\n- By registered mail | Cheque\n1. Stop cheque request\n2. Cheque book delivery\n- By ordinary mail\n- By registered mail | Cheque\n1. Stop cheque request\n2. Cheque book delivery\n- By ordinary mail\n- By registered mail | HK$150 per instruction (or its equivalent\nin other currencies)\nNil\nHK$25 plus postage (or its equivalent in\nother currencies) | HK$150 per instruction (or its equivalent\nin other currencies)\nNil\nHK$25 plus postage (or its equivalent in\nother currencies) | HK$150 per instruction (or its equivalent\nin other currencies)\nNil\nHK$25 plus postage (or its equivalent in\nother currencies)\nStatement request (ad hoc)\n1. Deposit accounts\n- Paper statement\n- E-statement\n2. Credit card account (paper statement only) | Statement request (ad hoc)\n1. Deposit accounts\n- Paper statement\n- E-statement\n2. Credit card account (paper statement only) | Statement request (ad hoc)\n1. Deposit accounts\n- Paper statement\n- E-statement\n2. Credit card account (paper statement only) | HK$70 per statement (or its equivalent in\nother currencies)\nHK$20 per statement (or its equivalent in\nother currencies)\nHK$50 per copy | HK$70 per statement (or its equivalent in\nother currencies)\nHK$20 per statement (or its equivalent in\nother currencies)\nHK$50 per copy | HK$70 per statement (or its equivalent in\nother currencies)\nHK$20 per statement (or its equivalent in\nother currencies)\nHK$50 per copy",
+        "location": "PDF 第 15 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 15,
+        "bbox": [
+          90.05672760009766,
+          68.58001708984375,
+          507.8107055664062,
+          683.7099914550781
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For a telegraphic transfer in HKD, the commission in lieu of exchange is 0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies).",
+        "citations": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-400",
+            "first_line": 39,
+            "last_line": 40,
+            "quote": "- Commission in lieu of exchange (for\ntelegraphic transfer in HKD only)"
+          },
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-400",
+            "first_line": 47,
+            "last_line": 50,
+            "quote": "- 0.25% of the remittance amount\n(minimum HK$100, maximum\nHK$1,000) (or its equivalent in other\ncurrencies)"
+          }
+        ]
+      },
+      {
+        "text": "That commission is waived for remitting HKD from Hong Kong to the Chinese Mainland.",
+        "citations": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-400",
+            "first_line": 51,
+            "last_line": 52,
+            "quote": "- Waived for remitting HKD from Hong\nKong to the Chinese Mainland"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What commission in lieu of exchange is specified on BEA Online for a telegraphic transfer in HKD, and when is that commission waived? BEA Online telegraphic transfer HKD commission in lieu of exchange waived",
+        "ms": 703
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，12956 字符",
+        "ms": 718
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2312
+      },
+      {
+        "stage": "引句复查",
+        "detail": "表格引句未逐字匹配，按原结论重新定位证据一次",
+        "ms": 2312
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 3359
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 3359
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 8562
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 9218
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 9218
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:1",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "efa8e76bde6a71fab399a3c61c8ac8bd2864ba83c0e103d971d5a827c4a03975",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:2",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "229533e2299d1b2a3b124863af1f52bbd1d9396b77f7c4613ab4f526133c40f6",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:3",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "cd7d65ed827279e35d3a9dc73b634338f67cd6968e95e27f9c762750f29977fc",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:4",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "8e904c1f57aee063de4c22697f41620583981dec28845989605a383ab702d79a",
+          "width": 1003,
+          "height": 1477,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            90.05672454833984,
+            68.58001708984375,
+            340.7091094970703,
+            437.65798339843747
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:5",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "e1536c733a5c19b860e9c6c609584a6085df3a952b63f399f2ea2e6c1bfa2be6",
+          "width": 1003,
+          "height": 1477,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            90.05672454833984,
+            314.6319946289062,
+            340.7091094970703,
+            683.7099609375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:6",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "5a161b64cc11de25fb0708881946253e9774039c5f3db2f6e5b1b62185072211",
+          "width": 1004,
+          "height": 1477,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            257.15831451416017,
+            68.58001708984375,
+            507.8106994628906,
+            437.65798339843747
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:7",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "63e913beddf62efefe62624feda83d305784434f3a5016b04ca1656110eab077",
+          "width": 1004,
+          "height": 1477,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            257.15831451416017,
+            314.6319946289062,
+            507.8106994628906,
+            683.7099609375
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Remittance 1. Telegraphic transfer - Commission in lieu of exchange (for telegraphic transfer in HKD only): - 0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies) - Waived for remitting HKD from Hong Kong to the Chinese Mainland",
+          "row_label": "Commission in lieu of exchange (for telegraphic transfer in HKD only)",
+          "column_label": "Charge per item",
+          "conditions": "0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies); Waived for remitting HKD from Hong Kong to the Chinese Mainland",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "Remittance 1. Telegraphic transfer - Commission in lieu of exchange (for telegraphic transfer in HKD only): - 0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies) - Waived for remitting HKD from Hong Kong to the Chinese Mainland",
+          "row_label": "Commission in lieu of exchange (for telegraphic transfer in HKD only)",
+          "column_label": "Charge per item",
+          "conditions": "0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies); Waived for remitting HKD from Hong Kong to the Chinese Mainland",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v3",
+          "transcription": "Remittance 1. Telegraphic transfer - Commission in lieu of exchange (for telegraphic transfer in HKD only): - 0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies) - Waived for remitting HKD from Hong Kong to the Chinese Mainland",
+          "row_label": "Commission in lieu of exchange (for telegraphic transfer in HKD only)",
+          "column_label": "Charge per item",
+          "conditions": "0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies); Waived for remitting HKD from Hong Kong to the Chinese Mainland",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What commission in lieu of exchange is specified on BEA Online for a telegraphic transfer in HKD, and when is that commission waived?",
+    "resolved_question": "What commission in lieu of exchange is specified on BEA Online for a telegraphic transfer in HKD, and when is that commission waived?",
+    "documents": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      15
+    ]
+  },
+  "seconds": 9.22
+}

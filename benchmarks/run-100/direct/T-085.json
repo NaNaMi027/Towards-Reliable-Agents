@@ -1,0 +1,27 @@
+{
+  "id": "T-085",
+  "document": "H",
+  "question": "For a returned cheque due to insufficient funds, compare the listed per-cheque charge on an RMB current account with that on a US dollar current account. Give the currency actually printed for each.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For a cheque returned due to insufficient funds, the listed per-cheque charge is RMB200 on a Renminbi current account and HK$150 on a US dollar current account (the US dollar current account column shows HK$150).\",\"pages\":[9]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35801,
+    "completion_tokens": 59,
+    "total_tokens": 35860,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 217
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For a cheque returned due to insufficient funds, the listed per-cheque charge is RMB200 on a Renminbi current account and HK$150 on a US dollar current account (the US dollar current account column shows HK$150).",
+    "pages": [
+      9
+    ]
+  },
+  "seconds": 0.92
+}

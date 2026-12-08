@@ -1,0 +1,27 @@
+{
+  "id": "B-19",
+  "document": "B",
+  "question": "For an ATM card used at a UnionPay merchant terminal in the Chinese Mainland, what percentage is listed for payments?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"For payments at UnionPay merchant terminals in the Chinese Mainland using an ATM card, the listed charge is 1% of the transaction amount.\", \"pages\": [9]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11122,
+    "completion_tokens": 45,
+    "total_tokens": 11167,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 242
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For payments at UnionPay merchant terminals in the Chinese Mainland using an ATM card, the listed charge is 1% of the transaction amount.",
+    "pages": [
+      9
+    ]
+  },
+  "seconds": 0.45
+}

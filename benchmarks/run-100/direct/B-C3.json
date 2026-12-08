@@ -1,0 +1,27 @@
+{
+  "id": "B-C3",
+  "document": "B",
+  "question": "What single fee applies to my merchant collection setup? I have not said whether I need a collection account or Jet Payment.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"clarify\", \"message\": \"The document lists two different setup charges: HK$3,000 for a Collection account and HK$5,000 for Jet Payment (payable to JETCO). Please confirm which setup you need so I can identify the applicable single fee.\", \"pages\": [18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11122,
+    "completion_tokens": 66,
+    "total_tokens": 11188,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 242
+  },
+  "delivered": {
+    "status": "clarify",
+    "message": "The document lists two different setup charges: HK$3,000 for a Collection account and HK$5,000 for Jet Payment (payable to JETCO). Please confirm which setup you need so I can identify the applicable single fee.",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 0.8
+}

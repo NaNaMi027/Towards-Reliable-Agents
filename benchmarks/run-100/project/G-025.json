@@ -1,0 +1,240 @@
+{
+  "id": "G-025",
+  "document": "H",
+  "question": "Does utilised lending in the definition of Total Relationship Balance include mortgages and outstanding credit card amounts?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "Utilised lending facilities included in Total Relationship Balance exclude mortgages and amounts outstanding on credit cards.",
+    "evidence": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-368",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "The above fee structures are based on your Total Relationship Balance (TRB)1 which includes: \n• \t\nHong Kong dollar/Renminbi/foreign currency deposits \n• \t\nMarket value of the following investments: local and overseas securities, unit trusts, bonds, certificates of deposit, equity linked investments, structured notes, Monthly Investment Plan (Stocks/Unit Trusts) and Wayfoong Statement Gold \n• \t\nDeposit amounts of Deposit Plus and Structured Investment Deposits\n• \t\nUtilised lending facilities (excluding mortgages and amounts outstanding on credit cards) \n• \t\nLife insurance with savings or investment component*\n• \t\nHSBC MPF balances and HSBC ORSO Defined Contribution Scheme balances are administered by The Hongkong and Shanghai Banking Corporation Limited\n*\t\nFor life insurance with savings or investment component: \n1.\t Investment-linked life insurance policies include the total cash value of the policies;\n2.\t Other life insurance policies include the total cash value of the policies OR total premium paid less any annuity payments received (if applicable), whichever is higher.\nShould your TRB remain below HK$1 million for 12 months, your HSBC Premier service tier may be withdrawn.\nTo determine your overall TRB in sole capacity, the applicable TRB of all your personal sole account(s) and all your joint account(s) will be included in the calculation.2",
+        "location": "PDF 第 14 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 14,
+        "bbox": [
+          39.46729278564453,
+          204.09080505371094,
+          689.0182495117188,
+          304.37481689453125
+        ],
+        "score": 33.5245
+      }
+    ],
+    "claims": [
+      {
+        "text": "Utilised lending facilities included in Total Relationship Balance exclude mortgages and amounts outstanding on credit cards.",
+        "citations": [
+          {
+            "id": "3eff28e1edac4167b9b708b835298798-368",
+            "quote": "Utilised lending facilities (excluding mortgages and amounts outstanding on credit cards)"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "Does utilised lending in the definition of Total Relationship Balance include mortgages and outstanding credit card amounts? Total Relationship Balance utilised lending mortgages outstanding credit card",
+        "ms": 422
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 35 个片段，25415 字符",
+        "ms": 438
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1266
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1266
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1266
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 2922
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 3453
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 3453
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p14:1",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 14,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "e73f5720b8dc17d309fcbb1ae12fc5d9b1e613726882afd85a137193c2c63cae",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p14:2",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 14,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "12b3f9c9d5bd364bbfc1ad2531b5b06cf893a3bcbaefb3bff7b2780543a938f4",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p14:3",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 14,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "f8e00d47dcc47b7e4a62951a8d4adf003761bcce1110e00df2296b3865735b14",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p14:4",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 14,
+          "region": "引用区域 3eff28e1edac4167b9b708b835298798-368 左部",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "7a62e85d2a24fb12c3c3bfab84a9643a68362fdd95fdc531d579284dcab443da",
+          "width": 1589,
+          "height": 450,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            33.46729278564453,
+            198.09080505371094,
+            430.397866821289,
+            310.37481689453125
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p14:5",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 14,
+          "region": "引用区域 3eff28e1edac4167b9b708b835298798-368 右部",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "3b0cb3e32f816afeb1a326d54604fc4adac94d0d96a5980f1d1990b2b1a28641",
+          "width": 1589,
+          "height": 450,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            298.08767547607425,
+            198.09080505371094,
+            695.0182495117188,
+            310.37481689453125
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Utilised lending facilities (excluding mortgages and amounts outstanding on credit cards)",
+          "row_label": "Utilised lending facilities",
+          "column_label": "",
+          "conditions": "excluding mortgages and amounts outstanding on credit cards",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "Does utilised lending in the definition of Total Relationship Balance include mortgages and outstanding credit card amounts?",
+    "resolved_question": "Does utilised lending in the definition of Total Relationship Balance include mortgages and outstanding credit card amounts?",
+    "documents": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      14
+    ]
+  },
+  "seconds": 3.45
+}

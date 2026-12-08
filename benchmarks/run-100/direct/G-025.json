@@ -1,0 +1,29 @@
+{
+  "id": "G-025",
+  "document": "H",
+  "question": "Does utilised lending in the definition of Total Relationship Balance include mortgages and outstanding credit card amounts?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"No. The definition of Total Relationship Balance includes 'Utilised lending facilities (excluding mortgages and amounts outstanding on credit cards)', so mortgages and outstanding credit card amounts are excluded.\", \"pages\": [14, 20, 21]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35781,
+    "completion_tokens": 56,
+    "total_tokens": 35837,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 197
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "No. The definition of Total Relationship Balance includes 'Utilised lending facilities (excluding mortgages and amounts outstanding on credit cards)', so mortgages and outstanding credit card amounts are excluded.",
+    "pages": [
+      14,
+      20,
+      21
+    ]
+  },
+  "seconds": 0.8
+}

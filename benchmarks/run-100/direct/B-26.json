@@ -1,0 +1,27 @@
+{
+  "id": "B-26",
+  "document": "B",
+  "question": "What percentage is charged for a BEA Mobile FPS QR payment to a merchant in Thailand?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"For a payment to a Thailand merchant via FPS QR Payment on BEA Mobile, the charge is 1% of the payment amount.\", \"pages\": [15]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11117,
+    "completion_tokens": 44,
+    "total_tokens": 11161,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 237
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For a payment to a Thailand merchant via FPS QR Payment on BEA Mobile, the charge is 1% of the payment amount.",
+    "pages": [
+      15
+    ]
+  },
+  "seconds": 0.61
+}

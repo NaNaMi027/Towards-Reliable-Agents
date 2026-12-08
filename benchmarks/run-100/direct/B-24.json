@@ -1,0 +1,27 @@
+{
+  "id": "B-24",
+  "document": "B",
+  "question": "What charges apply when a cheque is sent for collection under the demand draft/foreign currency cheque service?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"Under the demand draft/foreign currency cheque service, a cheque sent for collection is charged HK$200 plus postage and correspondent bank charges (if any) (or its equivalent in other currencies).\", \"pages\": [14]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11118,
+    "completion_tokens": 56,
+    "total_tokens": 11174,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 238
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "Under the demand draft/foreign currency cheque service, a cheque sent for collection is charged HK$200 plus postage and correspondent bank charges (if any) (or its equivalent in other currencies).",
+    "pages": [
+      14
+    ]
+  },
+  "seconds": 0.73
+}

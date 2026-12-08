@@ -1,0 +1,27 @@
+{
+  "id": "CT-009",
+  "document": "H",
+  "question": "What is the listed charge per photocopy for sales slip retrieval for a US dollar Visa Gold card?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"The listed charge is HK$30 per photocopy for sales slip retrieval (shown as 'Sales slip retrieval — Each photocopy — HK$30').\",\"pages\":[16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35783,
+    "completion_tokens": 42,
+    "total_tokens": 35825,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 199
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The listed charge is HK$30 per photocopy for sales slip retrieval (shown as 'Sales slip retrieval — Each photocopy — HK$30').",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 0.53
+}

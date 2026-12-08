@@ -126,7 +126,12 @@ def ask(body: Ask):
         raise HTTPException(400, '问题不能为空。')
     if any(len(str(x)) > 6000 for x in body.history):
         raise HTTPException(400, '历史消息过长。')
-    docs = [document(i) for i in body.document_ids]
+    try:
+        docs = [store.for_question(i) for i in body.document_ids]
+    except KeyError:
+        raise HTTPException(404, 'Document not found.') from None
+    except (ValueError, RuntimeError, OSError):
+        raise HTTPException(422, 'Could not rebuild the document index from the original file.') from None
     return answer(docs, body.question, body.config, body.offline, body.history, scope=body.scope,
                   image_provider=PdfImages(store,docs))
 

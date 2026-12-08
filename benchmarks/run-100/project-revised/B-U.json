@@ -1,0 +1,127 @@
+{
+  "id": "B-U",
+  "document": "B",
+  "question": "Using only this schedule, what exact annual rental in HK dollars does my specific safe deposit box cost? I have not supplied my branch rental schedule.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "not_found",
+    "message": "The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.",
+    "evidence": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-28",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "1. Annual fee per box \nPlease refer to the rental schedule \nprovided by the relevant branch",
+        "location": "PDF 第 1 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "visual_content_present"
+        ],
+        "page": 1,
+        "bbox": [
+          93.64800262451172,
+          570.4076538085938,
+          477.41021728515625,
+          592.9268188476562
+        ],
+        "score": 51.8467
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-29",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "2. Deposit per box (including 2 keys) \nPlease refer to the rental schedule \nprovided by the relevant branch",
+        "location": "PDF 第 1 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "visual_content_present"
+        ],
+        "page": 1,
+        "bbox": [
+          93.64800262451172,
+          600.4076538085938,
+          477.41021728515625,
+          623.1668090820312
+        ],
+        "score": 46.6724
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-27",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "Safe deposit box service",
+        "location": "PDF 第 1 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "visual_content_present"
+        ],
+        "page": 1,
+        "bbox": [
+          93.64800262451172,
+          551.6876220703125,
+          325.2622375488281,
+          562.9268188476562
+        ],
+        "score": 36.2782
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "Using only this schedule, what exact annual rental in HK dollars does my specific safe deposit box cost? I have not supplied my branch rental schedule. safe deposit box annual rental HK dollars schedule",
+        "ms": 1234
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，9216 字符",
+        "ms": 1250
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 3281
+      },
+      {
+        "stage": "交付",
+        "detail": "not_found",
+        "ms": 3281
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "insufficient_evidence"
+      }
+    ],
+    "question": "Using only this schedule, what exact annual rental in HK dollars does my specific safe deposit box cost? I have not supplied my branch rental schedule.",
+    "resolved_question": "Using only this schedule, what exact annual rental in HK dollars does my specific safe deposit box cost? I have not supplied my branch rental schedule.",
+    "documents": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 3.28
+}

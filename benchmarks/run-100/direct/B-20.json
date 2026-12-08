@@ -1,0 +1,27 @@
+{
+  "id": "B-20",
+  "document": "B",
+  "question": "Under the branch outward telegraphic transfer tariff, what handling fee does a SupremeGold account pay versus another account, and is cable charged separately?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"Under outward remittance via branch, a SupremeGold account pays a HK$50 handling fee plus cable charge, while another account pays a HK$200 handling fee plus cable charge. Yes, the cable charge is separate (e.g., HK$100 to a beneficiary's BEA overseas branch account, or HK$130 to a beneficiary's account with another bank).\", \"pages\": [11]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11126,
+    "completion_tokens": 90,
+    "total_tokens": 11216,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 246
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "Under outward remittance via branch, a SupremeGold account pays a HK$50 handling fee plus cable charge, while another account pays a HK$200 handling fee plus cable charge. Yes, the cable charge is separate (e.g., HK$100 to a beneficiary's BEA overseas branch account, or HK$130 to a beneficiary's account with another bank).",
+    "pages": [
+      11
+    ]
+  },
+  "seconds": 0.83
+}

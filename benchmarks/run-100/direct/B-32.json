@@ -1,0 +1,27 @@
+{
+  "id": "B-32",
+  "document": "B",
+  "question": "If the English and Chinese versions of this BEA fee schedule disagree, which version prevails?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"The English version prevails. The document states: \\\"Should there be any discrepancy between the English and the Chinese versions of this fee schedule, the English version shall apply and prevail.\\\"\", \"pages\": [18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11116,
+    "completion_tokens": 53,
+    "total_tokens": 11169,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 236
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The English version prevails. The document states: \"Should there be any discrepancy between the English and the Chinese versions of this fee schedule, the English version shall apply and prevail.\"",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 0.86
+}

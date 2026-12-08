@@ -1,0 +1,130 @@
+[
+  {
+    "status": "clarify",
+    "message": "Please specify the following details: product or account type, customer category.",
+    "evidence": [
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd-79",
+        "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "text": "G2.\t\nATM card/Other account cards\t\n30 \nAnnual fee\nOverseas ATM cash withdrawal\nLocal ATM cash withdrawal\nCard replacement fee",
+        "location": "PDF 第 4 页",
+        "kind": "text",
+        "risks": [],
+        "page": 4,
+        "bbox": [
+          483.39801025390625,
+          512.83349609375,
+          803.094970703125,
+          557.8364868164062
+        ],
+        "score": 38.5909
+      },
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd-85",
+        "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "text": "G3.      Mastercard Debit Card\t\n\t\n\t\n\t\n\t\n\t\n    32\n\t\nAnnual fee\n\t\nOverseas ATM cash withdrawal\n\t\nLocal ATM cash withdrawal\n\t\nForeign currency transaction fee\n\t\nCard replacement fee",
+        "location": "PDF 第 5 页",
+        "kind": "text",
+        "risks": [],
+        "page": 5,
+        "bbox": [
+          62.64569091796875,
+          42.134071350097656,
+          379.647705078125,
+          91.60296630859375
+        ],
+        "score": 33.556
+      },
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd-101",
+        "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "text": "6. \t\nTransaction fee for ATMs\t\n38 \nCash withdrawal made through the HSBC Group’s ATM network using  \nHSBC Premier ATM Card/Junior Pack Cash Card/HSBC Premier credit card",
+        "location": "PDF 第 5 页",
+        "kind": "text",
+        "risks": [],
+        "page": 5,
+        "bbox": [
+          482.5353088378906,
+          40.293800354003906,
+          801.9943237304688,
+          67.26483154296875
+        ],
+        "score": 31.4862
+      },
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd-545",
+        "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "text": "2\t\nPlease note that any withdrawal of foreign currency through overseas ATMs will not be debited from your foreign currency account (if any), but from your Hong Kong dollar account instead. Different exchange rate, and fees and charges will apply depending on the overseas \nATM network that you are using. Please refer to the following information on the debit of your Hong Kong dollar account for any overseas ATM withdrawal.",
+        "location": "PDF 第 17 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 17,
+        "bbox": [
+          39.59609603881836,
+          311.4909362792969,
+          791.2456665039062,
+          326.178955078125
+        ],
+        "score": 31.2603
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "I want a single quote for an overseas ATM withdrawal. I have not given my card type, network or account tier. What will I pay? overseas ATM withdrawal fee quote card type network account tier",
+        "ms": 812
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，11929 字符",
+        "ms": 828
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1593
+      },
+      {
+        "stage": "交付",
+        "detail": "clarify",
+        "ms": 1593
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "unspecified"
+      }
+    ],
+    "question": "I want a single quote for an overseas ATM withdrawal. I have not given my card type, network or account tier. What will I pay?",
+    "resolved_question": "I want a single quote for an overseas ATM withdrawal. I have not given my card type, network or account tier. What will I pay?",
+    "documents": [
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  }
+]

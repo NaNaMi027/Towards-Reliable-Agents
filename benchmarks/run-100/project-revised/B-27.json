@@ -1,0 +1,217 @@
+{
+  "id": "B-27",
+  "document": "B",
+  "question": "What fee is listed for a BEA Online fund transfer to a BEA UK Branch account?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "The fee for a fund transfer to a BEA UK Branch account is HK$100 (or its equivalent in other currencies).",
+    "evidence": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-407",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "3. To a BEA UK Branch account \nHK$100 (or its equivalent in other \ncurrencies)",
+        "location": "PDF 第 15 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 15,
+        "bbox": [
+          93.64800262451172,
+          159.16757202148438,
+          473.8732604980469,
+          181.9268035888672
+        ],
+        "score": 38.9265
+      }
+    ],
+    "claims": [
+      {
+        "text": "The fee for a fund transfer to a BEA UK Branch account is HK$100 (or its equivalent in other currencies).",
+        "citations": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-407",
+            "quote": "3. To a BEA UK Branch account \nHK$100 (or its equivalent in other \ncurrencies)"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What fee is listed for a BEA Online fund transfer to a BEA UK Branch account? BEA Online fund transfer BEA UK Branch account fee",
+        "ms": 719
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，12324 字符",
+        "ms": 719
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2079
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2079
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2079
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 4344
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5032
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5032
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:1",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "efa8e76bde6a71fab399a3c61c8ac8bd2864ba83c0e103d971d5a827c4a03975",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:2",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "229533e2299d1b2a3b124863af1f52bbd1d9396b77f7c4613ab4f526133c40f6",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:3",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "cd7d65ed827279e35d3a9dc73b634338f67cd6968e95e27f9c762750f29977fc",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p15:4",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 15,
+          "region": "引用区域 a4bde25ebdca4413901e9beab44cf31f-407",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "e534641fa658b70f2a78b1aed53ca6155e2c5bffdbbf67b577e1d8ee7ac4bf54",
+          "width": 1570,
+          "height": 140,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            87.64800262451172,
+            153.16757202148438,
+            479.8732604980469,
+            187.9268035888672
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "3. To a BEA UK Branch account HK$100 (or its equivalent in other currencies)",
+          "row_label": "3. To a BEA UK Branch account",
+          "column_label": "Charge per item",
+          "conditions": "or its equivalent in other currencies",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What fee is listed for a BEA Online fund transfer to a BEA UK Branch account?",
+    "resolved_question": "What fee is listed for a BEA Online fund transfer to a BEA UK Branch account?",
+    "documents": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      15
+    ]
+  },
+  "seconds": 5.03
+}

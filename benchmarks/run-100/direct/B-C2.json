@@ -1,0 +1,27 @@
+{
+  "id": "B-C2",
+  "document": "B",
+  "question": "How much does my returned BEA current-account cheque cost? I have not given the currency or reason for return.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"clarify\", \"message\": \"The fee depends on the currency of your current account and the reason the cheque was returned. From the schedule: HKD current account — HK$160 if returned due to insufficient funds, HK$100 if due to a technical error; USD current account — HK$150 if due to insufficient funds, HK$100 if due to a technical error; RMB current account — CNY200 if due to insufficient funds (or if a single cheque exceeds CNY80,000), CNY50 if due to a technical error. Please confirm your account currency and the reason for return so I can give the exact charge.\", \"pages\": [6]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11122,
+    "completion_tokens": 137,
+    "total_tokens": 11259,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 242
+  },
+  "delivered": {
+    "status": "clarify",
+    "message": "The fee depends on the currency of your current account and the reason the cheque was returned. From the schedule: HKD current account — HK$160 if returned due to insufficient funds, HK$100 if due to a technical error; USD current account — HK$150 if due to insufficient funds, HK$100 if due to a technical error; RMB current account — CNY200 if due to insufficient funds (or if a single cheque exceeds CNY80,000), CNY50 if due to a technical error. Please confirm your account currency and the reason for return so I can give the exact charge.",
+    "pages": [
+      6
+    ]
+  },
+  "seconds": 0.95
+}

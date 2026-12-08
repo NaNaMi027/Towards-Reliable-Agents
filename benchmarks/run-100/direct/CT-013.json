@@ -1,0 +1,27 @@
+{
+  "id": "CT-013",
+  "document": "H",
+  "question": "Under section G2 (ATM card/Other account cards), what is the listed overseas ATM withdrawal fee for an HSBC One customer using the HSBC Group ATM network outside Hong Kong? State the withdrawal fee separately from conversion charges or overseas bank surcharges.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"Under Section G2 (ATM card/Other account cards), for an HSBC One customer withdrawing cash from the HSBC Group's ATM network outside Hong Kong, the listed fee is HK$20 per transaction. This is the withdrawal fee only; it does not include any conversion charges (e.g., the 1% conversion charge applied on the HKD equivalent for withdrawals via HSBC overseas ATMs in designated locations) or any surcharges that overseas banks may levy.\",\"pages\":[17]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35815,
+    "completion_tokens": 107,
+    "total_tokens": 35922,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 231
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "Under Section G2 (ATM card/Other account cards), for an HSBC One customer withdrawing cash from the HSBC Group's ATM network outside Hong Kong, the listed fee is HK$20 per transaction. This is the withdrawal fee only; it does not include any conversion charges (e.g., the 1% conversion charge applied on the HKD equivalent for withdrawals via HSBC overseas ATMs in designated locations) or any surcharges that overseas banks may levy.",
+    "pages": [
+      17
+    ]
+  },
+  "seconds": 1.17
+}

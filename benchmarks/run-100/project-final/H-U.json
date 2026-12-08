@@ -1,0 +1,123 @@
+{
+  "id": "H-U",
+  "document": "H",
+  "question": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "not_found",
+    "message": "The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.",
+    "evidence": [
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72-3",
+        "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "text": "Bank tariff guide for \nHSBC Wealth and \nPersonal Banking \nCustomers",
+        "location": "PDF 第 1 页",
+        "kind": "text",
+        "risks": [],
+        "page": 1,
+        "bbox": [
+          451.5591125488281,
+          75.75970458984375,
+          718.733642578125,
+          231.63169860839844
+        ],
+        "score": 20.7798
+      },
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72-23",
+        "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "text": "Bank tariff guide for HSBC Wealth\nand Personal Banking Customers",
+        "location": "PDF 第 2 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "extractor_disagreement"
+        ],
+        "page": 2,
+        "bbox": [
+          460.6499938964844,
+          38.50007247924805,
+          744.2559204101562,
+          94.12007141113281
+        ],
+        "score": 20.7798
+      },
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72-356",
+        "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "text": "1 November 2017, the cancellation fee will be subject to a minimum of HK$5,000. Effective 1 Nov 2023 Government Housing Scheme* applications are also subject to cancellation fee.",
+        "location": "PDF 第 13 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 13,
+        "bbox": [
+          40.31255340576172,
+          320.53021240234375,
+          547.0835571289062,
+          328.2162170410156
+        ],
+        "score": 20.5995
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023? guide personal account closing balance 5 July 2023",
+        "ms": 1406
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，14086 字符",
+        "ms": 1422
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2250
+      },
+      {
+        "stage": "交付",
+        "detail": "not_found",
+        "ms": 2250
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v10-table-notes",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "insufficient_evidence"
+      }
+    ],
+    "question": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023?",
+    "resolved_question": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023?",
+    "documents": [
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 2.25
+}

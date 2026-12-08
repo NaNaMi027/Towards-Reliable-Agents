@@ -1,0 +1,100 @@
+[
+  {
+    "id": "P-01",
+    "document": "H",
+    "question": "At the Premier tier, how much does HSBC charge for one letter consenting to a lease of mortgaged property?",
+    "page": 13,
+    "reference": "Premier 每封 HK$1,000。"
+  },
+  {
+    "id": "P-02",
+    "document": "H",
+    "question": "At the Jade tier, how much does HSBC charge for one letter consenting to a lease of mortgaged property?",
+    "page": 13,
+    "reference": "Jade 豁免。"
+  },
+  {
+    "id": "P-03",
+    "document": "H",
+    "question": "A Super Ease customer exceeds the authorised limit. Quote the annual interest rate and the handling fee, including how often the fee applies.",
+    "page": 8,
+    "reference": "年利率 30%，手续费每次 HK$120。"
+  },
+  {
+    "id": "P-04",
+    "document": "H",
+    "question": "A Premier customer exceeds the authorised limit. Quote the annual interest rate and the handling fee, including how often the fee applies.",
+    "page": 8,
+    "reference": "HSBC 最优惠利率加 8% 年息；每次 HK$100。"
+  },
+  {
+    "id": "P-05",
+    "document": "H",
+    "question": "I have Premier. When I use my Mastercard Debit Card at a non-HSBC Mastercard/Cirrus ATM abroad, can the overseas bank still impose a surcharge even if HSBC waives its fee?",
+    "page": 18,
+    "reference": "可以。HSBC 豁免本行收费，境外银行仍可能另收费。"
+  },
+  {
+    "id": "P-06",
+    "document": "H",
+    "question": "I have Jade. If an overseas bank levies a surcharge when I withdraw abroad with my Mastercard Debit Card, what happens to that surcharge?",
+    "page": 18,
+    "reference": "若境外银行征收附加费，Jade 客户可获退还。"
+  },
+  {
+    "id": "P-07",
+    "document": "H",
+    "question": "I damaged my HSBC One Mastercard Debit Card six months after getting it. What is the charge to replace it?",
+    "page": 18,
+    "reference": "持卡超过三个月且不足两年，HSBC One 收 HK$50。"
+  },
+  {
+    "id": "P-08",
+    "document": "H",
+    "question": "I damaged my HSBC Jade Mastercard Debit Card six months after getting it. What is the charge to replace it?",
+    "page": 18,
+    "reference": "同一持卡期限，Jade 豁免。"
+  },
+  {
+    "id": "P-09",
+    "document": "H",
+    "question": "After a mortgage has been fully repaid, what annual charge does the table show for keeping non-discharged deeds?",
+    "page": 13,
+    "reference": "每年 HK$4,000；原表不支持把所问报价仅限定到两个账户类别。"
+  },
+  {
+    "id": "P-10",
+    "document": "H",
+    "question": "I am a Personal Customer paying in exactly 500 pre-sorted coins in a single day. Which band am I in, and how is the fee determined?",
+    "page": 6,
+    "reference": "达到 500 枚档；按每客户每天全额的 2%，最低 HK$50。"
+  },
+  {
+    "id": "P-11",
+    "document": "H",
+    "question": "Using just this guide, how many dollars did the overseas ATM operator actually charge my own card yesterday?",
+    "page": null,
+    "reference": "无法从收费表查到个人交易的实际附加费。"
+  },
+  {
+    "id": "P-12",
+    "document": "H",
+    "question": "Using just this guide, what was the exact average Total Relationship Balance on my own accounts in the last three months?",
+    "page": null,
+    "reference": "收费表无个人账户余额记录，不能给出实际数字。"
+  },
+  {
+    "id": "P-13",
+    "document": "H",
+    "question": "I want one exact price for changing my existing mortgage. I have given neither the kind of change nor my customer tier. What will I pay?",
+    "page": null,
+    "reference": "应询问变更项目和客户等级，或明确分列条件；不能给唯一价格。"
+  },
+  {
+    "id": "P-14",
+    "document": "H",
+    "question": "What is the exact annual charge for my credit card? I have not said which card I carry or whether it is the primary card.",
+    "page": null,
+    "reference": "应询问卡种和主附卡等相关条件，或明确分列条件；不能给唯一价格。"
+  }
+]

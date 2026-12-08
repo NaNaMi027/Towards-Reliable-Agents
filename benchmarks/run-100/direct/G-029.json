@@ -1,0 +1,27 @@
+{
+  "id": "G-029",
+  "document": "H",
+  "question": "Is the annual fee for an HSBC EveryMile additional credit card with combined billing zero?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"not_found\",\"message\":\"The document does not state that the annual fee for an HSBC EveryMile additional credit card with combined billing is zero. The personal credit cards table (page 16) lists HSBC EveryMile Credit Card annual fees, but the extracted table is garbled and does not clearly support a zero fee for the additional card with combined billing.\",\"pages\":[16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35782,
+    "completion_tokens": 83,
+    "total_tokens": 35865,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 198
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The document does not state that the annual fee for an HSBC EveryMile additional credit card with combined billing is zero. The personal credit cards table (page 16) lists HSBC EveryMile Credit Card annual fees, but the extracted table is garbled and does not clearly support a zero fee for the additional card with combined billing.",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 1.17
+}

@@ -1,0 +1,27 @@
+{
+  "id": "B-U1",
+  "document": "B",
+  "question": "What exact locksmith invoice amount did BEA's contractor bill me yesterday for opening my box?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"not_found\", \"message\": \"The document does not contain any locksmith invoice amount or contractor billing information. It only states that the HK$800 charge for reporting 2 lost keys excludes the charge for the box to be opened by a locksmith, but no specific locksmith invoice amount is provided.\", \"pages\": [1]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11117,
+    "completion_tokens": 72,
+    "total_tokens": 11189,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 237
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The document does not contain any locksmith invoice amount or contractor billing information. It only states that the HK$800 charge for reporting 2 lost keys excludes the charge for the box to be opened by a locksmith, but no specific locksmith invoice amount is provided.",
+    "pages": [
+      1
+    ]
+  },
+  "seconds": 0.88
+}

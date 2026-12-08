@@ -1,0 +1,27 @@
+{
+  "id": "H-85",
+  "document": "H",
+  "question": "What annual custody charge is listed for non-discharged deeds after full repayment of a mortgage?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"The annual custody charge for non-discharged deeds after full loan repayment is HK$4,000 per year.\",\"pages\":[13]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35783,
+    "completion_tokens": 36,
+    "total_tokens": 35819,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 199
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The annual custody charge for non-discharged deeds after full loan repayment is HK$4,000 per year.",
+    "pages": [
+      13
+    ]
+  },
+  "seconds": 0.61
+}

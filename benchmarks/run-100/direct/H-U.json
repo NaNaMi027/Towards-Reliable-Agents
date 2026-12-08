@@ -1,0 +1,25 @@
+{
+  "id": "H-U",
+  "document": "H",
+  "question": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"not_found\", \"message\": \"The attached guide does not contain any account-specific balance information; it only lists service fees and charges, so the closing balance of your personal account on 5 July 2023 cannot be determined from this document.\", \"pages\": []}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35786,
+    "completion_tokens": 59,
+    "total_tokens": 35845,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 202
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The attached guide does not contain any account-specific balance information; it only lists service fees and charges, so the closing balance of your personal account on 5 July 2023 cannot be determined from this document.",
+    "pages": []
+  },
+  "seconds": 0.73
+}

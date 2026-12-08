@@ -1,0 +1,305 @@
+{
+  "id": "T-100",
+  "document": "H",
+  "question": "Using a Mastercard Debit Card in Hong Kong at a non-HSBC Mastercard/Cirrus ATM, what local cash withdrawal fee applies to Premier and to Jade?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For a Mastercard Debit Card local ATM cash withdrawal in Hong Kong from a non-HSBC Group ATM network (Mastercard/Cirrus network), the HSBC Premier fee is HK$25 per transaction.\n\nFor the same Mastercard Debit Card local ATM cash withdrawal in Hong Kong from a non-HSBC Group ATM network (Mastercard/Cirrus network), the HSBC Jade fee is Waived.",
+    "evidence": [
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92-555",
+        "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "text": "G3. Mastercard Debit Card/Mastercard Supplementary Debit Card | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | Personal Integrated Account | HSBC One | HSBC Premier | HSBC Premier | HSBC Jade\nAnnual fee | Waived | Waived | Waived | Waived | Waived\nOverseas ATM cash withdrawal1, 2, 3\nFrom the HSBC Group’s ATM network outside of HK | Waived | Waived | Waived | Waived | Waived\nFrom non-HSBC Group’s ATM network outside of HK\n(Mastercard/ Cirrus network) | HK$40 per transaction | HK$40 per transaction | Waived | Waived | Waived\nLocal ATM cash withdrawal\nFrom the HSBC Group’s ATM network in HK | No charge | No charge | No charge | No charge | No charge\nFrom non-HSBC Group’s ATM network in HK\n(Mastercard/ Cirrus network) | HK$25 per transaction | HK$25 per transaction | HK$25 per transaction | Waived | Waived\nForeign currency transaction fee4,5\nFor cash withdrawal transactions | Waived | Waived | Waived | Waived | Waived\nFor purchase or online transactions | Waived | Waived | Waived | Waived | Waived\nCard replacement fee | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years) | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years) | HK$50\n(for replacement of a lost or\ndamaged card that has been held\nby the customer for more than\nthree months but less than two\nyears) | Waived | Waived",
+        "location": "PDF 第 18 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 18,
+        "bbox": [
+          40.15700149536133,
+          39.260009765625,
+          801.0577392578125,
+          258.99420166015625
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For a Mastercard Debit Card local ATM cash withdrawal in Hong Kong from a non-HSBC Group ATM network (Mastercard/Cirrus network), the HSBC Premier fee is HK$25 per transaction.",
+        "citations": [
+          {
+            "id": "33751d3f731c41c4b9a4e1093b56cb92-555",
+            "quote": "From non-HSBC Group’s ATM network in HK\n(Mastercard/ Cirrus network) | HK$25 per transaction | HK$25 per transaction | HK$25 per transaction | Waived | Waived"
+          }
+        ]
+      },
+      {
+        "text": "For the same Mastercard Debit Card local ATM cash withdrawal in Hong Kong from a non-HSBC Group ATM network (Mastercard/Cirrus network), the HSBC Jade fee is Waived.",
+        "citations": [
+          {
+            "id": "33751d3f731c41c4b9a4e1093b56cb92-555",
+            "quote": "From non-HSBC Group’s ATM network in HK\n(Mastercard/ Cirrus network) | HK$25 per transaction | HK$25 per transaction | HK$25 per transaction | Waived | Waived"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "Using a Mastercard Debit Card in Hong Kong at a non-HSBC Mastercard/Cirrus ATM, what local cash withdrawal fee applies to Premier and to Jade? Mastercard Debit Card Hong Kong non-HSBC ATM cash withdrawal fee Premier Jade",
+        "ms": 781
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，13984 字符",
+        "ms": 812
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2406
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2406
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2406
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 5172
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 6109
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 6109
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p18:1",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 18,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "857d55b0babb3879c7c85e636b141da78ca2ae39c7eed1aaeffe9f5f15f3054b",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p18:2",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 18,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "e23a45c63f970fd34b2425f8802e470ff07a645c3e8501518f4cff37089a5f2b",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p18:3",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 18,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "30b790422c00d4d42d39dd30a65fb300e543f7208257940519261d5b3ee6bf38",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p18:4",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 18,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "c24272490ad0a14d4499589deff34ab70872feab81dc91ac0906bfbbb49c51d2",
+          "width": 1799,
+          "height": 520,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            40.15700149536133,
+            39.260009765625,
+            496.697444152832,
+            171.10052490234375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p18:5",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 18,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "d06fb790f39104193e947f46442037aaee0e929d01f405cf6fb96d9ee328353c",
+          "width": 1799,
+          "height": 520,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            40.15700149536133,
+            127.1536865234375,
+            496.697444152832,
+            258.99420166015625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p18:6",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 18,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "184a4c7248ca4beee60c4e2cef368dcdb1cc76ec09d58d8aab24baefb6f44c56",
+          "width": 1799,
+          "height": 520,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.5172966003418,
+            39.260009765625,
+            801.0577392578125,
+            171.10052490234375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p18:7",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 18,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "c14dec73a9ebbd0341bb7a494824f75c9f1b304d04b991f369ba9e39258b57a5",
+          "width": 1799,
+          "height": 520,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.5172966003418,
+            127.1536865234375,
+            801.0577392578125,
+            258.99420166015625
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Local ATM cash withdrawal — From non-HSBC Group's ATM network in HK (Mastercard/ Cirrus network): HSBC Premier — HK$25 per transaction; HSBC Jade — Waived",
+          "row_label": "From non-HSBC Group's ATM network in HK (Mastercard/ Cirrus network)",
+          "column_label": "HSBC Premier / HSBC Jade",
+          "conditions": "Local ATM cash withdrawal; From non-HSBC Group's ATM network in HK (Mastercard/ Cirrus network)",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "Local ATM cash withdrawal — From non-HSBC Group's ATM network in HK (Mastercard/ Cirrus network): HSBC Premier — HK$25 per transaction; HSBC Jade — Waived",
+          "row_label": "From non-HSBC Group's ATM network in HK (Mastercard/ Cirrus network)",
+          "column_label": "HSBC Premier / HSBC Jade",
+          "conditions": "Local ATM cash withdrawal; From non-HSBC Group's ATM network in HK (Mastercard/ Cirrus network)",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "Using a Mastercard Debit Card in Hong Kong at a non-HSBC Mastercard/Cirrus ATM, what local cash withdrawal fee applies to Premier and to Jade?",
+    "resolved_question": "Using a Mastercard Debit Card in Hong Kong at a non-HSBC Mastercard/Cirrus ATM, what local cash withdrawal fee applies to Premier and to Jade?",
+    "documents": [
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 6.11
+}

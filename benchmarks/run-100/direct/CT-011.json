@@ -1,0 +1,27 @@
+{
+  "id": "CT-011",
+  "document": "H",
+  "question": "Does the guide list a virtual card account charge for the iCAN Card, and if so, what is it?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"Yes. In the personal credit cards table (Section G1), the 'Virtual card account' row lists 'N/A' for the iCAN Card (as it does for all card types shown).\",\"pages\":[16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35786,
+    "completion_tokens": 52,
+    "total_tokens": 35838,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 202
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "Yes. In the personal credit cards table (Section G1), the 'Virtual card account' row lists 'N/A' for the iCAN Card (as it does for all card types shown).",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 0.78
+}

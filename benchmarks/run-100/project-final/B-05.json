@@ -1,0 +1,254 @@
+{
+  "id": "B-05",
+  "document": "B",
+  "question": "For a bank confirmation for audit purposes, give the base charge, its minimum and the additional charge for physical delivery by mail.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "The base charge for a bank confirmation of information for audit purposes is HK$330 per account, with a minimum of HK$650.\n\nPhysical delivery in the form of mailing incurs an additional HK$100 per request.",
+    "evidence": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-92",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "HK$330 per account (minimum HK$650)",
+        "location": "PDF 第 3 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 3,
+        "bbox": [
+          322.4599914550781,
+          157.48757934570312,
+          505.3422546386719,
+          168.72679138183594
+        ]
+      },
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-93",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "- Physical delivery in form of mailing \nAdditional HK$100 per request",
+        "location": "PDF 第 3 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 3,
+        "bbox": [
+          111.6500015258789,
+          187.72756958007812,
+          461.3922424316406,
+          198.96678161621094
+        ],
+        "score": 30.9915
+      }
+    ],
+    "claims": [
+      {
+        "text": "The base charge for a bank confirmation of information for audit purposes is HK$330 per account, with a minimum of HK$650.",
+        "citations": [
+          {
+            "id": "8b80671750174d64ae5342bce8f08f0d-92",
+            "quote": "HK$330 per account (minimum HK$650)"
+          }
+        ]
+      },
+      {
+        "text": "Physical delivery in the form of mailing incurs an additional HK$100 per request.",
+        "citations": [
+          {
+            "id": "8b80671750174d64ae5342bce8f08f0d-93",
+            "quote": "- Physical delivery in form of mailing \nAdditional HK$100 per request"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "For a bank confirmation for audit purposes, give the base charge, its minimum and the additional charge for physical delivery by mail. bank confirmation audit base charge minimum additional charge physical delivery mail",
+        "ms": 750
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，12836 字符",
+        "ms": 765
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1797
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1797
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1797
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 4875
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5547
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5547
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v10-table-notes",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:1",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "80f42308fc2a523d15f5dc5d8756ec13674398e46b8bb53bcb8546b8b18a1a4c",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:2",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "c3b2f51ba352e40d84515444e833d18d63ab4e21a8614031d2ccf9f2ccc8c6ab",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:3",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "18d93ea56e3d2991efe12344b3bc6022fddf50a68f9007ca7d225d50415cb80a",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:4",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "引用区域 8b80671750174d64ae5342bce8f08f0d-93",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "44485a8127dc448848da41237188eb667494abd36df0abfa065367fb0a8d1fb6",
+          "width": 1448,
+          "height": 94,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            105.6500015258789,
+            181.72756958007812,
+            467.3922424316406,
+            204.96678161621094
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Bank confirmation of information for audit purposes HK$330 per account (minimum HK$650)",
+          "row_label": "Bank confirmation of information for audit purposes",
+          "column_label": "Charge per item",
+          "conditions": "minimum HK$650",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "- Physical delivery in form of mailing Additional HK$100 per request",
+          "row_label": "- Physical delivery in form of mailing",
+          "column_label": "Charge per item",
+          "conditions": "Additional HK$100 per request",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "For a bank confirmation for audit purposes, give the base charge, its minimum and the additional charge for physical delivery by mail.",
+    "resolved_question": "For a bank confirmation for audit purposes, give the base charge, its minimum and the additional charge for physical delivery by mail.",
+    "documents": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      3
+    ]
+  },
+  "seconds": 5.55
+}

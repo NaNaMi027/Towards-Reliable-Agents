@@ -29,6 +29,13 @@ class Store:
                 raise KeyError(doc_id)
             return json.loads(p.read_text(encoding='utf-8'))
 
+    def for_question(self, doc_id):
+        with self.lock:
+            doc = self.get(doc_id)
+            if doc.get('parser_version') == 'generic-v3-table-context':
+                return self.reindex(doc_id)
+            return doc
+
     # 将保留的原件作为下载响应，文件路径由存储层确定。
     def source(self, doc_id):
         doc = self.get(doc_id)

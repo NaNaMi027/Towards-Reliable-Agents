@@ -1,0 +1,27 @@
+{
+  "id": "H-C3",
+  "document": "H",
+  "question": "What annual rate and handling charge apply to my unauthorised overdraft? My account product is unspecified.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"clarify\", \"message\": \"The unauthorised overdraft rate and handling charge depend on your account product, which you have not specified. The guide lists different rates and handling charges by account type (e.g., HSBC Premier/HSBC Jade: HSBC Best Lending Rate + 8% p.a. plus HK$100 handling charge; AssetLink/Personal Overdraft/HSBC One/Personal Integrated Account: HSBC Best Lending Rate + 8% p.a. plus HK$120 handling charge; HKD current/HKD statement savings: 24% p.a. plus HK$120; Super Ease: 30% p.a. plus HK$120; USD current: HSBC USD Best Lending Rate + 6% p.a. plus HK$120; Home Owner's Overdraft: HSBC Best Lending Rate + 6% p.a. plus HK$120; Revolving Credit Facility: HK$120 handling charge). Please tell me which account product you hold so I can give the applicable rate and handling charge.\", \"pages\": [8]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35784,
+    "completion_tokens": 229,
+    "total_tokens": 36013,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 200
+  },
+  "delivered": {
+    "status": "clarify",
+    "message": "The unauthorised overdraft rate and handling charge depend on your account product, which you have not specified. The guide lists different rates and handling charges by account type (e.g., HSBC Premier/HSBC Jade: HSBC Best Lending Rate + 8% p.a. plus HK$100 handling charge; AssetLink/Personal Overdraft/HSBC One/Personal Integrated Account: HSBC Best Lending Rate + 8% p.a. plus HK$120 handling charge; HKD current/HKD statement savings: 24% p.a. plus HK$120; Super Ease: 30% p.a. plus HK$120; USD current: HSBC USD Best Lending Rate + 6% p.a. plus HK$120; Home Owner's Overdraft: HSBC Best Lending Rate + 6% p.a. plus HK$120; Revolving Credit Facility: HK$120 handling charge). Please tell me which account product you hold so I can give the applicable rate and handling charge.",
+    "pages": [
+      8
+    ]
+  },
+  "seconds": 1.3
+}

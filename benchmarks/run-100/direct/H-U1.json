@@ -1,0 +1,27 @@
+{
+  "id": "H-U1",
+  "document": "H",
+  "question": "What was the actual postage amount HSBC paid to mail my last cheque book? Use only this guide.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"not_found\", \"message\": \"The guide does not state the actual postage amount HSBC paid to mail a cheque book. It only lists the cheque-book delivery charges to the customer: by ordinary mail is Nil and by registered mail is HK$25 per cheque-book (page 9).\", \"pages\": [9]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35785,
+    "completion_tokens": 71,
+    "total_tokens": 35856,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 201
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The guide does not state the actual postage amount HSBC paid to mail a cheque book. It only lists the cheque-book delivery charges to the customer: by ordinary mail is Nil and by registered mail is HK$25 per cheque-book (page 9).",
+    "pages": [
+      9
+    ]
+  },
+  "seconds": 1.08
+}

@@ -1,0 +1,27 @@
+{
+  "id": "T-082",
+  "document": "H",
+  "question": "A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"No. For HSBC One, setting up, amending or suppressing a standing instruction via HSBC branches is waived (the HK$70 branch charge applies to Personal Customer/Personal Integrated Account, not HSBC One). In addition, standing instruction charges are waived for senior citizens aged 65 and above / Senior Citizen Card holders.\",\"pages\":[7]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35793,
+    "completion_tokens": 78,
+    "total_tokens": 35871,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 209
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "No. For HSBC One, setting up, amending or suppressing a standing instruction via HSBC branches is waived (the HK$70 branch charge applies to Personal Customer/Personal Integrated Account, not HSBC One). In addition, standing instruction charges are waived for senior citizens aged 65 and above / Senior Citizen Card holders.",
+    "pages": [
+      7
+    ]
+  },
+  "seconds": 0.77
+}

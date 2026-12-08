@@ -1,0 +1,27 @@
+{
+  "id": "B-07",
+  "document": "B",
+  "question": "What are the rates for the first five pages and for each subsequent page of a facsimile sent within Hong Kong, including any minimum?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"For a facsimile sent within Hong Kong: the first 5 pages are charged at HK$20 per page (minimum HK$100), and each subsequent page over 5 pages is charged at HK$50 per page.\", \"pages\": [4]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11126,
+    "completion_tokens": 62,
+    "total_tokens": 11188,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 246
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For a facsimile sent within Hong Kong: the first 5 pages are charged at HK$20 per page (minimum HK$100), and each subsequent page over 5 pages is charged at HK$50 per page.",
+    "pages": [
+      4
+    ]
+  },
+  "seconds": 0.94
+}

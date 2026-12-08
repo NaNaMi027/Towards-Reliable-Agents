@@ -1,0 +1,27 @@
+{
+  "id": "CT-016",
+  "document": "H",
+  "question": "Under section G2, what fee applies when an HSBC One customer withdraws cash from a non-HSBC ATM in Hong Kong using the Visa/Plus network?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"Under section G2, for a local ATM cash withdrawal from a non-HSBC Group's ATM network in Hong Kong (Visa/Plus or Mastercard/Cirrus network), the fee is HK$25 per transaction (including for secondary account(s) using a Visa or Mastercard card).\", \"pages\": [17]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35797,
+    "completion_tokens": 77,
+    "total_tokens": 35874,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 213
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "Under section G2, for a local ATM cash withdrawal from a non-HSBC Group's ATM network in Hong Kong (Visa/Plus or Mastercard/Cirrus network), the fee is HK$25 per transaction (including for secondary account(s) using a Visa or Mastercard card).",
+    "pages": [
+      17
+    ]
+  },
+  "seconds": 0.97
+}

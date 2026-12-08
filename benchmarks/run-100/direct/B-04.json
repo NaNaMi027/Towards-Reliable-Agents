@@ -1,0 +1,27 @@
+{
+  "id": "B-04",
+  "document": "B",
+  "question": "What does BEA charge for a balance certificate?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"BEA charges HK$200 per balance certificate.\", \"pages\": [3]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11108,
+    "completion_tokens": 26,
+    "total_tokens": 11134,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 228
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "BEA charges HK$200 per balance certificate.",
+    "pages": [
+      3
+    ]
+  },
+  "seconds": 0.62
+}

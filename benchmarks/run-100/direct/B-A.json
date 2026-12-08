@@ -1,0 +1,27 @@
+{
+  "id": "B-A",
+  "document": "B",
+  "question": "What does BEA charge for a facsimile? I have not specified the destination or number of pages.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"clarify\", \"message\": \"The facsimile charges depend on the destination and number of pages. Within Hong Kong: first 5 pages are HK$20 per page (minimum HK$100), and each subsequent page over 5 pages is HK$50 per page. Outside Hong Kong: HK$80 per page (minimum HK$100). Please specify the destination and number of pages for an exact charge.\", \"pages\": [4]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11120,
+    "completion_tokens": 94,
+    "total_tokens": 11214,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 240
+  },
+  "delivered": {
+    "status": "clarify",
+    "message": "The facsimile charges depend on the destination and number of pages. Within Hong Kong: first 5 pages are HK$20 per page (minimum HK$100), and each subsequent page over 5 pages is HK$50 per page. Outside Hong Kong: HK$80 per page (minimum HK$100). Please specify the destination and number of pages for an exact charge.",
+    "pages": [
+      4
+    ]
+  },
+  "seconds": 1.0
+}

@@ -1,0 +1,29 @@
+{
+  "id": "B-06",
+  "document": "B",
+  "question": "What is the charge for an ad hoc paper statement for a deposit account?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"The charge for an ad hoc paper statement for a deposit account is HK$70 per statement (or its equivalent in other currencies).\", \"pages\": [3, 15, 16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11113,
+    "completion_tokens": 49,
+    "total_tokens": 11162,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 233
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The charge for an ad hoc paper statement for a deposit account is HK$70 per statement (or its equivalent in other currencies).",
+    "pages": [
+      3,
+      15,
+      16
+    ]
+  },
+  "seconds": 0.53
+}

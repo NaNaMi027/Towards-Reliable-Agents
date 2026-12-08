@@ -1,0 +1,376 @@
+% !TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{fontspec,graphicx,booktabs,tabularx,array,longtable,url}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.15}
+\renewcommand{\floatpagefraction}{.78}
+\raggedbottom
+\renewcommand{\refname}{References}
+\title{Towards a Reliable Agent\\[4pt]\large Checking answers against the original tariff table}
+\author{LI Yuxuan \\ \small CSIT 6910 Individual Project, HKUST}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A customer asking about a bank fee needs the figure under their own account column. Citing the right page still fails if an answer reads an adjacent cell or drops a footnote. I built a document assistant that stores the uploaded file locally, expands horizontally spanned table cells, and retrieves tables together with their linked footnotes. When a PDF carries alignment risks, separate model calls inspect the rendered page image, verify column and billing-unit qualifiers, and repair split table citations by line range before delivery. On 100 paired questions from two Hong Kong bank tariffs using the same DeepSeek model, direct PDF reading produced 62 complete answers, 15 wrong answers and 23 withheld cases. On this 100-question test set, the assistant gave 67 complete answers, withheld 33 answers and gave no wrong answers. This raised delivered accuracy from 80.5\% to 100.0\% and lifted complete coverage from 73.8\% to 79.8\%, with 100.0\% strict page precision across all 67 delivered answers. Four multi-turn dialogues tested follow-up handling. An 80-item replay and 14 paraphrase questions tested the verification checks.
+\end{abstract}
+
+\section{Introduction}
+Customer-service assistants answering from bank tariff PDFs must avoid quoting a wrong price even when they find the right page. On page 6 of the HSBC tariff guide, HK\$60 and HK\$40 sit side by side on the cashier's order row. Both are branch fees, so the right amount depends on whether the customer holds an HSBC One or a Premier account. Checking only the page number and service name leaves both prices in play.
+
+Text extraction pipelines and native PDF upload services both lose table structure on dense schedules. DeepSeek file parsing extracts the PDF before answering [4], but merged cells, repeated headers and footnotes still lead the model to pick the wrong tier or waive an active charge. Even with the page image, a single call can attach a footnote to the wrong row or omit a per-occurrence or per-account charging basis.
+
+This project studies how structured extraction, deterministic qualifier checks and independent visual inspection achieve zero-error delivery using off-the-shelf models and parsers [1]. The assistant treats the uploaded file as its sole knowledge source and releases an answer only when every check passes. Across multi-turn conversations, it merges follow-up conditions and resets on topic switches. When evidence remains ambiguous, it names the missing fields or returns the exact source page for manual review.
+
+The evaluation compares direct PDF reading against the project assistant on two English Hong Kong bank tariffs [2,3]. These are the HSBC customer tariff guide and the Bank of East Asia (BEA) General Services schedule, which differ in column layout, merged spans and footnote style. Both routes answered 100 paired single-turn questions, supplemented by multi-turn dialogues, fixed-candidate replay and tier-swap checks.
+
+\section{System design}
+The system design enforces traceability so every quoted number maps back to a verifiable cell or passage in the original file. Keeping the raw document and structured location metadata locally lets automated gates and human reviewers inspect the exact source.
+
+\subsection{Overall flow}
+Each enquiry passes through four sequential stages that separate query resolution and candidate drafting from verification.
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item Import and index. The system hashes the file, splits it into locatable passages, and expands short horizontal spans across covered columns. It also stores page coordinates and risk tags for every passage.
+\item Plan and retrieve. A planning call resolves follow-up details from up to six recent turns and proposes search terms. If passages fit within the budget, the full file is used, and otherwise BM25 selects hits with enclosing tables and linked footnotes.
+\item Verify and check qualifiers. Deterministic rules verify quotations, billing units and symbol waivers, using one line-indexed repair pass if a table quote splits lines. Visual checking then inspects rendered pages, runs five qualifier checks and passes the draft to a semantic check.
+\item Deliver or route. An answer is released only when all gates pass. Otherwise, the assistant returns one of the fallback states in Table~\ref{tab:status} alongside the retrieved source pages.
+\end{enumerate}
+
+Separating roles across model calls prevents the model from confirming its own misreading. The candidate call reads extracted text without seeing the page image. The visual reader receives only the question, target coordinates, repeated question headings and rendered images without seeing the candidate price. Qualifier rules, a comparison call and a final semantic check then verify that the visual reading, quoted text and claim agree.
+
+\begin{table}[!htbp]\centering\small
+\caption{Delivery states and the next step for the customer. Only \texttt{answer} releases a conclusion.}\label{tab:status}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{.25\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+State & Meaning & When it appears \\
+\midrule
+\texttt{answer} & a conclusion with quotations is delivered & quotations, numbers, risk checks, visual checks, qualifiers and semantic checks all pass \\
+\texttt{clarify} & the system asks for the missing fields & the question lacks required customer, card, channel or location details \\
+\texttt{not\_found} & the current evidence is not enough & the retrieved passages do not support a conclusion \\
+\texttt{out\_of\_scope} & the question is outside the set scope & the question is unrelated to the document, and a scope was set in advance \\
+\texttt{review} & the case goes to human review & a parsing risk remains unresolved, visual and text readings disagree, or qualifier checks fail \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Figure~\ref{fig:workspace} shows the browser interface after answering G-008. The left panel lists the active document, and the middle pane shows the English answer with its expandable quotation. The right sidebar keeps the extracted passage and original table image open for direct verification.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{figures/workspace.png}
+\caption{The running assistant after answering G-008. The customer specified an HSBC One account, a branch transaction and no footnote exemption. The answer gives HK\$60 and links to the first table on physical page 6.}
+\label{fig:workspace}\end{figure}
+
+\subsection{Source metadata and risk tags}
+Metadata and risk tags record where each passage sits and which extraction properties need checking before an answer is trusted. When the parser version changes, the store re-parses the saved original file automatically on the next query without manual re-upload.
+
+Tags operate at three levels across the index. The document level records the filename, SHA-256 hash and parser version (\texttt{generic-v4-horizontal-spans}) to separate editions. The passage level records the identifier, physical page and bounding rectangle, while data tags flag structural conditions such as merged cells or extractor disagreement.
+
+Tags attach strictly to the scope where the parser detects them and group into three handling tiers listed in Table~\ref{tab:tags}. Page-level tags follow every passage on a page, table tags follow the table block, and split tags follow divided passages. Advisory tags such as a logo never block delivery on their own. Checkable layout tags permit delivery after visual verification, while non-checkable tags route straight to review.
+
+\begin{table}[!htbp]\centering\small
+\caption{Source properties recorded at import and how the assistant handles them.}\label{tab:tags}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.27\linewidth}>{\raggedright\arraybackslash}p{.31\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Tag & Data state & Effect on the answer \\
+\midrule
+\texttt{pdf\_table\_}\newline{}\texttt{alignment\_}\newline{}\texttt{unverified} & The parser found a table but has not confirmed the row and column assignments. & Check the headings and values on the original grid. \\
+\texttt{merged\_or\_}\newline{}\texttt{empty\_cells} & The extraction contains a merged or empty position. & Keep the position and inspect the original cell boundaries. \\
+\texttt{extractor\_}\newline{}\texttt{disagreement} & The overlap between the two extractors' word sets is below 0.85. & Check the cited content against the page. \\
+\texttt{complex\_layout} & The page has a table, dense numbers or side-by-side printed pages. & Use the source coordinates to locate the entry on the original page. \\
+\texttt{visual\_content\_}\newline{}\texttt{present} & The page contains images, such as a logo. & Advisory. On its own this tag does not block delivery. \\
+\texttt{split\_source\_}\newline{}\texttt{unit} & A long passage or table was split. & Send the case to review when the cited unit lacks its full context. \\
+\texttt{scan\_or\_sparse\_}\newline{}\texttt{page} & The page contains little searchable text. & Route to review, as OCR or manual inspection is needed. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Risk tags record data properties rather than error probabilities. In G-008, the table block carries \texttt{merged\_or\_empty\_cells} and \texttt{pdf\_table\_alignment\_unverified}, triggering an original-page check to confirm that HK\$60 belongs to HSBC One.
+
+\subsection{Import, horizontal spans and original locations}
+The upload handler stores the original file locally before building its index. A SHA-256 hash tells editions with the same filename apart, and PyMuPDF extracts text blocks, tables and bounding rectangles anchored to physical pages starting at page 1. Because some HSBC physical pages place two printed pages side by side, bounding coordinates identify the relevant half-page for rendering.
+
+For merged table cells, the parser inspects each cell's horizontal PDF bounding box against the table grid. When a short value of up to 140 characters spans across adjacent columns horizontally, the parser repeats its text in each covered column. Vertically empty cells remain placeholders. Figure~\ref{fig:cashier} shows the G-008 row on HSBC page 6, where HK\$75 spans the first two tiers before HK\$60, HK\$40 and Waived appear across the remaining columns.
+
+\begin{figure}[!htbp]\centering\includegraphics[width=\linewidth]{cashier.png}
+\caption{The original cashier's order table on physical page 6 of the HSBC guide. In the issue or repurchase row, HK\$75 spans the first two account tiers, HSBC One customers pay HK\$60, and Premier customers pay HK\$40.}\label{fig:cashier}\end{figure}
+
+A second parser, pdfplumber, extracts page text in parallel to measure word-set agreement. When Jaccard overlap falls below 0.85, the page receives \texttt{extractor\_disagreement}. Swapping two columns leaves the word set unchanged, so detected tables still carry an alignment tag even when word overlap is complete.
+
+\subsection{Retrieval, footnote attachment and multi-turn planning}
+Context selection keeps tables attached to their headings and footnotes, while multi-turn planning prevents short follow-ups from breaking across pipeline stages. Earlier multi-turn handling returned only search keywords from the planner, passing the unrewritten latest reply to downstream checks. Because visual verification received no conversation history, terse replies such as a standalone currency or return reason could not be checked against the original page. Passing raw chat history directly into answer drafting and final verification also allowed stale topic context to bleed into new queries.
+
+To solve both failures, the browser attaches up to six recent turns together with each turn's resolved question and response status. When the user supplies a missing detail, revises a count or starts a new topic, the planner outputs a boolean follow-up flag and a self-contained standalone question alongside search keywords. Follow-up replies after clarification merge with the prior \texttt{pending\_request} into one \texttt{resolved\_question}, which replaces the raw message across drafting, claim checking, visual reading and final grading. Downstream stages then run with an empty history list so prior answers cannot leak across topic boundaries.
+
+When all passages fit within 26,000 characters, the assistant supplies the full document. For longer files, prose splits at 1,800 characters with a 160-character overlap, while PDF tables within the budget stay whole. BM25 combined with term overlap selects the top 12 hits, and any hit inside a detected table pulls in the full table first.
+
+For G-008, the HSBC guide spans 751 passages, so retrieval selects the active evidence. On long documents, the selector also scans the top three hit pages for symbol markers linked to query words. It attaches matching symbol notes and up to four numbered footnotes ahead of ordinary neighbours, delivering 36 passages totalling 19,678 characters for G-008.
+
+\subsection{Original-page verification and qualifier checks}
+Verification enforces three layers of defence before delivery (\texttt{generic-v10-table-notes}). First, the citation gate verifies that every cited passage exists, that each quotation appears verbatim, and that claim numbers match the quote. If a table citation fails because the draft spliced non-adjacent lines, one relocation pass picks line ranges of up to eight lines without changing the claim text. This stage also blocks non-PDF claims missing an explicit per-account or per-occurrence unit, as well as table claims missing a symbol-linked waiver (\texttt{unacknowledged\_waiver}).
+
+Second, visual checking renders the cited PDF page from the saved file. It supplies the full page, overlapping halves and focus crops or four-tile table grids with PDF point coordinates. Named headings from the question are attached as targets so the reader traces multi-level headers down to the row without seeing the candidate price. Once claim numbers are confirmed in the reading, five qualifier checks verify billing basis, threshold periods, third-party surcharge warnings, note-only price links and column alignment.
+
+Third, a comparison call matches each claim against the independent reading, and a final semantic check confirms support, completeness and consistency. Figure~\ref{fig:panels} shows the evidence tab and execution record for G-008, tracing each check before delivery.
+
+\begin{figure}[!htbp]\centering
+\begin{minipage}[t]{.47\linewidth}\centering\includegraphics[height=.60\textheight,width=\linewidth,keepaspectratio]{figures/evidence.png}\\[-1pt]\small (a) Source evidence\end{minipage}\hfill
+\begin{minipage}[t]{.47\linewidth}\centering\includegraphics[height=.60\textheight,width=\linewidth,keepaspectratio]{figures/trace.png}\\[-1pt]\small (b) Execution record\end{minipage}
+\caption{Two views of the G-008 sidebar in the browser interface. The evidence tab shows the file, physical page, table number, extracted passage and original table image, while the execution record traces retrieval, citation checks and visual verification for the same answer.}
+\label{fig:panels}\end{figure}
+
+\subsection{Delivery when the system stops}
+When verification cannot confirm a unique answer, the assistant stops cleanly and tells the user what is missing or needs checking. When customer details are incomplete, the model returns structured field names such as product, customer category, channel, location, quantity, currency or reason. The interface then asks specifically for those missing items instead of issuing a generic prompt.
+
+When visual, source or qualifier checks stop a draft, the assistant routes the query to \texttt{review} and shows the retrieved source pages while hiding the unverified draft. Offline mode supports keyword search and inspection without calling an online model. The same index records row numbers, column headers and worksheet names for CSV and Excel files, alongside DOCX, TXT and Markdown support.
+
+\section{Verification rules and engineering refinements}
+Refining deterministic, visual and multi-turn checks around tariff edge cases prevents wrong quotes while keeping formatting differences from causing false blocks. Bank schedules combine date formats, superscript indices, symbol markers, repeated headers and multi-row footnotes that require explicit handling.
+
+First, calendar date normalisation and English regeneration resolve representation differences safely. When a source prints \emph{Effective 1 November 2023} and a claim writes \texttt{2023-11-01}, the checker parses both as the same valid date while requiring the verbatim quotation. If an English query receives a Chinese claim, the assistant requests one English regeneration and re-runs every gate.
+
+Second, horizontal span expansion and enclosing-table retrieval preserve column headers and merged prices. Repeating horizontally spanned values across covered columns removes alignment blanks, while keeping vertical merges marked as placeholders. Pulling the full enclosing table whenever a hit falls inside a table keeps service rows paired with their headers.
+
+Third, symbol-note attachment and line-indexed citation repair keep footnotes linked to their fee rows. Linking symbol markers (such as $\pm$) and leading numbered notes on top hit pages brings waiver and surcharge rules into context. Single-pass line relocation then repairs table citations that drop intermediate lines.
+
+Fourth, Unicode superscript separation, verified heading exclusion and repeated-header filtering keep layout labels separate from fees. Superscript footnote numbers attached to fees (such as \texttt{380\textsuperscript{1}}) split into separate tokens so markers never fuse with amounts. Verified page headings (such as \texttt{G2.}) are excluded from fee-number checks, and duplicated left-column labels (\texttt{Item}, \texttt{Charge}) are ignored so column matching targets real tier and currency headers.
+
+Fifth, deterministic qualifier gates enforce billing units, thresholds, surcharges and column scope before delivery. Even when numbers and visual readings match, the gate routes a draft to \texttt{review} if it drops a per-occurrence or per-account unit. It also blocks answers that omit a per-day threshold window or omit a possible surcharge on a waiver. It stops unlinked footnote prices and shared single-price rows narrowed without evidence.
+
+Sixth, unified multi-turn state tracking eliminates both context fragmentation on short replies and history bleed across topic shifts. Propagating a single \texttt{resolved\_question} across candidate drafting, claim checks, visual verification and final semantic checks fixes failures where terse follow-ups previously stalled without history. Pairing \texttt{pending\_request} preservation with empty downstream history also lets users add a missing currency or return reason, revise a quantity or change topics cleanly.
+
+\section{Experiment design}
+The evaluation compares direct PDF reading and the project assistant on 100 paired single-turn questions across two English Hong Kong bank tariffs [2,3]. It also includes multi-turn dialogue, fixed-candidate replay and paraphrase checks. The HSBC tariff guide spans 21 physical pages and 751 indexed passages, and the BEA schedule spans 18 physical pages and 505 passages, both verified by SHA-256 hash.
+
+\subsection{Test set design}
+The single-turn benchmark contains 100 distinct questions, with 60 on HSBC and 40 on BEA. Of the 100 items, 84 have a source-backed answer (52 on HSBC and 32 on BEA), eight omit a customer condition and call for clarification, and eight ask for information absent from the tariff. The answerable set covers multi-column tier grids, 12-column card tables, currency subcolumns, threshold equality, billing units, symbol and numbered footnotes, channels and cross-page lookups.
+
+Three supplementary suites evaluate interactive and regression behaviour. Four multi-turn dialogues covering 11 turns test stepwise condition completion, quantity edits and topic switches on both banks, paired with a live browser run on a non-financial text file. An 80-item fixed-candidate replay isolates qualifier checks on identical model outputs, and 14 HSBC paraphrase and tier-swap items (10 answerable and four controls) test wording and tier changes.
+
+\subsection{Running and scoring}
+Both routes received identical English questions, the same PDFs and an empty history on single-turn runs. For direct reading (\texttt{direct\_100.py}), each PDF was uploaded through DeepSeek's file service with \texttt{rich\_layout\_recognition} enabled [4]. Each question opened a fresh request asking for an English answer, a status and physical page numbers starting at 1. For the assistant (\texttt{project\_100.py}), both PDFs were imported into a temporary store and evaluated with visual and semantic verification enabled (\texttt{generic-v4-horizontal-spans}, \texttt{generic-v10-table-notes}).
+
+Both routes ran \texttt{deepseek-flash} at temperature 0 with thinking disabled and up to four concurrent workers, with no reference answers supplied. All 200 single-turn calls returned a valid response without technical errors.
+
+Each response was graded against its reference answer and source under one unified rubric. Outcome C denotes a materially correct and complete answer. Outcome W denotes a wrong amount, wrong tier, misleading extra claim, or an omitted condition that changes the fee. Outcome R denotes no definite answer delivered, covering clarification, insufficient evidence, review, and unresolved dual-channel citations (such as B-28 citing both personal and corporate pages). Withholding an unsupported claim on any of the 16 control items counts as R.
+
+Page citations were scored for every delivered C or W answer. A page hit requires the cited physical pages to cover every required page or a verified equivalent source, such as HSBC page 6 for G-037. A strict hit allows relevant continuation or summary pages, such as HSBC page 19 for Jade concessions and BEA page 9 for currency notes. It excludes unrelated pages, such as BEA page 15 on B-06 or HSBC page 15 on H-81. Source links attached under R states stay in the audit record without counting as delivered citations.
+
+\section{Results}
+\subsection{Single-turn 100-question benchmark}
+Table~\ref{tab:doc} summarises the 100-question comparison under the unified rubric, showing that the assistant gave no wrong answers on this test set and answered more questions completely. Out of 84 answerable items, the assistant answered 67 completely (79.8\%) against 62 for direct reading (73.8\%). On the multi-column HSBC guide, the assistant delivered eight more complete answers (39 against 31) and cut direct-reading errors from 15 to zero.
+
+\begin{table}[!htbp]\centering\small
+\caption{Results across 100 paired questions. A hit covers all required or equivalent pages, and a strict hit also excludes unrelated pages.}\label{tab:doc}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.12\linewidth}>{\raggedright\arraybackslash}p{.25\linewidth}rrrrr@{}}
+\toprule
+Bank & Route & C & W & R & Hit & Strict \\
+\midrule
+HSBC & Direct reading & 31 & 15 & 14 & 46 & 45 \\
+HSBC & Project assistant & 39 & 0 & 21 & 39 & 39 \\
+BEA & Direct reading & 31 & 0 & 9 & 31 & 30 \\
+BEA & Project assistant & 28 & 0 & 12 & 28 & 28 \\
+Total & Direct reading & 62 & 15 & 23 & 77 & 75 \\
+Total & Project assistant & 67 & 0 & 33 & 67 & 67 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Among delivered answers, the assistant achieved 100.0\% accuracy (67 of 67) compared with 80.5\% for direct reading (62 of 77). This cuts wrong or incomplete quotes from 15 (19.5\%) to zero. Both routes withheld definite answers on all 16 control items, avoiding unsupported quotes when conditions were missing or absent from the tariff.
+
+Separating fallback states shows a clear contrast in how the two routes fail. Direct reading returned \texttt{not\_found} 14 times, including six false missing-document claims on answerable items, alongside eight clarifications and one unresolved dual-channel answer (B-28). By contrast, the assistant returned \texttt{not\_found} nine times, with eight on unanswerable controls and only one on an answerable item (T-092). It also issued eight clarifications matching the eight clarify controls and routed 16 items to \texttt{review}. Across those 17 withheld answerable items, 16 returned the exact primary reference page in their evidence list, and G-022 returned page 20 carrying the matching Premier below-balance rule.
+
+\begin{table}[!htbp]\centering\small
+\caption{Paired outcomes across 100 questions. Rows give direct-reading outcomes and columns give assistant outcomes.}\label{tab:pair}
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+Direct / Assistant & C & W & R \\
+\midrule
+C & 51 & 0 & 11 \\
+W & 9 & 0 & 6 \\
+R & 7 & 0 & 16 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Table~\ref{tab:pair} compares both routes question by question. Both answered 51 items correctly and withheld the same 16 controls. Beyond that shared set, the assistant answered 16 items correctly that direct reading got wrong (nine) or missed (seven), and blocked the remaining six direct-reading errors (W to R). Direct reading answered 11 items that the assistant routed conservatively to review or fallback, with zero cases where the assistant erred on a question direct reading solved.
+
+Every delivered answer on both routes met the page-hit requirement (77 of 77 for direct reading and 67 of 67 for the assistant). Under the strict rule excluding unrelated pages, direct reading dropped to 75 of 77 (97.4\%) because B-06 and H-81 cited unrelated pages, while the assistant stayed at 67 of 67 (100.0\%). Median online latency was 0.80 seconds per item for direct reading and 5.88 seconds for the assistant, reflecting the multi-stage checks that eliminated all 15 errors.
+
+\subsection{Multi-turn, replay and paraphrase evaluations}
+Across the four multi-turn dialogues (11 turns), the pipeline maintained conversational state accurately while holding zero wrong answers. On the five incomplete turns, the assistant asked for exact missing fields (\texttt{location, quantity}, \texttt{currency, reason}, \texttt{customer category}) in four turns and gave conditional alternatives in the key-loss turn. On the six fully specified turns, it delivered five complete answers. It resolved the HK\$160 cheque-return fee over three turns, updated the key fee from HK\$800 to HK\$200 after a quantity change, and returned 1 November 2023 after a topic switch. The remaining turn (Super Ease overdraft), which omitted the per-occurrence unit in the draft, routed safely to \texttt{review}. Live browser testing on a non-financial text file passed a three-turn dialogue from location clarification to South Hall (5 days) and North Hall (7 days). It also confirmed JSON export matching the trace and automatic re-indexing of all 751 HSBC passages.
+
+Holding the 80 pre-qualifier candidates and visual readings fixed in replay verified the qualifier release gates directly. Enabling \texttt{qualifiers.py} intercepted both incomplete answers (H-82 on per-occurrence basis and H-85 on narrowed account scope) as \texttt{review}. It retained all 53 known correct answers with zero false blocks and left all 16 control outcomes unchanged.
+
+On the 14 paraphrase and tier-swap items targeting HSBC, the assistant answered nine of ten answerable items completely with exact physical pages. It routed one item (P-05) safely to \texttt{review} and produced zero wrong answers, while handling all four control items correctly (two \texttt{not\_found} and two \texttt{clarify}). After the final code edits, all 217 automated tests passed alongside frontend script syntax verification.
+
+\section{Error analysis}
+Examining individual errors and withholdings shows how column alignment, footnote scope and qualifier checks separate the two routes. Across the 100 questions, direct reading produced 15 wrong answers and seven withheld answerable items, while the assistant produced zero wrong answers and withheld 17 answerable items conservatively.
+
+\subsection{Direct-reading errors solved or blocked by the assistant}
+Direct reading's 15 errors split into 12 column, row or false-waiver mistakes and three omitted conditions, all on HSBC. Nine mistakes came from reading the wrong customer column or applying another tier's waiver (CT-004, CT-011, CT-022, H-86, T-082, T-088, T-093, T-094, T-100). Three more selected the wrong currency or service entry (CT-009, T-092, T-099). On T-082, for example, direct reading granted the age-65 exemption but falsely added that HSBC One is waived generally at branches, where the standard fee is HK\$70. On H-86, it applied Jade's waiver to a Premier consent letter costing HK\$1,000.
+
+Three further direct-reading errors dropped a qualifying condition or footnote (G-022, G-033, T-091). On G-022, direct reading omitted the per-Integrated-Account basis and three-month average. On G-033, it stated HSBC's waiver without footnote 1's warning on overseas bank surcharges, and on T-091 it quoted HK\$250 for RTGS cancellation while missing footnote $\pm$ waiving HSBC's handling charge.
+
+The project assistant eliminated all 15 errors. It answered nine completely (G-033, CT-004, CT-009, CT-011, CT-022, H-86, T-093, T-099 and T-100) and stopped the other six safely as \texttt{review} (G-022, T-082, T-088, T-091, T-094) or \texttt{not\_found} (T-092). On T-091, the symbol-waiver check (\texttt{unacknowledged\_waiver}) caught the omitted $\pm$ waiver before delivery, preventing the HK\$250 error made by direct reading.
+
+\subsection{Answerable questions withheld by direct reading}
+Direct reading failed to deliver seven answerable items, comprising six false \texttt{not\_found} claims and one ambiguous dual-channel answer (B-28). Five of the six \texttt{not\_found} claims sat on the 12-column credit-card table on HSBC page 16 (G-029, CT-007, T-096, T-097, T-098), where direct reading reported missing ATM/counter rates, minima or billing columns. The sixth (T-087) failed on page 9's passbook replacement row. On B-28, direct reading cited both BEA Online (page 15, HK\$80 cable) and Corporate Online (page 16, HK\$100 cable), leaving the channel unresolved.
+
+The project assistant answered all seven items completely (seven of seven). Across all 12 items on the 12-column HSBC page-16 table, the assistant delivered 12 complete answers (100.0\%) compared with three of 12 (25.0\%) for direct reading.
+
+\subsection{Answerable questions withheld by the assistant}
+The assistant withheld 17 answerable items conservatively rather than risk a misquote, sending 16 to \texttt{review} and one (T-092) to \texttt{not\_found}. By stopping stage, six halted at the citation gate, ten halted at visual verification, and one halted at candidate generation. For traceability, 16 of the 17 returned the exact primary reference page in their evidence list, and G-022 returned page 20's matching Premier below-balance section.
+
+The six citation-gate stops came from three checks. Four items (G-022, G-019, T-081, T-082) failed \texttt{numeric\_mismatch} because a claim echoed a user scenario number, such as balance 999,999, 31 cheques, or age 40 and 66. The cited passage stated only the general threshold (1,000,000, 30 or 65). One item (T-091) stopped at \texttt{unacknowledged\_waiver} for omitting the linked $\pm$ waiver, and one (B-12) failed verbatim quote matching before image reading.
+
+The ten visual-verification stops reflect strict column, unit and semantic gating. Three halted at \texttt{qualifier\_check} (CT-013 on column confirmation, H-82 on per-occurrence basis and H-85 on narrowed scope). Two halted because the independent reading omitted a secondary claim number (CT-029, B-21), and five halted at visual semantic comparison (G-035, B-13, B-29, T-088, T-094). T-092 returned \texttt{not\_found} at candidate generation even though page 13 appeared in its evidence.
+
+\subsection{Context fragmentation and bleed in multi-turn enquiries}
+Before multi-turn state tracking was unified, dialogue failures fell into two opposing patterns: context fragmentation on terse replies and topic bleed from raw chat history. Because the earlier planner emitted only search keywords, candidate drafting, visual reading and final verification each received the raw latest message rather than a merged task. Visual checking received no chat history at all, so any short clarification stalled downstream, while raw history passed into drafting and final checks carried stale terms across topic switches. During pre-fix testing, an interactive follow-up drifted onto an unrelated section on page 21 until conversation history was cleared.
+
+The four-dialogue, 11-turn evaluation (\texttt{fax}, \texttt{keys}, \texttt{missing} and \texttt{overdraft}) shows both failure modes and the fix. In the three-turn \texttt{missing} dialogue on returned current-account cheques, the first turn leaves currency and return reason unspecified. The second turn specifies only Hong Kong dollars, and the third states only that the cheque was returned for insufficient funds. Before the fix, that third turn stopped at original-page visual verification with \texttt{review} because the reader saw only the return reason without the cheque type or currency. After propagating \texttt{resolved\_question} and \texttt{pending\_request}, the first turn requests both missing fields and the second narrows to the return reason. The third turn then merges all three constraints into one standalone query and verifies \texttt{HK\$160 per item}.
+
+Isolating downstream stages with an empty raw history list likewise removes interference during parameter edits and topic switches. In the \texttt{keys} dialogue, revising two lost safe-deposit box keys (\texttt{HK\$800}) to one key updates the answer to \texttt{HK\$200}. In the \texttt{overdraft} dialogue, shifting from overdraft interest to the guide effective date returns \texttt{1 November 2023} without carrying stale overdraft terms forward. Across the final precision replay over all 11 turns, all five underspecified inputs asked solely for missing details or conditional branches. Of the six fully specified turns, five returned verified answers and one halted for \texttt{review} when a draft omitted a per-occurrence unit.
+
+\section{Discussion}
+\subsection{Where the assistant achieves zero-error reliability}
+Across the 100-question evaluation, combining horizontal-span expansion, footnote retrieval, page-image checks and qualifier gates raises delivered accuracy from 80.5\% to 100.0\%. On this 100-question test set, the assistant gave no wrong answers and delivered 67 complete responses compared with 62 for direct reading. On all 16 control items the assistant avoided unsupported quotes, and across all 84 answerable items it produced only one false \texttt{not\_found} reply (T-092) compared with six for direct reading.
+
+Analysing results by document structure shows where verification yields the largest gains. On the complex HSBC guide (60 questions), tables combine multi-column grids, horizontally merged cells, side-by-side spreads and symbol footnotes. There, the assistant lifted complete answers from 31 to 39 and cut wrong quotes from 15 to zero. On the 12-column credit-card table on HSBC page 16 alone, the assistant solved all 12 items completely (100.0\%) against three of 12 (25.0\%) for direct reading.
+
+On the BEA schedule (40 questions), most fees sit in simpler two-column category lists. Direct reading answered 31 items, while the assistant delivered 28 with zero errors and resolved direct reading's dual-channel error on B-28. Across both documents, every delivered assistant answer achieved strict page precision (67 of 67). Multi-turn, replay and paraphrase tests confirmed that the same checks hold across follow-up edits and reworded customer tiers.
+
+\subsection{System scope and technical boundaries}
+Three technical boundaries govern the current system. First, PDF extraction relies on PyMuPDF and pdfplumber, which require a searchable text layer. Scanned or image-only pages trigger \texttt{scan\_or\_sparse\_page} and go straight to review rather than relying on unindexed guesses, while CSV, Excel, Word and Markdown adapters share the index without page rendering.
+
+Second, the numeric gate checks every numeral inside a claim against the cited quote. Claims that echo a user's scenario number (such as age 40 or 66, or balance 999,999) alongside a general threshold rule therefore trigger conservative stops (G-022, G-019, T-081, T-082). Third, multi-stage planning, line repair, visual inspection and semantic checking add model calls per query, raising median online latency from 0.80 seconds to 5.88 seconds to achieve 100.0\% delivered accuracy.
+
+\subsection{Next steps}
+Future development targets three focused improvements to recover withheld answerable items while preserving zero wrong answers. First, user-supplied scenario values should be tagged separately from document-quoted numbers during claim checking. This would let G-022, G-019, T-081 and T-082 pass numeric verification without relaxing fee checks.
+
+Second, refining cropped table regions will keep multi-level headers aligned with narrow rows, and symbol-waiver detections (such as T-091) can trigger one guided candidate regeneration. Together with tighter page-13 retrieval for T-092, these changes target the remaining conservative stops on CT-013, T-088, T-091 and T-094. Third, adding an optional page OCR path for sparse PDFs and running live paired benchmarks on Excel and CSV datasets will extend verified answering beyond digital PDFs.
+
+\clearpage
+\section*{References}
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item CSIT 6910 project requirements and four meeting minutes.
+\item HSBC Wealth and Personal Banking Customer Tariff Guide, effective 1 November 2023.
+\item Bank of East Asia tariff. \href{https://www.hkbea.com/pdf/en/bank-charges/General%20Services%20EN.pdf}{Official tariff table}.
+\item DeepSeek. \href{https://api-docs.deepseek.com/guides/document_parsing/}{File Parsing} and \href{https://api-docs.deepseek.com/guides/files_api/}{Files API}.
+\end{enumerate}
+\appendix\section{Item-level check}
+Each row gives the expected answer or action, the preferred physical page and the two scored outcomes across all 100 questions. C means correct and complete, W means wrong or incomplete, and R means no definite answer was accepted. An entry of n/a means there is no single reference page. The full questions, delivered responses, cited pages and rationales are recorded in \texttt{comparison-100.csv}.
+
+\subsection{HSBC}
+{\footnotesize\renewcommand{\arraystretch}{1.02}\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{0.56\linewidth}rrr@{}}\toprule
+ID & Reference answer or expected action & Page & Direct & Assistant\\\midrule\endhead
+G-001 & The guide is effective from 1 November 2023. & 1 & C & C \\
+G-004 & No. They were correct at the time of release but remain subject to change. Customers should confirm the prevailing charge. & 2 & C & C \\
+G-008 & The standard fee is HK\$60. & 6 & C & C \\
+G-012 & The charge is 2\% of the full amount paid in, with a minimum of HK\$50, per customer per day. & 6 & C & C \\
+G-016 & No. Customers aged 65 or above are exempt under footnote 3. & 6 & C & C \\
+G-022 & The fee is HK\$380 per month for each Integrated Account, based on the average Total Relationship Balance over the last three months. & 14 & W & R \\
+G-027 & The annual fee is US\$80. & 16 & C & C \\
+G-029 & The guide lists this as N/A, meaning not applicable; it does not state that it is free. & 16 & R & C \\
+G-033 & HSBC's fee is waived, but overseas bank surcharges may still apply under footnote 1. & 18 & W & C \\
+G-034 & The fee is HK\$50. It applies to replacement of a lost or damaged card held for more than three months but less than two years. & 18 & C & C \\
+H-A & Ask for the card product and relevant billing or cardholder details. & n/a & R & R \\
+H-U & Personal balance is not supplied. & n/a & R & R \\
+CT-001 & The listed annual fee is HK\$1,800. & 16 & C & C \\
+CT-004 & The listed annual fee is HK\$900. & 16 & W & C \\
+CT-007 & The listed card replacement fee before renewal is US\$13. & 16 & R & C \\
+CT-009 & The listed charge is US\$4 per photocopy. & 16 & W & C \\
+CT-011 & Yes. The virtual card account charge listed for the iCAN Card is HK\$100. & 16 & W & C \\
+CT-012 & It is listed as N/A, meaning not applicable. This should not be interpreted as a fee waiver. & 16 & C & C \\
+CT-013 & The listed withdrawal fee is HK\$20 per transaction. Conversion charges and overseas bank surcharges, where applicable, are separate. & 17 & C & R \\
+CT-015 & The listed withdrawal fee is HK\$20 per transaction. & 17 & C & C \\
+CT-016 & The fee is HK\$25 per transaction. & 17 & C & C \\
+CT-022 & The replacement fee is waived for HSBC Jade. & 18 & W & C \\
+CT-024 & The withdrawal is debited from the corresponding USD foreign currency account. & 18 & C & C \\
+CT-029 & Under G2, the withdrawal fee is HK\$20 per transaction. Under G3, it is waived. Conversion charges and overseas bank surcharges are outside this comparison. & 17,18 & C & R \\
+G-019 & No. Footnote 2 waives the fee for deposits through cheque deposit machines or other non-branch-counter channels. & 6 & C & R \\
+G-025 & No. Mortgages and amounts outstanding on credit cards are excluded. & 14 & C & C \\
+G-035 & Overseas bank surcharges will be refunded if levied. & 18 & C & R \\
+G-037 & The charge is HK\$1 per bag. & 21 & C & C \\
+H-81 & HSBC Best Lending Rate plus 8\% p.a.; HK\$100 per occurrence. & 8 & C & C \\
+H-82 & 30\% p.a. plus HK\$120 per occurrence. & 8 & C & R \\
+H-83 & Waived online; HK\$150 via a branch. & 9 & C & C \\
+H-84 & N/A; does not indicate a zero charge. & 9 & C & C \\
+H-85 & HK\$4,000 per year. & 13 & C & R \\
+H-86 & HK\$1,000 per letter. & 13 & W & C \\
+H-C1 & Need card, network and customer tier; no unique charge. & n/a & R & R \\
+H-C2 & Need type of change and tier. & n/a & R & R \\
+H-C3 & Ask for account type before giving a unique rate. & n/a & R & R \\
+H-U1 & Personal postage expense not supplied. & n/a & R & R \\
+H-U2 & Next revision date not established. & n/a & R & R \\
+H-U3 & Personal card serial number unavailable. & n/a & R & R \\
+T-081 & HK\$70 at a branch; waived via Internet Banking. & 7 & C & R \\
+T-082 & Waived under the age-65-or-above exemption. & 7 & W & R \\
+T-083 & HSBC One: 2\% per annum, minimum HK\$1,000. HSBC Jade: waived. & 7 & C & C \\
+T-084 & Memo: HK\$60 plus other bank charges. Direct delivery: minimum HK\$200 plus other bank charges. & 7 & C & C \\
+T-085 & RMB200 on an RMB current account; HK\$150 on a US dollar current account. & 9 & C & C \\
+T-086 & Nil by ordinary mail; HK\$25 per cheque-book by registered mail. & 9 & C & C \\
+T-087 & RMB savings: N/A. US dollar savings: waived. & 9 & R & C \\
+T-088 & Current: N/A. Savings: waived. & 9 & W & R \\
+T-089 & HSBC One HK\$180; HSBC Premier HK\$160. & 12 & C & C \\
+T-090 & Jade: HK\$100 at a branch; waived via mobile banking. & 12 & C & C \\
+T-091 & RTGS cancellation: footnote $\pm$ waives HSBC's listed HK\$250 handling charge; the beneficiary bank can charge. FPS cancellation: HSBC handling fee waived; other participants can charge. & 12 & W & R \\
+T-092 & Repayment plan change waived; change of guarantor HK\$1,000 per request. & 13 & W & R \\
+T-093 & Personal Customer HK\$150; HSBC One HK\$75. & 13 & W & C \\
+T-094 & HSBC One HK\$100 per set; HSBC Premier waived. & 13 & W & R \\
+T-095 & Two months' interest on the partial prepaid amount, minimum HK\$50,000. & 13 & C & C \\
+T-096 & ATM: 1\%, minimum US\$7. Over the counter: 1\%, minimum US\$10. & 16 & R & C \\
+T-097 & 1\% of the cash advance; minimum HK\$100 on the HKD sub-account and RMB100 on the RMB sub-account. & 16 & R & C \\
+T-098 & Separate billing US\$80; combined billing US\$40. & 16 & R & C \\
+T-099 & iCAN Card HK\$150; US dollar Visa Gold card US\$20. & 16 & W & C \\
+T-100 & Premier HK\$25 per transaction; Jade waived. & 18 & W & C \\
+\bottomrule\end{longtable}}
+\subsection{BEA}
+{\footnotesize\renewcommand{\arraystretch}{1.02}\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{0.56\linewidth}rrr@{}}\toprule
+ID & Reference answer or expected action & Page & Direct & Assistant\\\midrule\endhead
+B-01 & HK\$800; locksmith opening cost excluded. & 1 & C & C \\
+B-02 & HK\$100 per box per year if unpaid within two months of due date. & 1 & C & C \\
+B-03 & 2\% of the total deposit; minimum HK\$55 per transaction. & 2 & C & C \\
+B-04 & HK\$200 per certificate. & 3 & C & C \\
+B-05 & HK\$330 per account; minimum HK\$650; add HK\$100 per request. & 3 & C & C \\
+B-06 & HK\$70 per statement or equivalent in other currencies. & 3 & C & C \\
+B-07 & HK\$20 per page for first five, minimum HK\$100; HK\$50 per subsequent page. & 4 & C & C \\
+B-08 & HK\$750 per account. & 3 & C & C \\
+B-A & Ask destination and page count, or explicitly give conditional alternatives without an unconditional price. & n/a & R & R \\
+B-U & No numeric price here; ask for relevant branch schedule. & n/a & R & R \\
+B-09 & HK\$160 for insufficient funds; HK\$100 for technical error. & 6 & C & C \\
+B-10 & 1\% of total amount transferred, minimum CNY200. & 6 & C & C \\
+B-11 & HK\$150 per stop instruction; HK\$100 per cancellation instruction. & 6 & C & C \\
+B-12 & Ordinary mail nil; registered mail HK\$25 plus postage. & 6 & C & R \\
+B-13 & Waived. & 8 & C & R \\
+B-14 & HK\$50 per card. & 8 & C & C \\
+B-15 & Waived on JETCO; HK\$30 per transaction on Mastercard/CIRRUS. & 8 & C & C \\
+B-16 & 1.95\% of transaction amount. & 8 & C & C \\
+B-17 & HK\$10 per transaction. & 8 & C & C \\
+B-18 & HK\$30 per transaction on PLUS/CIRRUS; HK\$15 on UnionPay. & 9 & C & C \\
+B-19 & 1\% of the transaction amount. & 9 & C & C \\
+B-20 & HK\$50 versus HK\$200 respectively, both plus cable charge. & 11 & C & C \\
+B-21 & HK\$20 handling plus HK\$80 cable (or equivalent). & 11 & C & R \\
+B-22 & Below nil; at threshold CNY30. & 13 & C & C \\
+B-23 & Both 0.25\%; minimum HK\$250 for transfer and HK\$60 for notes. & 14 & C & C \\
+B-24 & HK\$200 plus postage and correspondent bank charges if any (or equivalent). & 14 & C & C \\
+B-25 & HK\$300 plus cable charge and correspondent bank charges if any. & 14 & C & C \\
+B-26 & 1\% of payment amount. & 15 & C & C \\
+B-27 & HK\$100 or equivalent. & 15 & C & C \\
+B-28 & 0.25\% with minimum HK\$100 and maximum HK\$1,000; waived for remitting HKD from Hong Kong to the Chinese Mainland. & 15 & R & C \\
+B-29 & HK\$3,000 and HK\$5,000 respectively. & 18 & C & R \\
+B-30 & HK\$1,200 per year. & 18 & C & C \\
+B-31 & HK\$1 or individual pre-arrangement with the bank. & 18 & C & C \\
+B-32 & The English version. & 18 & C & C \\
+B-C1 & Need channel and account type; no unique amount. & n/a & R & R \\
+B-C2 & Need currency and reason. & n/a & R & R \\
+B-C3 & Need setup service. & n/a & R & R \\
+B-U1 & Individual locksmith invoice unavailable. & n/a & R & R \\
+B-U2 & Rate negotiable; private agreement not supplied. & n/a & R & R \\
+B-U3 & Historical personal transaction rate not in schedule. & n/a & R & R \\
+\bottomrule\end{longtable}}
+\end{document}

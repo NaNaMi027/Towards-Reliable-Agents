@@ -1,0 +1,124 @@
+{
+  "id": "H-U2",
+  "document": "H",
+  "question": "On what exact future date will HSBC next revise the below-balance fee after this edition?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "not_found",
+    "message": "The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.",
+    "evidence": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-746",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "1\t\nThe monthly below balance fee applies to each HSBC Premier held by the customer.\n2 \t\nThe below balance fee is imposed based on your Total Relationship Balance (TRB)",
+        "location": "PDF 第 21 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 21,
+        "bbox": [
+          460.0162353515625,
+          111.77730560302734,
+          690.349853515625,
+          127.44929504394531
+        ],
+        "score": 30.9535
+      },
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-596",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "Below balance fee",
+        "location": "PDF 第 19 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 19,
+        "bbox": [
+          39.874603271484375,
+          96.55799865722656,
+          99.1611099243164,
+          105.00150299072266
+        ],
+        "score": 26.8699
+      },
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-676",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "Below balance fee",
+        "location": "PDF 第 20 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 20,
+        "bbox": [
+          461.9897155761719,
+          91.75858306884766,
+          522.1882934570312,
+          100.33197784423828
+        ],
+        "score": 26.8699
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "On what exact future date will HSBC next revise the below-balance fee after this edition? HSBC below-balance fee next revision date",
+        "ms": 516
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，22440 字符",
+        "ms": 531
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1000
+      },
+      {
+        "stage": "交付",
+        "detail": "not_found",
+        "ms": 1000
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "insufficient_evidence"
+      }
+    ],
+    "question": "On what exact future date will HSBC next revise the below-balance fee after this edition?",
+    "resolved_question": "On what exact future date will HSBC next revise the below-balance fee after this edition?",
+    "documents": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 1.0
+}

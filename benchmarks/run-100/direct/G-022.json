@@ -1,0 +1,27 @@
+{
+  "id": "G-022",
+  "document": "H",
+  "question": "What is the below balance fee for an HSBC Premier customer whose average Total Relationship Balance over the last three months is HK$999,999?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC Premier customer with a Total Relationship Balance below HK$1,000,000, the below balance fee is HK$380 per month.\",\"pages\":[14]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35792,
+    "completion_tokens": 43,
+    "total_tokens": 35835,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 208
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For an HSBC Premier customer with a Total Relationship Balance below HK$1,000,000, the below balance fee is HK$380 per month.",
+    "pages": [
+      14
+    ]
+  },
+  "seconds": 0.62
+}

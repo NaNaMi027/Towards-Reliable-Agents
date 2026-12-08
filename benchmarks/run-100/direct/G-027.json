@@ -1,0 +1,31 @@
+{
+  "id": "G-027",
+  "document": "H",
+  "question": "What is the annual fee for a US dollar Visa Gold primary card?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"The annual fee for a US dollar Visa Gold primary card is US$80.\",\"pages\":[16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35777,
+    "completion_tokens": 117,
+    "total_tokens": 35894,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 89
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 193
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The annual fee for a US dollar Visa Gold primary card is US$80.",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 0.84
+}

@@ -1,0 +1,25 @@
+{
+  "id": "B-U3",
+  "document": "B",
+  "question": "What exchange rate did BEA actually use on my debit-card purchase at 10:15 yesterday?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"not_found\", \"message\": \"The document does not contain any information about the actual exchange rate applied to a specific debit-card purchase. It only describes how foreign currency transactions are converted (e.g., at the Bank's prevailing exchange rate or the rate determined by Mastercard), but does not provide any specific rate or transaction-level data.\", \"pages\": []}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11118,
+    "completion_tokens": 77,
+    "total_tokens": 11195,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 238
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The document does not contain any information about the actual exchange rate applied to a specific debit-card purchase. It only describes how foreign currency transactions are converted (e.g., at the Bank's prevailing exchange rate or the rate determined by Mastercard), but does not provide any specific rate or transaction-level data.",
+    "pages": []
+  },
+  "seconds": 1.16
+}

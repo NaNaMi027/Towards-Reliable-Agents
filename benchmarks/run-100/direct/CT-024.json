@@ -1,0 +1,27 @@
+{
+  "id": "CT-024",
+  "document": "H",
+  "question": "When withdrawing USD abroad with an HSBC Mastercard Debit Card, which account is debited if the customer has sufficient USD in the corresponding foreign currency account?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"If you have sufficient USD (one of the 12 supported currencies) in the corresponding foreign currency account, the overseas ATM withdrawal is debited from that respective foreign currency account. Only if you do not have sufficient foreign currency will the entire transaction amount be converted into Hong Kong dollars and debited from your Hong Kong dollar account(s).\",\"pages\":[18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35795,
+    "completion_tokens": 78,
+    "total_tokens": 35873,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 211
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "If you have sufficient USD (one of the 12 supported currencies) in the corresponding foreign currency account, the overseas ATM withdrawal is debited from that respective foreign currency account. Only if you do not have sufficient foreign currency will the entire transaction amount be converted into Hong Kong dollars and debited from your Hong Kong dollar account(s).",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 1.38
+}

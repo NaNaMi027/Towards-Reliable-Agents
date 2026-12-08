@@ -1,0 +1,278 @@
+{
+  "id": "B-07",
+  "document": "B",
+  "question": "What are the rates for the first five pages and for each subsequent page of a facsimile sent within Hong Kong, including any minimum?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For a facsimile sent within Hong Kong, the first 5 pages are charged at HK$20 per page with a minimum of HK$100.\n\nEach subsequent page over 5 pages is charged at HK$50 per page.",
+    "evidence": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-127",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "• \nFirst 5 pages \nHK$20 per page (minimum HK$100)",
+        "location": "PDF 第 4 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 4,
+        "bbox": [
+          129.88999938964844,
+          101.00961303710938,
+          487.0722351074219,
+          113.31729125976562
+        ],
+        "score": 41.3757
+      },
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-128",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "• \nEach subsequent page over 5 pages \nHK$50 per page",
+        "location": "PDF 第 4 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 4,
+        "bbox": [
+          129.88999938964844,
+          120.47958374023438,
+          398.0122375488281,
+          132.78726196289062
+        ],
+        "score": 46.9649
+      }
+    ],
+    "claims": [
+      {
+        "text": "For a facsimile sent within Hong Kong, the first 5 pages are charged at HK$20 per page with a minimum of HK$100.",
+        "citations": [
+          {
+            "id": "8b80671750174d64ae5342bce8f08f0d-127",
+            "quote": "First 5 pages \nHK$20 per page (minimum HK$100)"
+          }
+        ]
+      },
+      {
+        "text": "Each subsequent page over 5 pages is charged at HK$50 per page.",
+        "citations": [
+          {
+            "id": "8b80671750174d64ae5342bce8f08f0d-128",
+            "quote": "Each subsequent page over 5 pages \nHK$50 per page"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What are the rates for the first five pages and for each subsequent page of a facsimile sent within Hong Kong, including any minimum? Hong Kong facsimile rates first five pages subsequent page minimum",
+        "ms": 594
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，12717 字符",
+        "ms": 610
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2047
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2047
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2047
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 4578
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5625
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5625
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v10-table-notes",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p4:1",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 4,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "3207f791606b39a78760af7823294fa9a2ab4e90a240176440adef2cac646deb",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p4:2",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 4,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "8a38461655a1f8a43c9c35d8d17663218ee24bf724d60baf2c80e5598ed41b07",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p4:3",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 4,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "82fb46087644b2f598a2dba8b6825b81fa8a0a06cf073d99522ee8fc140dbff5",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p4:4",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 4,
+          "region": "引用区域 8b80671750174d64ae5342bce8f08f0d-127",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "4f466f556b5146509476f18c631b905c94255242e4bc75345b51579b8588e688",
+          "width": 1478,
+          "height": 98,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            123.88999938964844,
+            95.00961303710938,
+            493.0722351074219,
+            119.31729125976562
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p4:5",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 4,
+          "region": "引用区域 8b80671750174d64ae5342bce8f08f0d-128",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "f3c9e0e0634280bad35f3a767cccb90b3a8d41ada46dbc7ca05e1ab433c28a6b",
+          "width": 1122,
+          "height": 99,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            123.88999938964844,
+            114.47958374023438,
+            404.0122375488281,
+            138.78726196289062
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "First 5 pages | HK$20 per page (minimum HK$100)",
+          "row_label": "First 5 pages",
+          "column_label": "Charge per item",
+          "conditions": "Within Hong Kong; minimum HK$100",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "Each subsequent page over 5 pages | HK$50 per page",
+          "row_label": "Each subsequent page over 5 pages",
+          "column_label": "Charge per item",
+          "conditions": "Within Hong Kong",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What are the rates for the first five pages and for each subsequent page of a facsimile sent within Hong Kong, including any minimum?",
+    "resolved_question": "What are the rates for the first five pages and for each subsequent page of a facsimile sent within Hong Kong, including any minimum?",
+    "documents": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      4
+    ]
+  },
+  "seconds": 5.62
+}

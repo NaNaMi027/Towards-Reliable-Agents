@@ -1,0 +1,28 @@
+{
+  "id": "H-C1",
+  "document": "H",
+  "question": "I want a single quote for an overseas ATM withdrawal. I have not given my card type, network or account tier. What will I pay?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"clarify\",\"message\":\"I can't give a single quote yet because the overseas ATM withdrawal fee depends on your card type, the ATM network used, and your account tier. Please tell me: (1) which card you will use (e.g., ATM card/other account card, Mastercard Debit Card, or credit card), (2) which network/ATM you will withdraw from (HSBC Group ATM outside HK, non-HSBC Mastercard/Cirrus, Visa/Plus, UnionPay, or BancNet), and (3) your account tier (Personal Customer, Personal Integrated Account, HSBC One, HSBC Premier, or HSBC Jade).\",\"pages\":[17,18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35792,
+    "completion_tokens": 146,
+    "total_tokens": 35938,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 208
+  },
+  "delivered": {
+    "status": "clarify",
+    "message": "I can't give a single quote yet because the overseas ATM withdrawal fee depends on your card type, the ATM network used, and your account tier. Please tell me: (1) which card you will use (e.g., ATM card/other account card, Mastercard Debit Card, or credit card), (2) which network/ATM you will withdraw from (HSBC Group ATM outside HK, non-HSBC Mastercard/Cirrus, Visa/Plus, UnionPay, or BancNet), and (3) your account tier (Personal Customer, Personal Integrated Account, HSBC One, HSBC Premier, or HSBC Jade).",
+    "pages": [
+      17,
+      18
+    ]
+  },
+  "seconds": 1.44
+}

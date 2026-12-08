@@ -1,0 +1,305 @@
+{
+  "id": "T-085",
+  "document": "H",
+  "question": "For a returned cheque due to insufficient funds, compare the listed per-cheque charge on an RMB current account with that on a US dollar current account. Give the currency actually printed for each.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For a cheque returned due to insufficient funds, the RMB current account charge is RMB200 per cheque.\n\nFor a cheque returned due to insufficient funds, the US dollar current account charge is HK$150 per cheque.",
+    "evidence": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-190",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "Item | Hong Kong dollar | Hong Kong dollar | Hong Kong dollar | Renminbi | Renminbi | US dollar | US dollar | Other foreign currencies | Other foreign currencies | Wayfoong\nPassbook\nGold\n[空白/合并] | Current | Savings | Cash Card | Current | Savings | Current | Savings | Current | Savings | [空白/合并]\nStop payment order\nTo stop payment order, or to cancel each stop payment order, issued by the\naccount holder | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nPaper Cheque (each or a series of stop/cancel stop payment) | HK$150 | N/A | N/A | HK$150 | N/A | HK$150 | N/A | N/A | N/A | N/A\ne-Cheque (each stop via HSBC Internet Banking) | Waived | N/A | N/A | Waived | N/A | Waived | N/A | N/A | N/A | N/A\ne-Cheque (each stop via branches) | HK$150 | N/A | N/A | HK$150 | N/A | HK$150 | N/A | N/A | N/A | N/A\nReturned cheque1 | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nEach cheque returned due to insufficient funds2/exceeding RMB cheque limit3 | HK$150 | N/A | N/A | RMB200 | N/A | HK$150 | N/A | N/A | N/A | N/A\nEach cheque returned for other reasons4 | HK$50 | N/A | N/A | RMB50 | N/A | HK$50 | N/A | N/A | N/A | N/A\nPassbook replacement\nDue to damage to passbook or loss of chop | N/A | Waived | N/A | N/A | N/A | N/A | Waived | N/A | Waived | Waived\nCheque-book delivery (per cheque-book) | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nBy ordinary mail | Nil | N/A | N/A | Nil | N/A | Nil | N/A | N/A | N/A | N/A\nBy registered mail | HK$25 | N/A | N/A | HK$25 | N/A | HK$25 | N/A | N/A | N/A | N/A\nCheque1 handling fee for insufficient fund (for cheque settlement and\npayment of cheque handling fee)5 | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nFund transfer from RMB Savings Account to RMB Current Account, either by the\nBank or by customers | N/A | N/A | N/A | Waived | N/A | N/A | N/A | N/A | N/A | N/A\nAccount closure | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nLost passbook | N/A | Nil | N/A | N/A | N/A | N/A | Nil | N/A | Nil | Nil\nWithin three months of the date of its opening | Waived | Waived | N/A | Waived | Waived | Waived | Waived | N/A | Waived | Waived",
+        "location": "PDF 第 9 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 9,
+        "bbox": [
+          39.685001373291016,
+          62.34698486328125,
+          802.9140014648438,
+          311.193115234375
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For a cheque returned due to insufficient funds, the RMB current account charge is RMB200 per cheque.",
+        "citations": [
+          {
+            "id": "3eff28e1edac4167b9b708b835298798-190",
+            "quote": "Each cheque returned due to insufficient funds2/exceeding RMB cheque limit3 | HK$150 | N/A | N/A | RMB200 | N/A | HK$150 | N/A | N/A | N/A | N/A"
+          }
+        ]
+      },
+      {
+        "text": "For a cheque returned due to insufficient funds, the US dollar current account charge is HK$150 per cheque.",
+        "citations": [
+          {
+            "id": "3eff28e1edac4167b9b708b835298798-190",
+            "quote": "Each cheque returned due to insufficient funds2/exceeding RMB cheque limit3 | HK$150 | N/A | N/A | RMB200 | N/A | HK$150 | N/A | N/A | N/A | N/A"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "For a returned cheque due to insufficient funds, compare the listed per-cheque charge on an RMB current account with that on a US dollar current account. Give the currency actually printed for each. returned cheque insufficient funds per-cheque charge RMB current account US dollar current account currency",
+        "ms": 844
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，24602 字符",
+        "ms": 875
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2203
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2203
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2203
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 6032
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 7016
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 7016
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p9:1",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 9,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "e255c7379207dd18da351a2d398320325a2d3ad4b48beb2112cde96397e8d2fb",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p9:2",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 9,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "7edb3183cc8d38540eed584d90a9f3e658063f03175dbeed69a0758a765b15b1",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p9:3",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 9,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "6955ad12e9cdb7fe1aa3376dd2b956b494dec299dfb2873f89de2069321a42a0",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p9:4",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 9,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "28ce49114b04eea09e49728683563f5d9dd74e2febe45aac0704be73510ddb56",
+          "width": 1799,
+          "height": 588,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.685001373291016,
+            62.34698486328125,
+            497.62240142822264,
+            211.6546630859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p9:5",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 9,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "1d1b2a9a8f59201044585595029ee131e6492271e469cae6120e5addf785838d",
+          "width": 1799,
+          "height": 587,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.685001373291016,
+            161.88543701171875,
+            497.62240142822264,
+            311.193115234375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p9:6",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 9,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "da06179d69139e4ca46663161ad8056dbe87ff80a9a4a494201f24897d7784b7",
+          "width": 1799,
+          "height": 588,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.9766014099121,
+            62.34698486328125,
+            802.9140014648438,
+            211.6546630859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p9:7",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 9,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "14321bca4afa8661ed4e1d782f0e95f488e5d8a4594c4a46f9463aec45322fec",
+          "width": 1799,
+          "height": 587,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.9766014099121,
+            161.88543701171875,
+            802.9140014648438,
+            311.193115234375
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Each cheque returned due to insufficient funds²/exceeding RMB cheque limit³: Renminbi Current = RMB200; US dollar Current = HK$150",
+          "row_label": "Each cheque returned due to insufficient funds²/exceeding RMB cheque limit³",
+          "column_label": "Renminbi Current; US dollar Current",
+          "conditions": "Returned cheque¹; footnote 1: Applicable to all types of cheques including paper cheque and e-Cheque. Footnote 2: If you issue a cheque which, if honoured by us, would either cause your account to go overdrawn or over an existing overdraft limit, we will treat this as your ad-hoc request for an unauthorised overdraft. We may agree to your request and provide you with an overdraft. The amount of the unauthorised overdraft will be subject to our prevailing interest rate calculated on a daily basis. We will also charge a handling charge for the unauthorised overdraft on each occasion. Alternatively, we may refuse your request, return the cheque to you and impose a return charge for considering and refusing your request on each occasion. Footnote 3: This charge is made for the amount of a single cheque issued and presented in Guangdong Province (including Shenzhen) exceeds RMB80,000.",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "Each cheque returned due to insufficient funds²/exceeding RMB cheque limit³: Renminbi Current = RMB200; US dollar Current = HK$150",
+          "row_label": "Each cheque returned due to insufficient funds²/exceeding RMB cheque limit³",
+          "column_label": "Renminbi Current; US dollar Current",
+          "conditions": "Returned cheque¹; footnote 1: Applicable to all types of cheques including paper cheque and e-Cheque. Footnote 2: If you issue a cheque which, if honoured by us, would either cause your account to go overdrawn or over an existing overdraft limit, we will treat this as your ad-hoc request for an unauthorised overdraft. We may agree to your request and provide you with an overdraft. The amount of the unauthorised overdraft will be subject to our prevailing interest rate calculated on a daily basis. We will also charge a handling charge for the unauthorised overdraft on each occasion. Alternatively, we may refuse your request, return the cheque to you and impose a return charge for considering and refusing your request on each occasion. Footnote 3: This charge is made for the amount of a single cheque issued and presented in Guangdong Province (including Shenzhen) exceeds RMB80,000.",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "For a returned cheque due to insufficient funds, compare the listed per-cheque charge on an RMB current account with that on a US dollar current account. Give the currency actually printed for each.",
+    "resolved_question": "For a returned cheque due to insufficient funds, compare the listed per-cheque charge on an RMB current account with that on a US dollar current account. Give the currency actually printed for each.",
+    "documents": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      9
+    ]
+  },
+  "seconds": 7.02
+}

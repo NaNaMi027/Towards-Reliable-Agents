@@ -1,0 +1,27 @@
+{
+  "id": "CT-022",
+  "document": "H",
+  "question": "What is the fee for replacing an HSBC Jade customer’s damaged Mastercard Debit Card that has been held for six months?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"The fee is HK$50. The tariff states a card replacement fee of HK$50 for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years, and this applies to HSBC Jade as well.\",\"pages\":[18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35790,
+    "completion_tokens": 66,
+    "total_tokens": 35856,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 206
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The fee is HK$50. The tariff states a card replacement fee of HK$50 for replacement of a lost or damaged card that has been held by the customer for more than three months but less than two years, and this applies to HSBC Jade as well.",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 1.5
+}

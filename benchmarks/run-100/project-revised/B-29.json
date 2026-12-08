@@ -1,0 +1,287 @@
+{
+  "id": "B-29",
+  "document": "B",
+  "question": "How much are the electronic merchant collection setup charges for the collection account and Jet Payment respectively?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "The setup charge for a collection account is HK$3,000.\n\nThe setup charge for Jet Payment is HK$5,000, payable to Joint Electronic Teller Services Limited (\"JETCO\").",
+    "evidence": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-488",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "- Collection account \nHK$3,000",
+        "location": "PDF 第 18 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 18,
+        "bbox": [
+          93.64800262451172,
+          139.00759887695312,
+          369.6622314453125,
+          150.24681091308594
+        ],
+        "score": 27.6393
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-489",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "- Jet Payment (payable to Joint Electronic  \n \n Teller Services Limited (“JETCO”))",
+        "location": "PDF 第 18 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 18,
+        "bbox": [
+          93.64800262451172,
+          156.28756713867188,
+          304.8422546386719,
+          179.0467987060547
+        ],
+        "score": 34.3502
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-490",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "HK$5,000",
+        "location": "PDF 第 18 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 18,
+        "bbox": [
+          322.4599914550781,
+          156.28756713867188,
+          369.6622314453125,
+          167.5267791748047
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "The setup charge for a collection account is HK$3,000.",
+        "citations": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-488",
+            "quote": "- Collection account \nHK$3,000"
+          }
+        ]
+      },
+      {
+        "text": "The setup charge for Jet Payment is HK$5,000, payable to Joint Electronic Teller Services Limited (\"JETCO\").",
+        "citations": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-489",
+            "quote": "- Jet Payment (payable to Joint Electronic  \n \n Teller Services Limited (“JETCO”))"
+          },
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-490",
+            "quote": "HK$5,000"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 16
+      },
+      {
+        "stage": "问题规划",
+        "detail": "How much are the electronic merchant collection setup charges for the collection account and Jet Payment respectively? electronic merchant collection setup charges collection account Jet Payment",
+        "ms": 625
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，8150 字符",
+        "ms": 641
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1750
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1750
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1750
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 4500
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5281
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5281
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p18:1",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 18,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "89ee9adc052f235e075228adac84d43cea50c7b7210b10ef67d00e125a3186f0",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p18:2",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 18,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "ddc980b0422040496a840edf4646f1b54b88b3824d70d15bea17bf90b7f3d4d7",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p18:3",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 18,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "54573dc36029d4af6442f9a7f939fc2cabcf817aaae2e3f83bd0fcb39ddacf56",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p18:4",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 18,
+          "region": "引用区域 a4bde25ebdca4413901e9beab44cf31f-488",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "1fd5e0681557f0ab9e6af3768adc1e82a3d1afd357049e65d2f18ac068a366fc",
+          "width": 1153,
+          "height": 93,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            87.64800262451172,
+            133.00759887695312,
+            375.6622314453125,
+            156.24681091308594
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "- Collection account HK$3,000",
+          "row_label": "- Collection account",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "- Jet Payment (payable to Joint Electronic Teller Services Limited (\"JETCO\"))",
+          "row_label": "- Jet Payment (payable to Joint Electronic Teller Services Limited (\"JETCO\"))",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v3",
+          "transcription": "HK$5,000",
+          "row_label": "- Jet Payment (payable to Joint Electronic Teller Services Limited (\"JETCO\"))",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "How much are the electronic merchant collection setup charges for the collection account and Jet Payment respectively?",
+    "resolved_question": "How much are the electronic merchant collection setup charges for the collection account and Jet Payment respectively?",
+    "documents": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 5.28
+}

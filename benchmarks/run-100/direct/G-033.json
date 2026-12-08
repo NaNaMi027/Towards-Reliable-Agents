@@ -1,0 +1,27 @@
+{
+  "id": "G-033",
+  "document": "H",
+  "question": "What fee does HSBC charge an HSBC Premier customer for a cash withdrawal outside Hong Kong through a non-HSBC Mastercard/Cirrus ATM using a Mastercard Debit Card?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"For an HSBC Premier customer, an overseas ATM cash withdrawal through a non-HSBC Group ATM network outside Hong Kong (Mastercard/Cirrus network) using a Mastercard Debit Card is waived.\", \"pages\": [18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35801,
+    "completion_tokens": 58,
+    "total_tokens": 35859,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 217
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For an HSBC Premier customer, an overseas ATM cash withdrawal through a non-HSBC Group ATM network outside Hong Kong (Mastercard/Cirrus network) using a Mastercard Debit Card is waived.",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 0.84
+}

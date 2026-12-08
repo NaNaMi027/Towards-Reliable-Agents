@@ -1,0 +1,268 @@
+[
+  {
+    "status": "answer",
+    "message": "For an HSBC Premier customer using a Mastercard Debit Card, an overseas ATM cash withdrawal from a non-HSBC Group ATM network outside Hong Kong (Mastercard/Cirrus network) is waived.\n\nSurcharges of overseas banks may be levied (if applicable) for HSBC Premier clients.",
+    "evidence": [
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd-555",
+        "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "text": "G3. Mastercard Debit Card/Mastercard Supplementary Debit Card | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | Personal Integrated Account | HSBC One | HSBC Premier | HSBC Premier | HSBC Jade\nAnnual fee | Waived | Waived | Waived | Waived | Waived\nOverseas ATM cash withdrawal1, 2, 3\nFrom the HSBC Group’s ATM network outside of HK | Waived | Waived | Waived | Waived | Waived\nFrom non-HSBC Group’s ATM network outside of HK\n(Mastercard/ Cirrus network) | HK$40 per transaction | HK$40 per transaction | Waived | Waived | Waived\nLocal ATM cash withdrawal\nFrom the HSBC Group’s ATM network in HK | No charge | No charge | No charge | No charge | No charge\nFrom non-HSBC Group’s ATM network in HK\n(Mastercard/ Cirrus network) | HK$25 per transaction | HK$25 per transaction | HK$25 per transaction | Waived | Waived\nForeign currency transaction fee4,5\nFor cash withdrawal transactions | Waived | Waived | Waived | Waived | Waived\nFor purchase or online transactions | Waived | Waived | Waived | Waived | Waived\nCard replacement fee | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years) | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years) | HK$50\n(for replacement of a lost or\ndamaged card that has been held\nby the customer for more than\nthree months but less than two\nyears) | Waived | Waived",
+        "location": "PDF 第 18 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 18,
+        "bbox": [
+          40.15700149536133,
+          39.260009765625,
+          801.0577392578125,
+          258.99420166015625
+        ]
+      },
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd-579",
+        "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "text": "1\t\nFor HSBC Premier/ HSBC One/ Personal Integrated Account clients, surcharges of overseas banks may be levied (if applicable). For HSBC Jade clients, the surcharges of overseas banks will be refunded if levied.",
+        "location": "PDF 第 18 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 18,
+        "bbox": [
+          39.926856994628906,
+          261.4703063964844,
+          619.4784545898438,
+          269.15631103515625
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For an HSBC Premier customer using a Mastercard Debit Card, an overseas ATM cash withdrawal from a non-HSBC Group ATM network outside Hong Kong (Mastercard/Cirrus network) is waived.",
+        "citations": [
+          {
+            "id": "3af0ef82e1c4453a921b146c6c6214dd-555",
+            "quote": "From non-HSBC Group’s ATM network outside of HK\n(Mastercard/ Cirrus network) | HK$40 per transaction | HK$40 per transaction | Waived | Waived | Waived"
+          }
+        ]
+      },
+      {
+        "text": "Surcharges of overseas banks may be levied (if applicable) for HSBC Premier clients.",
+        "citations": [
+          {
+            "id": "3af0ef82e1c4453a921b146c6c6214dd-579",
+            "quote": "For HSBC Premier/ HSBC One/ Personal Integrated Account clients, surcharges of overseas banks may be levied (if applicable)."
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What fee does HSBC charge an HSBC Premier customer for a cash withdrawal outside Hong Kong through a non-HSBC Mastercard/Cirrus ATM using a Mastercard Debit Card? HSBC Premier cash withdrawal fee non-HSBC Mastercard Cirrus ATM outside Hong Kong Mastercard Debit Card",
+        "ms": 922
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，12238 字符",
+        "ms": 937
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2890
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2890
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2890
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 6140
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 7203
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 7203
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "3af0ef82e1c4453a921b146c6c6214dd:p18:1",
+          "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+          "page": 18,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "857d55b0babb3879c7c85e636b141da78ca2ae39c7eed1aaeffe9f5f15f3054b",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3af0ef82e1c4453a921b146c6c6214dd:p18:2",
+          "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+          "page": 18,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "e23a45c63f970fd34b2425f8802e470ff07a645c3e8501518f4cff37089a5f2b",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3af0ef82e1c4453a921b146c6c6214dd:p18:3",
+          "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+          "page": 18,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "30b790422c00d4d42d39dd30a65fb300e543f7208257940519261d5b3ee6bf38",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3af0ef82e1c4453a921b146c6c6214dd:p18:4",
+          "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+          "page": 18,
+          "region": "引用区域 3af0ef82e1c4453a921b146c6c6214dd-579 左部",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "8b3e8b5f9b33c9974c3740b15e674e8125d4d20d7d837baab2a822dd689997fe",
+          "width": 1421,
+          "height": 80,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            33.926856994628906,
+            255.47030639648438,
+            388.8578155517578,
+            275.15631103515625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3af0ef82e1c4453a921b146c6c6214dd:p18:5",
+          "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+          "page": 18,
+          "region": "引用区域 3af0ef82e1c4453a921b146c6c6214dd-579 右部",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "f7a58898dbad7aa0dcb5f9354ffcb8b23f0f11998a713dc422da79b206ee3f2a",
+          "width": 1420,
+          "height": 80,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            270.5474960327149,
+            255.47030639648438,
+            625.4784545898438,
+            275.15631103515625
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Overseas ATM cash withdrawal1, 2, 3 — From non-HSBC Group's ATM network outside of HK (Mastercard/ Cirrus network): HSBC Premier column = Waived",
+          "row_label": "From non-HSBC Group's ATM network outside of HK (Mastercard/ Cirrus network)",
+          "column_label": "HSBC Premier",
+          "conditions": "Overseas ATM cash withdrawal1, 2, 3; footnote 1: For HSBC Premier/ HSBC One/ Personal Integrated Account clients, surcharges of overseas banks may be levied (if applicable). For HSBC Jade clients, the surcharges of overseas banks will be refunded if levied.",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "1 For HSBC Premier/ HSBC One/ Personal Integrated Account clients, surcharges of overseas banks may be levied (if applicable). For HSBC Jade clients, the surcharges of overseas banks will be refunded if levied.",
+          "row_label": "",
+          "column_label": "",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What fee does HSBC charge an HSBC Premier customer for a cash withdrawal outside Hong Kong through a non-HSBC Mastercard/Cirrus ATM using a Mastercard Debit Card?",
+    "resolved_question": "What fee does HSBC charge an HSBC Premier customer for a cash withdrawal outside Hong Kong through a non-HSBC Mastercard/Cirrus ATM using a Mastercard Debit Card?",
+    "documents": [
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  }
+]

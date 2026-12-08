@@ -1,0 +1,27 @@
+{
+  "id": "B-29",
+  "document": "B",
+  "question": "How much are the electronic merchant collection setup charges for the collection account and Jet Payment respectively?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"The setup charge for a collection account is HK$3,000, and the setup charge for Jet Payment (payable to JETCO) is HK$5,000.\", \"pages\": [18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11116,
+    "completion_tokens": 52,
+    "total_tokens": 11168,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 236
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The setup charge for a collection account is HK$3,000, and the setup charge for Jet Payment (payable to JETCO) is HK$5,000.",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 0.64
+}

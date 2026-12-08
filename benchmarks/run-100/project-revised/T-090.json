@@ -1,0 +1,305 @@
+{
+  "id": "T-090",
+  "document": "H",
+  "question": "For a standard outward RTGS payment that can be effected as RTGS, which charge applies for HSBC Jade at a branch and which via HSBC Mobile Banking?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For an HSBC Jade client, each real time outward RTGS payment to the credit of an account held with other local banks via HSBC branches is charged HK$100.\n\nFor an HSBC Jade client, each real time outward RTGS payment to the credit of an account held with other local banks via HSBC Mobile Banking is waived.",
+    "evidence": [
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92-282",
+        "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "text": "C4. Interbank fund transfers | C4. Interbank fund transfers | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nItem | Item | Charge | Charge | Charge | Charge | Charge | [空白/合并]\n[空白/合并] | [空白/合并] | Personal Customer | Personal Integrated Account | HSBC One | HSBC Premier | HSBC Premier | HSBC Jade\nPayment through Real Time Gross Settlement (RTGS)g*\nEach real time outward RTGS payment to the credit of an account held with other local banks~ | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Via HSBC Internet Banking | • Via HSBC Internet Banking | Waived§ | Waived§ | Waived§ | Waived§ | Waived§ | Waived§\n• Via HSBC Mobile Banking | • Via HSBC Mobile Banking | Waived§ | Waived§ | Waived§ | Waived§ | Waived§ | Waived§\n• Via HSBC branches | • Via HSBC branches | HK$200§ | HK$200§ | HK$180§ | HK$160§ | HK$100§ | HK$100§\nAdditional fee for handling instructions not using Bank’s standard form or instructions submitted\nby facsimile (where accepted by the Bank) | Additional fee for handling instructions not using Bank’s standard form or instructions submitted\nby facsimile (where accepted by the Bank) | HK$150 | HK$150 | HK$150 | HK$150 | HK$150 | HK$150\nEach real time outward RTGS payment amendment/enquiry/cancellation±/returned | Each real time outward RTGS payment amendment/enquiry/cancellation±/returned | HK$250 plus any additional charges levied\nby the beneficiary bank | HK$250 plus any additional charges levied\nby the beneficiary bank | HK$250 plus any additional charges levied by the beneficiary bank | HK$250 plus any additional charges levied by the beneficiary bank | HK$250 plus any additional charges levied by the beneficiary bank | HK$250 plus any additional charges levied by the beneficiary bank\nEach inward payment credited to an account with HSBC^ | Each inward payment credited to an account with HSBC^ | Waived^ | Waived^ | Waived^ | Waived^ | Waived^ | Waived^\nPayment through Faster Payment System (FPS) | Payment through Faster Payment System (FPS) | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nEach Hong Kong dollar/Renminbi outward payment to the credit of an account held with other\nParticipants@ | Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other\nParticipants@ | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Via HSBC Internet Banking | • Via HSBC Internet Banking | Waived | Waived | Waived | Waived | Waived | Waived\n• Via HSBC Mobile Banking | • Via HSBC Mobile Banking | Waived | Waived | Waived | Waived | Waived | Waived\nEach outward FPS payment cancellation request to other Participants@ | Each outward FPS payment cancellation request to other Participants@ | Our handling charge will be waived plus any additional\ncharges levied by other Participants@ | Our handling charge will be waived plus any additional\ncharges levied by other Participants@ | Our handling charge will be waived plus any additional charges levied by other\nParticipants@ | Our handling charge will be waived plus any additional charges levied by other\nParticipants@ | Our handling charge will be waived plus any additional charges levied by other\nParticipants@ | Our handling charge will be waived plus any additional charges levied by other\nParticipants@\nEach inward payment from other Participants@ and credited to an account with HSBC | Each inward payment from other Participants@ and credited to an account with HSBC | Waived | Waived | Waived | Waived | Waived | Waived\nC5. PayMe from HSBC | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge | Charge | Charge",
+        "location": "PDF 第 12 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 12,
+        "bbox": [
+          39.5856116445441,
+          42.58099365234375,
+          802.1373203822544,
+          289.5140075683594
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For an HSBC Jade client, each real time outward RTGS payment to the credit of an account held with other local banks via HSBC branches is charged HK$100.",
+        "citations": [
+          {
+            "id": "33751d3f731c41c4b9a4e1093b56cb92-282",
+            "quote": "• Via HSBC branches | • Via HSBC branches | HK$200§ | HK$200§ | HK$180§ | HK$160§ | HK$100§ | HK$100§"
+          }
+        ]
+      },
+      {
+        "text": "For an HSBC Jade client, each real time outward RTGS payment to the credit of an account held with other local banks via HSBC Mobile Banking is waived.",
+        "citations": [
+          {
+            "id": "33751d3f731c41c4b9a4e1093b56cb92-282",
+            "quote": "• Via HSBC Mobile Banking | • Via HSBC Mobile Banking | Waived§ | Waived§ | Waived§ | Waived§ | Waived§ | Waived§"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "For a standard outward RTGS payment that can be effected as RTGS, which charge applies for HSBC Jade at a branch and which via HSBC Mobile Banking? outward RTGS payment charge HSBC Jade branch Mobile Banking",
+        "ms": 1313
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，24343 字符",
+        "ms": 1344
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2781
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2781
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2781
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 5641
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 6110
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 6110
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p12:1",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 12,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "bb3345faa146b19d92364684b5e348aded00b97c860e628734bc92d58d8ae41e",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p12:2",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 12,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "23d72820a7336bb6d1b0f0d787cf06ebc9d3831be1f6710d592f8656ad4faad4",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p12:3",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 12,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "11ac10a2801ec8ee2489c23076213de0b318a68de3ea67d9c8ca833dee7b1e18",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p12:4",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 12,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "6092514cc28fbca98d63876d69b066c61ee3ff86e7a44c6f1a42d3ef267618f0",
+          "width": 1799,
+          "height": 583,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.58561325073242,
+            42.58099365234375,
+            497.1166427612305,
+            190.7408020019531
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p12:5",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 12,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "bccf708a4c09dabd52737d0bb6a2466ce9e306c872d1ac0d01f7b1d584ad92e6",
+          "width": 1799,
+          "height": 583,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.58561325073242,
+            141.35419921875,
+            497.1166427612305,
+            289.5140075683594
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p12:6",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 12,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "94b4fd365324e04b892ac959510e3a7e516d41eb9195613d7dced9d3e356e1f3",
+          "width": 1799,
+          "height": 583,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.60629959106444,
+            42.58099365234375,
+            802.1373291015625,
+            190.7408020019531
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p12:7",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 12,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "0a6002c2da7a0a9ecec8217095be0ada297447388249ce7f9dbcc50af773f0c4",
+          "width": 1799,
+          "height": 583,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.60629959106444,
+            141.35419921875,
+            802.1373291015625,
+            289.5140075683594
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Via HSBC branches: HK$100§",
+          "row_label": "Via HSBC branches",
+          "column_label": "HSBC Jade",
+          "conditions": "§ For payments to a beneficiary bank which the Bank cannot effect as RTGS payment, we will transfer via telegraphic transfer and the corresponding tariff will apply.",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "Via HSBC Mobile Banking: Waived§",
+          "row_label": "Via HSBC Mobile Banking",
+          "column_label": "HSBC Jade",
+          "conditions": "§ For payments to a beneficiary bank which the Bank cannot effect as RTGS payment, we will transfer via telegraphic transfer and the corresponding tariff will apply.",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "For a standard outward RTGS payment that can be effected as RTGS, which charge applies for HSBC Jade at a branch and which via HSBC Mobile Banking?",
+    "resolved_question": "For a standard outward RTGS payment that can be effected as RTGS, which charge applies for HSBC Jade at a branch and which via HSBC Mobile Banking?",
+    "documents": [
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      12
+    ]
+  },
+  "seconds": 6.11
+}

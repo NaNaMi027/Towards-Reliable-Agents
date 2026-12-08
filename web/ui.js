@@ -134,7 +134,7 @@ function message(text,cls,result) {
   }
   $('messages').append(n);$('messages').scrollTop=$('messages').scrollHeight;return n;
 }
-// 提交问题及所选资料、已应用配置和最多六条历史；只有已通过答案加入助手历史。
+// 提交问题及所选资料、已应用配置和最多六条历史；保存已交付答案及追问。
 $('ask-form').onsubmit=async event=>{
   event.preventDefault();if(state.busy)return;const question=$('question').value.trim();if(!question)return;
   if(!state.selected.size){toast('请先导入并选择文档。');return;}
@@ -143,8 +143,14 @@ $('ask-form').onsubmit=async event=>{
   busy(true);message(question,'user');$('question').value='';const pending=message('正在检索与核验…','pending');
   try {
     const data=await api('/api/ask',jsonPost(payload));const result={...data,question};pending.remove();
-    message(result.message,result.status,result);renderResult(result);state.history.push({role:'user',content:question});
-    if(result.status==='answer')state.history.push({role:'assistant',content:result.message});state.history=state.history.slice(-6);
+    message(result.message,result.status,result);renderResult(result);
+    const turn={role:'user',content:question};
+    if(result.resolved_question && result.resolved_question!==question)turn.context=result.resolved_question.slice(0,1500);
+    state.history.push(turn);
+    if (['answer', 'clarify'].includes(result.status)) {
+      state.history.push({role:'assistant',status:result.status,content:result.message.slice(0,4000)});
+    }
+    state.history=state.history.slice(-6);
   } catch(e){pending.remove();message(e.message,'review');}finally{busy(false);}
 };
 // 打开弹窗时从已应用配置回填，取消不会保存草稿修改。

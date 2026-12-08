@@ -1,0 +1,27 @@
+{
+  "id": "T-092",
+  "document": "H",
+  "question": "For a mortgage outside the Government Housing Scheme, compare an HSBC Premier customer's fee for changing the repayment plan with the fee for changing the guarantor.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For a mortgage outside the Government Housing Scheme, an HSBC Premier customer pays no fee for either service: the change of repayment plan is waived, and the change of guarantor/mortgage deed is also waived.\",\"pages\":[13]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35794,
+    "completion_tokens": 55,
+    "total_tokens": 35849,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 210
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For a mortgage outside the Government Housing Scheme, an HSBC Premier customer pays no fee for either service: the change of repayment plan is waived, and the change of guarantor/mortgage deed is also waived.",
+    "pages": [
+      13
+    ]
+  },
+  "seconds": 0.61
+}

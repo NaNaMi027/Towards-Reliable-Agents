@@ -1,0 +1,25 @@
+{
+  "id": "H-U3",
+  "document": "H",
+  "question": "What is the serial number of my lost HSBC Mastercard Debit Card according to this tariff guide?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"not_found\", \"message\": \"The attached tariff guide does not contain any card serial numbers or account-specific card details. It only lists fees and charges, so I cannot provide the serial number of your lost HSBC Mastercard Debit Card from this document.\", \"pages\": []}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35784,
+    "completion_tokens": 62,
+    "total_tokens": 35846,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 200
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The attached tariff guide does not contain any card serial numbers or account-specific card details. It only lists fees and charges, so I cannot provide the serial number of your lost HSBC Mastercard Debit Card from this document.",
+    "pages": []
+  },
+  "seconds": 0.72
+}

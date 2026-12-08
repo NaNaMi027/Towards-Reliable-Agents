@@ -1,0 +1,27 @@
+{
+  "id": "CT-007",
+  "document": "H",
+  "question": "What card replacement fee before renewal is listed for the US dollar Visa Gold card?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"not_found\", \"message\": \"The attached PDF does not clearly state a 'card replacement fee before renewal' for the US dollar Visa Gold card. The credit card table on page 16 lists a general card replacement fee of HK$100 and a 'card replacement before renewal' row, but the values in that row are not reliably attributable to the US dollar Visa Gold card in the provided text.\", \"pages\": [16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35779,
+    "completion_tokens": 91,
+    "total_tokens": 35870,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 195
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The attached PDF does not clearly state a 'card replacement fee before renewal' for the US dollar Visa Gold card. The credit card table on page 16 lists a general card replacement fee of HK$100 and a 'card replacement before renewal' row, but the values in that row are not reliably attributable to the US dollar Visa Gold card in the provided text.",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 1.03
+}

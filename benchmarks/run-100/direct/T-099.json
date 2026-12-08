@@ -1,0 +1,27 @@
+{
+  "id": "T-099",
+  "document": "H",
+  "question": "In the card reference letter row, what charge is listed for the iCAN Card versus the US dollar Visa Gold card?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"The document does not list separate charges for the iCAN Card versus the US dollar Visa Gold card in the card reference letter row. On page 16, the 'Card reference letter' row shows a single charge of HK$150 across the card columns, so no distinct iCAN Card vs US dollar Visa Gold card amounts are provided.\",\"pages\":[16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35787,
+    "completion_tokens": 79,
+    "total_tokens": 35866,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 203
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The document does not list separate charges for the iCAN Card versus the US dollar Visa Gold card in the card reference letter row. On page 16, the 'Card reference letter' row shows a single charge of HK$150 across the card columns, so no distinct iCAN Card vs US dollar Visa Gold card amounts are provided.",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 0.78
+}

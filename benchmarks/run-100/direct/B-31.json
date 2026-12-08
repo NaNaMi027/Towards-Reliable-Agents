@@ -1,0 +1,27 @@
+{
+  "id": "B-31",
+  "document": "B",
+  "question": "What is the collection charge via CyberPayment, and can the merchant have a different rate?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"The collection charge via CyberPayment is HK$1, or an individual pre-arrangement with the Bank. Yes, a merchant can have a different rate through an individual pre-arrangement with the Bank.\", \"pages\": [18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11116,
+    "completion_tokens": 58,
+    "total_tokens": 11174,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 236
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The collection charge via CyberPayment is HK$1, or an individual pre-arrangement with the Bank. Yes, a merchant can have a different rate through an individual pre-arrangement with the Bank.",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 0.97
+}

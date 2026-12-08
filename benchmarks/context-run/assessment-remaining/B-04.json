@@ -1,0 +1,277 @@
+[
+  {
+    "status": "answer",
+    "message": "BEA charges HK$200 per balance certificate.",
+    "evidence": [
+      {
+        "id": "40db7b6ff8e34091bfec6d425e32c120-83",
+        "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nCheque marked good for payment\n1. Presented by bank\n2. Presented by customer | Cheque marked good for payment\n1. Presented by bank\n2. Presented by customer | Cheque marked good for payment\n1. Presented by bank\n2. Presented by customer | HK$200 plus drawee bank charge\nHK$100 | HK$200 plus drawee bank charge\nHK$100 | HK$200 plus drawee bank charge\nHK$100\nCheque marked rate for customer | Cheque marked rate for customer | Cheque marked rate for customer | HK$200 plus drawee bank charge | HK$200 plus drawee bank charge | HK$200 plus drawee bank charge\nBalance certificate | Balance certificate | Balance certificate | HK$200 per certificate | HK$200 per certificate | HK$200 per certificate\nBank confirmation of information for audit\npurposes\n- Physical delivery in form of mailing\n- Email delivery | Bank confirmation of information for audit\npurposes\n- Physical delivery in form of mailing\n- Email delivery | Bank confirmation of information for audit\npurposes\n- Physical delivery in form of mailing\n- Email delivery | HK$330 per account (minimum HK$650)\nAdditional HK$100 per request\nNo additional charge | HK$330 per account (minimum HK$650)\nAdditional HK$100 per request\nNo additional charge | HK$330 per account (minimum HK$650)\nAdditional HK$100 per request\nNo additional charge\nBank reference letter | Bank reference letter | Bank reference letter | HK$300 | HK$300 | HK$300\nBanker’s endorsement | Banker’s endorsement | Banker’s endorsement | HK$150 | HK$150 | HK$150\nSignature verification | Signature verification | Signature verification | HK$150 | HK$150 | HK$150\nBusiness registration search | Business registration search | Business registration search | HK$200 | HK$200 | HK$200\nLimited company search | Limited company search | Limited company search | HK$200 | HK$200 | HK$200\nHandling charge for the opening of overseas\ncompany account | Handling charge for the opening of overseas\ncompany account | Handling charge for the opening of overseas\ncompany account | HK$10,000 per account (or its equivalent\nin other currencies) | HK$10,000 per account (or its equivalent\nin other currencies) | HK$10,000 per account (or its equivalent\nin other currencies)\nIntroduction letter in respect of Visa\napplication to consulate | Introduction letter in respect of Visa\napplication to consulate | Introduction letter in respect of Visa\napplication to consulate | HK$300 | HK$300 | HK$300\nPaper statement fee5, 6\n- BEA GOAL customers\n- Other Accounts’ customers7 | Paper statement fee5, 6\n- BEA GOAL customers\n- Other Accounts’ customers7 | Paper statement fee5, 6\n- BEA GOAL customers\n- Other Accounts’ customers7 | HK$20 (or its equivalent in other\ncurrencies) per account per month\nHK$10 (or its equivalent in other\ncurrencies) per account per month | HK$20 (or its equivalent in other\ncurrencies) per account per month\nHK$10 (or its equivalent in other\ncurrencies) per account per month | HK$20 (or its equivalent in other\ncurrencies) per account per month\nHK$10 (or its equivalent in other\ncurrencies) per account per month\nPaper statement request for deposit accounts\n(ad hoc) | Paper statement request for deposit accounts\n(ad hoc) | Paper statement request for deposit accounts\n(ad hoc) | HK$70 per statement (or its equivalent in\nother currencies) | HK$70 per statement (or its equivalent in\nother currencies) | HK$70 per statement (or its equivalent in\nother currencies)\nMonthly maintenance fee | Monthly maintenance fee | Monthly maintenance fee | Waived | Waived | Waived\nDeposit charge | Deposit charge | Deposit charge | Please refer to BEA website for details\n(click: Personal Banking/Bank Charges/\nDeposit Charge) | Please refer to BEA website for details\n(click: Personal Banking/Bank Charges/\nDeposit Charge) | Please refer to BEA website for details\n(click: Personal Banking/Bank Charges/\nDeposit Charge)\nPersonal data access request | Personal data access request | Personal data access request | Circumstantial (maximum HK$500 per\nrequest)8 | Circumstantial (maximum HK$500 per\nrequest)8 | Circumstantial (maximum HK$500 per\nrequest)8\nCopying service\n1. Bank document\n2. Accounts transaction history\n- For 1 year\n- For 2 years\n- For 3 years\n- For more than 3 years | Copying service\n1. Bank document\n2. Accounts transaction history\n- For 1 year\n- For 2 years\n- For 3 years\n- For more than 3 years | Copying service\n1. Bank document\n2. Accounts transaction history\n- For 1 year\n- For 2 years\n- For 3 years\n- For more than 3 years | HK$50 per page\nHK$250 per account\nHK$750 per account\nHK$1,000 per account\nHK$1,000 per account per year\nthereafter | HK$50 per page\nHK$250 per account\nHK$750 per account\nHK$1,000 per account\nHK$1,000 per account per year\nthereafter | HK$50 per page\nHK$250 per account\nHK$750 per account\nHK$1,000 per account\nHK$1,000 per account per year\nthereafter\nCopy of cheque | Copy of cheque | Copy of cheque | HK$50 per cheque | HK$50 per cheque | HK$50 per cheque",
+        "location": "PDF 第 3 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 3,
+        "bbox": [
+          90.05538494403545,
+          40.980000813802086,
+          507.8121319110577,
+          784.5360107421875
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "BEA charges HK$200 per balance certificate.",
+        "citations": [
+          {
+            "id": "40db7b6ff8e34091bfec6d425e32c120-83",
+            "quote": "Balance certificate | Balance certificate | Balance certificate | HK$200 per certificate | HK$200 per certificate | HK$200 per certificate"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What does BEA charge for a balance certificate? BEA balance certificate fee",
+        "ms": 500
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，19254 字符",
+        "ms": 515
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1250
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1250
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1250
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 3875
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5015
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5015
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p3:1",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 3,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "80f42308fc2a523d15f5dc5d8756ec13674398e46b8bb53bcb8546b8b18a1a4c",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p3:2",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 3,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "c3b2f51ba352e40d84515444e833d18d63ab4e21a8614031d2ccf9f2ccc8c6ab",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p3:3",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 3,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "18d93ea56e3d2991efe12344b3bc6022fddf50a68f9007ca7d225d50415cb80a",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p3:4",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 3,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "c162153f517b6f27fe0d305fe9419ec5a75a2ed4a95423a8908fe1c3b03fc251",
+          "width": 1003,
+          "height": 1786,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            90.05538177490234,
+            40.97999954223633,
+            340.7094329833984,
+            487.11360626220704
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p3:5",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 3,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "17ff452e071d5d9595c2ef74c04e5ae0011dd080cbc898f81eef9f994603fbb5",
+          "width": 1003,
+          "height": 1786,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            90.05538177490234,
+            338.4024040222168,
+            340.7094329833984,
+            784.5360107421875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p3:6",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 3,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "b6fc652e6204c24bc2467c490f4b3e7f3fd67afd1c6022bfe4c3d7c458d4e56c",
+          "width": 1004,
+          "height": 1786,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            257.15808258056643,
+            40.97999954223633,
+            507.8121337890625,
+            487.11360626220704
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "40db7b6ff8e34091bfec6d425e32c120:p3:7",
+          "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+          "page": 3,
+          "region": "引用区域 表格分区",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "1bececcda53d1636beb773addb44ac296b9bf02fa095ef6d93954379042410dd",
+          "width": 1004,
+          "height": 1786,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            257.15808258056643,
+            338.4024040222168,
+            507.8121337890625,
+            784.5360107421875
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Balance certificate | HK$200 per certificate",
+          "row_label": "Balance certificate",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What does BEA charge for a balance certificate?",
+    "resolved_question": "What does BEA charge for a balance certificate?",
+    "documents": [
+      {
+        "id": "40db7b6ff8e34091bfec6d425e32c120",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  }
+]

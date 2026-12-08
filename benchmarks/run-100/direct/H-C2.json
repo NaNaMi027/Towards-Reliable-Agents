@@ -1,0 +1,27 @@
+{
+  "id": "H-C2",
+  "document": "H",
+  "question": "What single charge applies to a change to my mortgage? I have not said which change or what customer tier I am in.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"clarify\", \"message\": \"The document lists different charges depending on the type of mortgage change and your customer tier (e.g., Personal Customer, Personal Integrated Account, HSBC One, HSBC Premier, HSBC Jade). For example, 'Change of Mortgage Plan' is HK$1,500 per request for Personal Customer/Personal Integrated Account but waived for HSBC One/Premier/Jade; 'Change of repayment plan' is HK$1,000 for Personal Customer/Personal Integrated Account but waived for HSBC One/Premier/Jade; and 'Change of Guarantor/Mortgage Deed' is HK$1,000 per request for Personal Customer/Personal Integrated Account/HSBC One but waived for Premier/Jade. Please specify which mortgage change you mean and your customer tier so I can give the single applicable charge.\", \"pages\": [13]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35788,
+    "completion_tokens": 181,
+    "total_tokens": 35969,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 204
+  },
+  "delivered": {
+    "status": "clarify",
+    "message": "The document lists different charges depending on the type of mortgage change and your customer tier (e.g., Personal Customer, Personal Integrated Account, HSBC One, HSBC Premier, HSBC Jade). For example, 'Change of Mortgage Plan' is HK$1,500 per request for Personal Customer/Personal Integrated Account but waived for HSBC One/Premier/Jade; 'Change of repayment plan' is HK$1,000 for Personal Customer/Personal Integrated Account but waived for HSBC One/Premier/Jade; and 'Change of Guarantor/Mortgage Deed' is HK$1,000 per request for Personal Customer/Personal Integrated Account/HSBC One but waived for Premier/Jade. Please specify which mortgage change you mean and your customer tier so I can give the single applicable charge.",
+    "pages": [
+      13
+    ]
+  },
+  "seconds": 1.11
+}

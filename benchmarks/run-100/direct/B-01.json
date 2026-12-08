@@ -1,0 +1,27 @@
+{
+  "id": "B-01",
+  "document": "B",
+  "question": "How much does BEA charge for reporting two lost safe deposit box keys, and does the stated fee cover the locksmith?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"BEA charges HK$800 for reporting 2 lost safe deposit box keys. This fee excludes the charge for the box to be opened by a locksmith, so the locksmith cost is not covered.\", \"pages\": [1]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11123,
+    "completion_tokens": 57,
+    "total_tokens": 11180,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 243
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "BEA charges HK$800 for reporting 2 lost safe deposit box keys. This fee excludes the charge for the box to be opened by a locksmith, so the locksmith cost is not covered.",
+    "pages": [
+      1
+    ]
+  },
+  "seconds": 0.55
+}

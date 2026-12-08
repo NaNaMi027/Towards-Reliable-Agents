@@ -1,0 +1,27 @@
+{
+  "id": "B-U2",
+  "document": "B",
+  "question": "What specific rate has my own company privately negotiated with BEA for over-the-counter collection? Use this schedule alone.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"not_found\", \"message\": \"The document does not state any specific privately negotiated rate for over-the-counter collection. It only lists 'Over-the-counter collection through BEA branches' as 'Negotiable' (page 18), so no specific rate is provided in this schedule.\", \"pages\": [18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11121,
+    "completion_tokens": 68,
+    "total_tokens": 11189,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 241
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The document does not state any specific privately negotiated rate for over-the-counter collection. It only lists 'Over-the-counter collection through BEA branches' as 'Negotiable' (page 18), so no specific rate is provided in this schedule.",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 0.64
+}

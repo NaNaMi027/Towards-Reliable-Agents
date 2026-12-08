@@ -1,0 +1,279 @@
+{
+  "id": "B-22",
+  "document": "B",
+  "question": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For local outward remittance in RMB via BEA Corporate Online, a transaction below CNY1,000,000 is charged Nil.\n\nFor local outward remittance in RMB via BEA Corporate Online, a transaction equal to or over CNY1,000,000 is charged CNY30.",
+    "evidence": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-345",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n- In USD\n8. For local outward remittance via BEA Online\n- In HKD\n- In RMB\n- In HKD\n• Below HK$1,000,000 per transaction\n• Equal to or over HK$1,000,000 per\ntransaction\n- In RMB\n• Below CNY1,000,000 per transaction\n• Equal to or over CNY1,000,000 per\ntransaction | [空白/合并] | [空白/合并] | HK$50 (or its equivalent in USD)\nBEA Online\nNil\nNil\nBEA Corporate Online\nNil\nHK$30\nNil\nCNY30 | HK$50 (or its equivalent in USD)\nBEA Online\nNil\nNil\nBEA Corporate Online\nNil\nHK$30\nNil\nCNY30 | HK$50 (or its equivalent in USD)\nBEA Online\nNil\nNil\nBEA Corporate Online\nNil\nHK$30\nNil\nCNY30",
+        "location": "PDF 第 13 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 13,
+        "bbox": [
+          90.06455204404634,
+          40.980000813802086,
+          507.80239341998924,
+          293.1099853515625
+        ]
+      },
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-359",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "• Below CNY1,000,000 per transaction \nNil",
+        "location": "PDF 第 13 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 13,
+        "bbox": [
+          120.7699966430664,
+          247.69961547851562,
+          337.0222473144531,
+          260.0072937011719
+        ],
+        "score": 36.5373
+      },
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-360",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "• Equal to or over CNY1,000,000 per \ntransaction",
+        "location": "PDF 第 13 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 13,
+        "bbox": [
+          120.7699966430664,
+          265.4595642089844,
+          288.66204833984375,
+          289.2267761230469
+        ],
+        "score": 29.8231
+      }
+    ],
+    "claims": [
+      {
+        "text": "For local outward remittance in RMB via BEA Corporate Online, a transaction below CNY1,000,000 is charged Nil.",
+        "citations": [
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-345",
+            "quote": "BEA Corporate Online\nNil\nHK$30\nNil\nCNY30"
+          },
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-359",
+            "quote": "• Below CNY1,000,000 per transaction \nNil"
+          }
+        ]
+      },
+      {
+        "text": "For local outward remittance in RMB via BEA Corporate Online, a transaction equal to or over CNY1,000,000 is charged CNY30.",
+        "citations": [
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-345",
+            "quote": "BEA Corporate Online\nNil\nHK$30\nNil\nCNY30"
+          },
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-360",
+            "quote": "• Equal to or over CNY1,000,000 per \ntransaction"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 16
+      },
+      {
+        "stage": "问题规划",
+        "detail": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold. BEA Corporate Online local outward remittance RMB charge CNY1,000,000 threshold",
+        "ms": 719
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，11246 字符",
+        "ms": 719
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2360
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2360
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2360
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 5391
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5797
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5797
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p13:1",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 13,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "2803d888f4b63026e3c306c3ba8e9e9b06cc1f143bc61659bf124ff6392d332c",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p13:2",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 13,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "725b07ec92b4e5b23916e0e5b2081b6a4c7536cfbebc316848fbde831338510c",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p13:3",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 13,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "54c491c3831217912326c72d084b6fc0d34e4cebfdd0e12d4ce2c502ce2c4e32",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Category: 8. For local outward remittance via BEA Online; BEA Corporate Online; - In RMB; • Below CNY1,000,000 per transaction; • Equal to or over CNY1,000,000 per transaction | Charge per item: Nil; CNY30",
+          "row_label": "- In RMB",
+          "column_label": "Charge per item",
+          "conditions": "BEA Corporate Online; Below CNY1,000,000 per transaction / Equal to or over CNY1,000,000 per transaction",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "• Below CNY1,000,000 per transaction",
+          "row_label": "- In RMB",
+          "column_label": "Charge per item",
+          "conditions": "BEA Corporate Online",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v3",
+          "transcription": "Category: 8. For local outward remittance via BEA Online; BEA Corporate Online; - In RMB; • Below CNY1,000,000 per transaction; • Equal to or over CNY1,000,000 per transaction | Charge per item: Nil; CNY30",
+          "row_label": "- In RMB",
+          "column_label": "Charge per item",
+          "conditions": "BEA Corporate Online; Below CNY1,000,000 per transaction / Equal to or over CNY1,000,000 per transaction",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v4",
+          "transcription": "• Equal to or over CNY1,000,000 per transaction",
+          "row_label": "- In RMB",
+          "column_label": "Charge per item",
+          "conditions": "BEA Corporate Online",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold.",
+    "resolved_question": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold.",
+    "documents": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      13
+    ]
+  },
+  "seconds": 5.8
+}

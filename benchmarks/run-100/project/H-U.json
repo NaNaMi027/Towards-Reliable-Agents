@@ -1,0 +1,126 @@
+{
+  "id": "H-U",
+  "document": "H",
+  "question": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "not_found",
+    "message": "The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.",
+    "evidence": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-356",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "1 November 2017, the cancellation fee will be subject to a minimum of HK$5,000. Effective 1 Nov 2023 Government Housing Scheme* applications are also subject to cancellation fee.",
+        "location": "PDF 第 13 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 13,
+        "bbox": [
+          40.31255340576172,
+          320.53021240234375,
+          547.0835571289062,
+          328.2162170410156
+        ],
+        "score": 20.5995
+      },
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-138",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "3\t\nEffective 1 January 2023, this standard charge applies to Personal Banking HK Dollar Current, SuperEase, HSBC Jade, HSBC Premier, HSBC One, Personal Integrated Account, University Student Account, Cash Card, Renminbi Savings, HK Dollar Statement Savings, CombiNations Statement Savings, Foreign Currency Current or any Credit Card account if account holders receive any paper statement in a full",
+        "location": "PDF 第 6 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 6,
+        "bbox": [
+          39.64421844482422,
+          406.723388671875,
+          788.0191650390625,
+          411.847412109375
+        ],
+        "score": 20.2718
+      },
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-511",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "1\t\nThis charge also applies to non-HSBC customers.\n2\t\nThe APR is calculated based on a set of assumptions as set out in the relevant guidelines as referred to in the Code of Banking Practice and the actual APR applied to your card account may be different. US dollar Visa Gold Card requires payment of the statement balance in full and the APR (calculated by assuming only 1% of the current balance plus the total fees and \ncharges currently billed to the card statement are settled each month) is for reference only.\n3\t\nIf you fail to make the minimum payment in full before the due date, we may charge, without prior notice, a late charge in addition to finance charge.\n4\t\nIf your statement balance (excluding all fees and charges currently billed to your card account) exceeds the existing credit limit on your card, we will treat this as your informal request for raising your credit limit. We may agree to your request and charge, without prior notice, a handling fee for considering and agreeing to your request.\n5\t\nIf you present a cheque drawn on, or make an autoPay payment from, banks other than HSBC for the purpose of credit card repayment, and the cheque or payment is subsequently returned or rejected, we will treat this as your informal request for special handling services and may charge, without prior notice, a handling fee for such service.\n6\t\nEffective 1 January 2023, this standard charge applies to Personal Banking HK Dollar Current, SuperEase, HSBC Jade, HSBC Premier, HSBC One, Personal Integrated Account, University Student Account, Cash Card, Renminbi Savings, HK Dollar Statement Savings, CombiNations Statement Savings, Foreign Currency Current or any Credit Card account if account \nholders receive any paper statement in a full calendar year. The following group of ",
+        "location": "PDF 第 16 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "extractor_disagreement",
+          "split_source_unit"
+        ],
+        "page": 16,
+        "bbox": [
+          38.94131851196289,
+          524.9226684570312,
+          795.7435302734375,
+          580.6821899414062
+        ],
+        "score": 18.4792
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023? closing balance personal account 5 July 2023",
+        "ms": 625
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，11961 字符",
+        "ms": 641
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1078
+      },
+      {
+        "stage": "交付",
+        "detail": "not_found",
+        "ms": 1078
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "insufficient_evidence"
+      }
+    ],
+    "question": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023?",
+    "resolved_question": "According to this guide, what was the exact closing balance of my personal account on 5 July 2023?",
+    "documents": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 1.08
+}

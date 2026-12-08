@@ -1,0 +1,195 @@
+{
+  "id": "G-004",
+  "document": "H",
+  "question": "Are the charges in this guide guaranteed to remain unchanged?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "No. The charges in this guide were correct at the time of release but remain subject to change, and the Bank reserves the right to introduce charges not included in this guide.",
+    "evidence": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-13",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "The charges in this guide were correct at the time of release but remain subject to change. \nFor your own interest, please seek confirmation of the prevailing charge related to the service \nyou need. These charges are applicable only to accounts maintained in the Hong Kong SAR \nwith The Hongkong and Shanghai Banking Corporation Limited, which reserves the right to \nintroduce charges not included in this guide. For charges which are not mentioned in this guide, \nplease refer to the relevant promotional materials or ‘Commercial Tariffs for Hong Kong \nCommercial Customers’.",
+        "location": "PDF 第 2 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "extractor_disagreement"
+        ],
+        "page": 2,
+        "bbox": [
+          460.6546936035156,
+          282.46099853515625,
+          804.7169189453125,
+          364.6289978027344
+        ],
+        "score": 35.6765
+      }
+    ],
+    "claims": [
+      {
+        "text": "No. The charges in this guide were correct at the time of release but remain subject to change, and the Bank reserves the right to introduce charges not included in this guide.",
+        "citations": [
+          {
+            "id": "3eff28e1edac4167b9b708b835298798-13",
+            "quote": "The charges in this guide were correct at the time of release but remain subject to change. \nFor your own interest, please seek confirmation of the prevailing charge related to the service \nyou need. These charges are applicable only to accounts maintained in the Hong Kong SAR \nwith The Hongkong and Shanghai Banking Corporation Limited, which reserves the right to \nintroduce charges not included in this guide."
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "Are the charges in this guide guaranteed to remain unchanged? guide charges guaranteed unchanged",
+        "ms": 500
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 33 个片段，21443 字符",
+        "ms": 500
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1625
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1625
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1625
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 4125
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5188
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5188
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p2:1",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 2,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "8f590e35da9d83f0b72f80139155d3ff06ac140647d4d45b8fea95dc08251129",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p2:2",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 2,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "750e28137ca347271bfea81718954898430c948f8babaea0fff8220c7b9ea062",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p2:3",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 2,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "bc9813a2b78c0376f1e827924d7945f8b2602efc8ff8e5f154eb585ff83d9aac",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "The charges in this guide were correct at the time of release but remain subject to change. For your own interest, please seek confirmation of the prevailing charge related to the service you need. These charges are applicable only to accounts maintained in the Hong Kong SAR with The Hongkong and Shanghai Banking Corporation Limited, which reserves the right to introduce charges not included in this guide. For charges which are not mentioned in this guide, please refer to the relevant promotional materials or 'Commercial Tariffs for Hong Kong Commercial Customers'.",
+          "row_label": "",
+          "column_label": "",
+          "conditions": "Charges were correct at the time of release but remain subject to change; applicable only to accounts maintained in the Hong Kong SAR with The Hongkong and Shanghai Banking Corporation Limited, which reserves the right to introduce charges not included in this guide.",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "Are the charges in this guide guaranteed to remain unchanged?",
+    "resolved_question": "Are the charges in this guide guaranteed to remain unchanged?",
+    "documents": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      2
+    ]
+  },
+  "seconds": 5.19
+}

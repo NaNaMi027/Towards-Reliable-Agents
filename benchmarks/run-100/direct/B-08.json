@@ -1,0 +1,27 @@
+{
+  "id": "B-08",
+  "document": "B",
+  "question": "How much is a copy of two years of account transaction history?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"A copy of two years of account transaction history costs HK$750 per account.\", \"pages\": [3]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11111,
+    "completion_tokens": 32,
+    "total_tokens": 11143,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 231
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "A copy of two years of account transaction history costs HK$750 per account.",
+    "pages": [
+      3
+    ]
+  },
+  "seconds": 0.45
+}

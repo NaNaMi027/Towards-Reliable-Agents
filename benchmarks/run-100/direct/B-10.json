@@ -1,0 +1,27 @@
+{
+  "id": "B-10",
+  "document": "B",
+  "question": "What fee applies to a top-up transfer from a deposit account to cover insufficient funds in an RMB current account?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"A top-up arrangement for an RMB current account with insufficient funds (transferring funds from a deposit account) is charged at 1% of the total amount of transfer, with a minimum of CNY200.\", \"pages\": [6]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11120,
+    "completion_tokens": 57,
+    "total_tokens": 11177,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 240
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "A top-up arrangement for an RMB current account with insufficient funds (transferring funds from a deposit account) is charged at 1% of the total amount of transfer, with a minimum of CNY200.",
+    "pages": [
+      6
+    ]
+  },
+  "seconds": 0.66
+}

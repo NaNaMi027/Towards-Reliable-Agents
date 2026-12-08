@@ -36,6 +36,28 @@ def decode(data):
     raise ValueError('无法识别文本编码，请转换为 UTF-8。')
 
 
+def horizontal_table_rows(table):
+    """Repeat a short cell value only where the PDF rectangle spans another column."""
+    rows = table.extract()
+    geometry = [r.cells for r in table.rows]
+    # PyMuPDF assigns columns by the left edges on the common table grid.
+    edges = sorted({box[0] for row in geometry for box in row if box is not None})
+    if len(edges) != table.col_count:
+        return rows
+    for row, boxes in zip(rows, geometry):
+        for col, box in enumerate(boxes):
+            value = row[col]
+            if box is None or not value or len(value) > 140 or abs(box[0] - edges[col]) > 0.25:
+                continue
+            for other in range(col + 1, len(row)):
+                right = edges[other + 1] if other + 1 < len(edges) else table.bbox[2]
+                if boxes[other] is not None or right > box[2] + 0.25:
+                    break
+                if row[other] is None:
+                    row[other] = value
+    return rows
+
+
 # 输入原件路径、名称和 ID，返回带来源及风险的片段列表与文档元数据。
 def parse(path: Path, name: str, doc_id: str):
     blocks, warnings = [], []
@@ -93,10 +115,10 @@ def parse(path: Path, name: str, doc_id: str):
                 # PDF 表格先标为待核验：提取器文字一致不能证明行列对应。
                 # 在线问答可以额外核对原页，导入阶段不会永久清除这些风险。
                 for ti, table in enumerate(tables):
-                    rows = table.extract()
+                    rows = horizontal_table_rows(table)
                     # 表格提取结果先保留风险；合并与空值不可自动解释成某个客户的值。
                     table_risks = risks + ['pdf_table_alignment_unverified']
-                    if any(cell is None for row in rows for cell in row):
+                    if any(cell is None for row in table.rows for cell in row.cells):
                         table_risks.append('merged_or_empty_cells')
                     body = '\n'.join(' | '.join(str(c or '[空白/合并]') for c in row) for row in rows)
                     add(body, f'PDF 第 {number} 页 / 表 {ti+1}', 'table', table_risks,

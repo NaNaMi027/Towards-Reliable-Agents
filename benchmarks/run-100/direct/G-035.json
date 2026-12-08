@@ -1,0 +1,27 @@
+{
+  "id": "G-035",
+  "document": "H",
+  "question": "How are overseas bank surcharges handled when an HSBC Jade customer withdraws cash abroad using a Mastercard Debit Card?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For HSBC Jade customers using the Mastercard Debit Card, surcharges imposed by overseas banks will be refunded if levied. This is stated in the notes to the Mastercard Debit Card/Mastercard Supplementary Debit Card section (note 1), which distinguishes HSBC Jade from HSBC Premier/HSBC One/Personal Integrated Account clients, for whom such overseas bank surcharges may be levied.\",\"pages\":[18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35789,
+    "completion_tokens": 96,
+    "total_tokens": 35885,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 205
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For HSBC Jade customers using the Mastercard Debit Card, surcharges imposed by overseas banks will be refunded if levied. This is stated in the notes to the Mastercard Debit Card/Mastercard Supplementary Debit Card section (note 1), which distinguishes HSBC Jade from HSBC Premier/HSBC One/Personal Integrated Account clients, for whom such overseas bank surcharges may be levied.",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 1.06
+}

@@ -1,0 +1,130 @@
+{
+  "id": "T-082",
+  "document": "H",
+  "question": "A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "review",
+    "message": "The candidate failed source or citation checks (invalid_citation). Please check the original source; diagnostic details are available in the exported record.",
+    "evidence": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-154",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "1 \t This standard concessionary charge applies to the first time and normal data access request. In other cases, the Bank reserves the right to charge the actual commercial cost incurred without applying a cap to the charge. In any case, the Bank will inform \nthe data requestor individually the actual handling charge and will only process the request upon receiving the requestor’s acceptance.\n2    If you ask us to set up a standing instruction to pay from your account, which if executed by us, would cause your account to go overdrawn or over an existing overdraft limit, we will treat this as your ad-hoc request for an unauthorised overdraft. We \nmay agree to your request and provide you with an overdraft. The amount of the unauthorised overdraft will be subject to our prevailing interest rate calculated on a daily basis. We will also charge a handling charge for the unauthorised overdraft on each \noccasion. Alternatively, we may refuse your request and your instruction.   \n3\t\nWaived for senior citizens aged 65 and above / Senior Citizen Card holders",
+        "location": "PDF 第 7 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 7,
+        "bbox": [
+          39.026493072509766,
+          323.2983093261719,
+          804.2512817382812,
+          366.6272888183594
+        ],
+        "score": 32.6427
+      },
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-140",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | Personal Customer | Personal Integrated\nAccount | HSBC One | HSBC Premier | HSBC Jade\nSpecial clearing arrangement (mark good) | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• To issue a special clearing memo to general customers for delivery to the cheque’s/\ndraft’s issuing bank | HK$60 plus other bank charges | HK$60 plus other bank charges | HK$60 plus other bank charges | HK$60 plus other bank charges | HK$60 plus other bank charges\n• Direct delivery of a cheque, draft, etc to the\ndrawee bank for clearing | Minimum HK$200 plus other bank charges | Minimum HK$200 plus other bank charges | Minimum HK$200 plus other bank charges | Minimum HK$200 plus other bank charges | Minimum HK$200 plus other bank charges\nRequest for Banker’s report | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nAccount address confirmation | Waived | Waived | Waived | Waived | Waived\nBank reference letter | Waived | Waived | Waived | Waived | Waived\nBanker’s guarantee\nTo issue a standard utility guarantee on behalf of a customer | 2% p.a. (minimum HK$1,000) | 2% p.a. (minimum HK$1,000) | 2% p.a. (minimum HK$1,000) | 2% p.a. (minimum HK$1,000) | Waived\nCertificate of balance | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• To certify the balance of each account | Waived | Waived | Waived | Waived | Waived\n• To certify the deposit interest earned on each account | Waived | Waived | Waived | Waived | Waived\nPersonal data access request (including application for copy of voice call record and\n'Chat with us' / 'HSBC HK RM CHAT' Transcript) | Circumstantial\n(HK$500 per request)1 | Circumstantial\n(HK$500 per request)1 | Circumstantial\n(HK$500 per request)1 | Circumstantial\n(HK$500 per request)1 | Waived\nRequest for document copies | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nAccount history report (for Passbook Savings and Time Deposit only up to seven calendar years) | Waived | Waived | Waived | Waived | Waived\nCopies of statement/interim statement/historical consolidated statement/voucher/paid\ncheque/duplicate advice slip/transaction summary | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nEach copy (not page) | Waived | Waived | Waived | Waived | Waived\nOther services | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nLocal and overseas courier service | HK$100 | HK$100 | HK$100 | HK$100 | HK$100\nStanding instructions2 | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nTo set up, amend or suppress payment(s) upon each instruction | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Via HSBC Internet Banking /HSBC Mobile Banking | Waived | Waived | Waived | Waived | Waived\n• Via HSBC Branches3 | HK$70 | HK$70 | HK$70 | Waived | Waived\nSpecial payment requests | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• To any account with HSBC not using Bank’s standard form (where accepted by the Bank) | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction\n• To a third party account with HSBC using Bank’s standard form not submitted at\nbranch | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction",
+        "location": "PDF 第 7 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 7,
+        "bbox": [
+          39.70000076293945,
+          42.58001708984375,
+          801.0530870225695,
+          322.3888244628906
+        ]
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply? HSBC One standing instruction branch charge 66-year-old no overdraft",
+        "ms": 844
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，19134 字符",
+        "ms": 859
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 3469
+      },
+      {
+        "stage": "引句复查",
+        "detail": "表格引句未逐字匹配，按原结论重新定位证据一次",
+        "ms": 3469
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "invalid_citation",
+        "ms": 4891
+      },
+      {
+        "stage": "交付",
+        "detail": "review",
+        "ms": 4891
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "citation_gate",
+        "reason": "invalid_citation",
+        "source_risks": [
+          {
+            "id": "3eff28e1edac4167b9b708b835298798-154",
+            "risks": [
+              "complex_layout"
+            ]
+          },
+          {
+            "id": "3eff28e1edac4167b9b708b835298798-140",
+            "risks": [
+              "merged_or_empty_cells",
+              "pdf_table_alignment_unverified"
+            ]
+          }
+        ]
+      }
+    ],
+    "question": "A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply?",
+    "resolved_question": "A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply?",
+    "documents": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 4.89
+}

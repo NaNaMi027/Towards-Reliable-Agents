@@ -1,0 +1,27 @@
+{
+  "id": "T-100",
+  "document": "H",
+  "question": "Using a Mastercard Debit Card in Hong Kong at a non-HSBC Mastercard/Cirrus ATM, what local cash withdrawal fee applies to Premier and to Jade?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For local ATM cash withdrawal from a non-HSBC Group ATM network in Hong Kong (Mastercard/Cirrus network) using a Mastercard Debit Card, the fee is HK$25 per transaction for both HSBC Premier and HSBC Jade customers.\",\"pages\":[18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35798,
+    "completion_tokens": 64,
+    "total_tokens": 35862,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 214
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For local ATM cash withdrawal from a non-HSBC Group ATM network in Hong Kong (Mastercard/Cirrus network) using a Mastercard Debit Card, the fee is HK$25 per transaction for both HSBC Premier and HSBC Jade customers.",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 0.86
+}

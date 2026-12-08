@@ -1,0 +1,319 @@
+{
+  "id": "B-32",
+  "document": "B",
+  "question": "If the English and Chinese versions of this BEA fee schedule disagree, which version prevails?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "If there is any discrepancy between the English and Chinese versions of the fee schedule, the English version shall apply and prevail.",
+    "evidence": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-504",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "Should there be any discrepancy between the English and the Chinese",
+        "location": "PDF 第 18 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 18,
+        "bbox": [
+          85.48799896240234,
+          488.5279846191406,
+          508.3798828125,
+          504.5719909667969
+        ],
+        "score": 26.3675
+      },
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-505",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "versions of this fee schedule, the English version shall apply and prevail.",
+        "location": "PDF 第 18 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 18,
+        "bbox": [
+          85.48799896240234,
+          507.2480163574219,
+          499.17999267578125,
+          523.2920532226562
+        ],
+        "score": 62.9787
+      }
+    ],
+    "claims": [
+      {
+        "text": "If there is any discrepancy between the English and Chinese versions of the fee schedule, the English version shall apply and prevail.",
+        "citations": [
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-504",
+            "quote": "Should there be any discrepancy between the English and the Chinese"
+          },
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-505",
+            "quote": "versions of this fee schedule, the English version shall apply and prevail."
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "If the English and Chinese versions of this BEA fee schedule disagree, which version prevails? BEA fee schedule English Chinese version prevails",
+        "ms": 594
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，8114 字符",
+        "ms": 609
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1500
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1500
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1500
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 3406
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 4000
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 4000
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p18:1",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 18,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "89ee9adc052f235e075228adac84d43cea50c7b7210b10ef67d00e125a3186f0",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p18:2",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 18,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "ddc980b0422040496a840edf4646f1b54b88b3824d70d15bea17bf90b7f3d4d7",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p18:3",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 18,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "54573dc36029d4af6442f9a7f939fc2cabcf817aaae2e3f83bd0fcb39ddacf56",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p18:4",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 18,
+          "region": "引用区域 ae4a24e1d7c149a9a4a83cb8b45bc36f-504 左部",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "d0c4655eea75777004fa54a7a26b72873880c0d2a3e38fcde205dc6f9109e75a",
+          "width": 1045,
+          "height": 113,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            79.48799896240234,
+            482.5279846191406,
+            340.4231292724609,
+            510.5719909667969
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p18:5",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 18,
+          "region": "引用区域 ae4a24e1d7c149a9a4a83cb8b45bc36f-504 右部",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "f3f32da9468cd6f40bddb277815891aeb85bcc7209c4f7367d32c16e045a99e9",
+          "width": 1045,
+          "height": 113,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            253.44475250244142,
+            482.5279846191406,
+            514.3798828125,
+            510.5719909667969
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p18:6",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 18,
+          "region": "引用区域 ae4a24e1d7c149a9a4a83cb8b45bc36f-505 左部",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "5db00ea1eb9e2c04983a3de245188e8a2f70da971c2b009ce6b9d2feb3b4ac66",
+          "width": 1023,
+          "height": 114,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            79.48799896240234,
+            501.2480163574219,
+            334.90319519042964,
+            529.2920532226562
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p18:7",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 18,
+          "region": "引用区域 ae4a24e1d7c149a9a4a83cb8b45bc36f-505 右部",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "d2b6647d96508d4af3f91df8659e0a628b0ac6c72dfb0a5dec6bf7ba7d9fea8e",
+          "width": 1022,
+          "height": 114,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            249.76479644775392,
+            501.2480163574219,
+            505.17999267578125,
+            529.2920532226562
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Should there be any discrepancy between the English and the Chinese",
+          "row_label": "",
+          "column_label": "",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "versions of this fee schedule, the English version shall apply and prevail.",
+          "row_label": "",
+          "column_label": "",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "If the English and Chinese versions of this BEA fee schedule disagree, which version prevails?",
+    "resolved_question": "If the English and Chinese versions of this BEA fee schedule disagree, which version prevails?",
+    "documents": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 4.0
+}

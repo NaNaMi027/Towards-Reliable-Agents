@@ -1,0 +1,306 @@
+{
+  "id": "T-098",
+  "document": "H",
+  "question": "Compare the annual fee for an additional US dollar Visa Gold card under separate billing and combined billing.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For an additional US dollar Visa Gold card under separate billing, the annual fee is US$80.\n\nFor an additional US dollar Visa Gold card under combined billing, the annual fee is US$40.",
+    "evidence": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-415",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "G1. Personal credit cards | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge | Charge | Charge | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | HSBC Premier\nMastercard®\nCredit Card | HSBC Advance\nVisa Platinum\nCard | HSBC Red\nCredit Card | HSBC Visa\nSignature\nCard | HSBC\nEveryMile\nCredit Card | Platinum Card\n(incl. green\ncredit card) | Visa Gold,\nGold Mastercard | Visa,\nMastercard | iCAN\nCard | US dollar\nVisa Gold | HSBC Pulse UnionPay\nDual Currency\nDiamond Card | UnionPay\nDual Currency\nCard\nAnnual fee | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nPrimary card | waived\npermanently | waived\npermanently | waived\npermanently | HK$2,000 | HK$2,000 | HK$1,800 | HK$600 | HK$300 | HK$300 | US$80 | HK$1,800 | HK$300\nAdditional card (separate billing) | N/A | N/A | N/A | N/A | N/A | N/A | HK$600 | HK$300 | N/A | US$80 | N/A | N/A\nAdditional card (combined billing) | waived\npermanently | waived\npermanently | waived\npermanently | HK$1,000 | N/A | HK$900 | HK$300 | HK$150 | N/A | US$40 | HK$900 | HK$150\nCard replacement fee | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nCard replacement before renewal | waived | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | US$13 | HK$100 | HK$100\nVirtual card account | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | HK$100 | N/A | N/A | N/A\nCash advance fee7 | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nFrom ATM (per transaction) | Handling fee of 1% on the cash advance amount (minimum HK$100)1 | Handling fee of 1% on the cash advance amount (minimum HK$100)1 | Handling fee of 1% on the cash advance amount (minimum HK$100)1 | Handling fee of 1% on the cash advance amount (minimum HK$100)1 | Handling fee of 1% on the cash advance amount (minimum HK$100)1 | Handling fee of 1% on the cash advance amount (minimum HK$100)1 | Handling fee of 1% on the cash advance amount (minimum HK$100)1 | Handling fee of 1% on the cash advance amount (minimum HK$100)1 | Handling fee of 1% on the cash advance amount (minimum HK$100)1 | Handling fee of 1% on the cash\nadvance amount (minimum\nUS$7)1 | Handling fee of 1% on the cash advance amount\n(minimum HK$100 for HKD sub-account/\nminimum RMB100 for RMB sub-account)1 | Handling fee of 1% on the cash advance amount\n(minimum HK$100 for HKD sub-account/\nminimum RMB100 for RMB sub-account)1\nOver-the-counter advances (per transaction) | Handling fee of 1% on the cash advance amount (minimum HK$120)1 | Handling fee of 1% on the cash advance amount (minimum HK$120)1 | Handling fee of 1% on the cash advance amount (minimum HK$120)1 | Handling fee of 1% on the cash advance amount (minimum HK$120)1 | Handling fee of 1% on the cash advance amount (minimum HK$120)1 | Handling fee of 1% on the cash advance amount (minimum HK$120)1 | Handling fee of 1% on the cash advance amount (minimum HK$120)1 | Handling fee of 1% on the cash advance amount (minimum HK$120)1 | Handling fee of 1% on the cash advance amount (minimum HK$120)1 | Handling fee of 1% on the cash\nadvance amount (minimum\nUS$10)1 | N/A | N/A\nMinimum payment due | Total fees and charges currently billed to the card statement plus 1% of the statement balance (excluding any fees and charges currently billed) as at\nthe statement date (minimum HK$300), plus overdue or overlimit due whichever is higher | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | Equivalent to the full amount\nof the statement balance | Total fees and charges currently billed to each sub-account\nstatement plus 1% of the statement balance (excluding any\nfees and charges currently billed) of each sub-account as at\nthe statement date (minimum HK$300 for HKD sub-account/\nRMB300 for RMB sub-account), plus the overdue or overlimit\ndue of each sub-account whichever is higher | [空白/合并]\nDuplicate statement\nEach statement | HK$30^ | HK$30^ | HK$30^ | HK$30^ | HK$30^ | HK$30^ | HK$30^ | HK$30^ | HK$30^ | US$4^ | HK$30^ | HK$30^\nFinance charge | If you pay the statement balance in full on or before the payment due date, you will enjoy free interest on the statement balance. If you fail to do so, we may charge, without prior notice, a finance charge which is the interest on\n(a) the unpaid statement balance from the statement date immediately preceding the said statement due date until payment in full and (b) the amount of each new transaction posted since such statement date until payment in full.\nThe finance charge will accrue daily and be calculated at the interest rate of 2.65% per month (equivalent to the APRs listed below) | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nAnnualised Percentage Rate (APR)2 | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nOn purchase | 35.42% | 35.42% | 35.42% | 35.42% | 35.42% | 35.42% | 35.42% | 35.42% | 35.42% | 35.42% | 35.42% | 35.42%\nOn cash advance (inclusive of the handling\nand cash advance fees) | 35.94% | 35.94% | 35.94% | 35.94% | 35.94% | 35.94% | 35.94% | 35.94% | 35.94% | 35.94% | 35.94% | 35.94%\nOn Cash Credit Plan | 34.17% | 34.17% | 34.17% | 34.17% | 34.17% | 34.17% | 34.17% | 34.17% | 34.17% | 34.17% | 34.17% | 34.17%\nLate charge3 | The amount of minimum payment due or HK$300, whichever is the lower | The amount of minimum payment due or HK$300, whichever is the lower | The amount of minimum payment due or HK$300, whichever is the lower | The amount of minimum payment due or HK$300, whichever is the lower | The amount of minimum payment due or HK$300, whichever is the lower | The amount of minimum payment due or HK$300, whichever is the lower | The amount of minimum payment due or HK$300, whichever is the lower | The amount of minimum payment due or HK$300, whichever is the lower | The amount of minimum payment due or HK$300, whichever is the lower | N/A | For HKD sub-account\nThe amount of minimum payment due or HK$300,\nwhichever is the lower\nFor RMB sub-account\nThe amount of minimum payment due or\nRMB300, whichever is the lower | [空白/合并]\nEarly Repayment Fee of Cash Instalment Plan | 2% of outstanding principal | 2% of outstanding principal | 2% of outstanding principal | 2% of outstanding principal | 2% of outstanding principal | 2% of outstanding principal | 2% of outstanding principal | 2% of outstanding principal | 2% of outstanding principal | N/A | For HKD sub-account\n2% of outstanding principal\nFor RMB sub-account\nN/A | For HKD sub-account\n2% of outstanding principal\nFor RMB sub-account\nN/A\nEarly Repayment Fee of Spending\nInstalment Plan | Total amount of outstanding monthly handling fee for the remaining Instalment\nPeriod plus any interest (if applicable) and an administration fee of HKD300. | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | N/A | For HKD sub-account\nTotal amount of outstanding monthly handling\nfee for the remaining Instalment Period plus any\ninterest (if applicable) and an\nadministration fee of HKD300.\nFor RMB sub-account\nN/A | [空白/合并]\nOverlimit handling fee4\n(applicable if the current balance excluding all the\nfees and charges currently billed to the card\nstatement exceeds the credit limit for the time\nbeing assigned to the card account) | HK$90 | HK$180 | HK$180 | HK$180 | HK$180 | HK$180 | HK$180 | HK$180 | HK$180 | US$24 | HK$180 for HKD sub-account/\nRMB180 for RMB sub-account | HK$180 for HKD sub-account/\nRMB180 for RMB sub-account\nOver-the-counter payment handling fee\nPer transaction | HK$20 | HK$20 | HK$20 | HK$20 | HK$20 | HK$20 | HK$20 | HK$20 | HK$20 | HK$20 | HK$20 | HK$20\nForeign cheque clearing fee | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | US$13 | HK$100 for HKD sub-account/\nRMB100 for RMB sub-account | HK$100 for HKD sub-account/\nRMB100 for RMB sub-account\nReturned cheque/Rejected autoPay5\n(if drawn on banks other than HSBC) | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | HK$100 | US$13 | HK$100 for HKD sub-account/\nRMB100 for RMB sub-account | HK$100 for HKD sub-account/\nRMB100 for RMB sub-account\nSales slip retrieval\nEach photocopy | HK$30 | HK$30 | HK$30 | HK$30 | HK$30 | HK$30 | HK$30 | HK$30 | HK$30 | US$4 | HK$30 for HKD sub-account/\nRMB30 for RMB sub-account | HK$30 for HKD sub-account/\nRMB30 for RMB sub-account\nCard reference letter | HK$150 | HK$150 | HK$150 | HK$150 | HK$150 | HK$150 | HK$150 | HK$150 | HK$150 | US$20 | HK$150 | HK$150\nPaper statement6\nTo receive paper statements | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a.\nFees Relating to Foreign Currency\nTransaction | 1.95% of every card transaction * which is effected in currencies other than Hong Kong dollars (for HK dollar personal credit cards) / US dollars (for USD Visa Gold Card)\n*The fee relating to foreign currency transactions applicable for HK dollar personal credit cards and USD Visa Gold Card is inclusive of the transaction fee of 1% charged by\nVisa/Mastercard to the Bank.If you want to use Hong Kong Dollars to settle foreign currency transaction(s) overseas, please ask the merchant to provide the exchange rate and\nhandling fee for reference before the transaction(s) as this arrangement may involve a cost higher than that required to settle the transaction(s) in the foreign currency. | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | 1% of every card transac-\ntion which is effected\nin currencies other than\nRenminbi, HK dollar and\nMacau Pataca | 1% of every card trans-\naction which is effected\nin currencies other than\nRenminbi and HK dollar",
+        "location": "PDF 第 16 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "extractor_disagreement",
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 16,
+        "bbox": [
+          39.685001373291016,
+          24.2919921875,
+          796.4750183105468,
+          516.91357421875
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For an additional US dollar Visa Gold card under separate billing, the annual fee is US$80.",
+        "citations": [
+          {
+            "id": "3eff28e1edac4167b9b708b835298798-415",
+            "quote": "Additional card (separate billing) | N/A | N/A | N/A | N/A | N/A | N/A | HK$600 | HK$300 | N/A | US$80 | N/A | N/A"
+          }
+        ]
+      },
+      {
+        "text": "For an additional US dollar Visa Gold card under combined billing, the annual fee is US$40.",
+        "citations": [
+          {
+            "id": "3eff28e1edac4167b9b708b835298798-415",
+            "quote": "Additional card (combined billing) | waived\npermanently | waived\npermanently | waived\npermanently | HK$1,000 | N/A | HK$900 | HK$300 | HK$150 | N/A | US$40 | HK$900 | HK$150"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "Compare the annual fee for an additional US dollar Visa Gold card under separate billing and combined billing. additional US dollar Visa Gold card annual fee separate billing combined billing",
+        "ms": 625
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，22712 字符",
+        "ms": 640
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1906
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1906
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1906
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 4656
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5672
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5672
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p16:1",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 16,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "6e1ca7e55dc5fdc095d80571948482657dcd0fa6b5cbf9a488dc27e4a9fe7a4f",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p16:2",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 16,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "ecc389ed9dd24091ee03e8b3cd0bd1535a5fbb0ed9b598b3251d9f4b79b78f77",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p16:3",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 16,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "e7688f64a421b7cf5ac5f44f2abab0b6d9efacba069bb995f559f063e2edf57a",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p16:4",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 16,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "76ac4ad082c31e7731cd3182745a95b14461993bc8c7bb72fda876015f9e505a",
+          "width": 1799,
+          "height": 1171,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.685001373291016,
+            24.2919921875,
+            493.75902252197267,
+            319.86494140625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p16:5",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 16,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "926ca9d360a2ea6ab7fb5a2f233221607c0c65eb5cc5989f1bb42d68818a4d95",
+          "width": 1799,
+          "height": 1171,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.685001373291016,
+            221.34062500000002,
+            493.75902252197267,
+            516.91357421875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p16:6",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 16,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "26c52504df71a9d6a0d71a3ce9c69c59b7a4cc152f1da2a5012aef45a1fb5c13",
+          "width": 1799,
+          "height": 1171,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            342.4010154724121,
+            24.2919921875,
+            796.4750366210938,
+            319.86494140625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p16:7",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 16,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "4a41f2d7d06ff3076a4c4578955246109e760d52be3bdd5e87ed4b7bedbce54c",
+          "width": 1799,
+          "height": 1171,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            342.4010154724121,
+            221.34062500000002,
+            796.4750366210938,
+            516.91357421875
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Additional card (separate billing): US$80",
+          "row_label": "Additional card (separate billing)",
+          "column_label": "US dollar Visa Gold",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "Additional card (combined billing): US$40",
+          "row_label": "Additional card (combined billing)",
+          "column_label": "US dollar Visa Gold",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "Compare the annual fee for an additional US dollar Visa Gold card under separate billing and combined billing.",
+    "resolved_question": "Compare the annual fee for an additional US dollar Visa Gold card under separate billing and combined billing.",
+    "documents": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 5.67
+}

@@ -1,0 +1,27 @@
+{
+  "id": "G-016",
+  "document": "H",
+  "question": "Does a 65-year-old customer with an applicable account have to pay the standard annual paper statement fee?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"No. The document states that customers aged 65 and above are exempted from the annual paper statement fee (HK$60 per customer p.a.) for the applicable accounts.\",\"pages\":[6]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35784,
+    "completion_tokens": 47,
+    "total_tokens": 35831,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 200
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "No. The document states that customers aged 65 and above are exempted from the annual paper statement fee (HK$60 per customer p.a.) for the applicable accounts.",
+    "pages": [
+      6
+    ]
+  },
+  "seconds": 1.08
+}

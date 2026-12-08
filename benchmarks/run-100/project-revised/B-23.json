@@ -1,0 +1,287 @@
+{
+  "id": "B-23",
+  "document": "B",
+  "question": "For a foreign-currency demand draft drawn on BEA, compare remitting in the original currency by telegraphic transfer with exchanging for original-currency notes. Give rates and minima.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For a foreign-currency demand draft drawn on BEA, remitting in the original currency via telegraphic transfer is charged 0.25% of the remittance amount (minimum HK$250).\n\nFor a foreign-currency demand draft drawn on BEA, exchanging for original-currency notes is charged 0.25% of the remittance amount (minimum HK$60).",
+    "evidence": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-362",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nDemand draft/foreign currency cheque service\n1. Demand draft drawn on BEA in foreign currency\n- Remit in original currency via telegraphic\ntransfer\n- In exchange of original currency notes\n2. Cheque sent for collection\n3. Purchase/deposit of foreign cheque\n4. Purchase/deposit of foreign cheque returned\n5. Issuance of demand draft3\n6. Stop payment of demand draft | [空白/合并] | [空白/合并] | 0.25% of the remittance amount (minimum\nHK$250)\n0.25% of the remittance amount (minimum\nHK$60)\nHK$200 plus postage and correspondent\nbank charges (if any) (or its equivalent in\nother currencies)\n0.3% of the cheque amount (minimum\nHK$100) per cheque plus postage and\ncorrespondent bank charge (if any) (or its\nequivalent in other currencies)\nHK$150 per cheque plus correspondent\nbank charge (if any) (or its equivalent in\nother currencies)\nHK$200\nHK$300 plus cable charge and\ncorrespondent bank charges (if any) | [空白/合并] | [空白/合并]\nMoney exchange\nCommission in lieu of exchange\n- Telegraphic transfer exchanged for:\n• Draft/cheque\n• Notes\n- Draft/cheque drawn in the country of the\ncheque currency exchanged for:\n• Telegraphic transfer\n• Notes\n- Draft/cheque drawn outside the country of\nthe cheque currency exchanged for:\n• Telegraphic transfer\n• Notes\n- Large USD notes exchanged for:\n• Telegraphic transfer\n• Draft/cheque\n• Small notes\n- Small USD notes exchanged for:\n• Telegraphic transfer\n• Draft/cheque\n• Large notes\n- Notes (other than USD) exchanged for:\n• Telegraphic transfer\n• Draft/cheque | [空白/合并] | [空白/合并] | USD transaction Other currencies\nNil Nil\n0.25% 0.25%\n0.25% 0.5%\n0.25% 0.25%\n0.5% 0.5%\n0.5% 0.5%\n0.25%\n0.25%\nNil\n0.25%\n0.25%\n0.25%\n0.25%\n0.25% | [空白/合并] | [空白/合并]",
+        "location": "PDF 第 14 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 14,
+        "bbox": [
+          90.05705693082989,
+          40.980000813802086,
+          507.8103557082842,
+          712.75
+        ]
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-369",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "0.25% of the remittance amount (minimum \nHK$250)",
+        "location": "PDF 第 14 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 14,
+        "bbox": [
+          322.4599914550781,
+          99.33201599121094,
+          504.399169921875,
+          120.83600616455078
+        ]
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-370",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "-  In exchange of original currency notes \n0.25% of the remittance amount (minimum \nHK$60)",
+        "location": "PDF 第 14 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 14,
+        "bbox": [
+          111.6500015258789,
+          128.40196228027344,
+          504.399169921875,
+          149.90602111816406
+        ],
+        "score": 42.799
+      }
+    ],
+    "claims": [
+      {
+        "text": "For a foreign-currency demand draft drawn on BEA, remitting in the original currency via telegraphic transfer is charged 0.25% of the remittance amount (minimum HK$250).",
+        "citations": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-362",
+            "quote": "1. Demand draft drawn on BEA in foreign currency\n- Remit in original currency via telegraphic\ntransfer\n- In exchange of original currency notes"
+          },
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-369",
+            "quote": "0.25% of the remittance amount (minimum\nHK$250)"
+          }
+        ]
+      },
+      {
+        "text": "For a foreign-currency demand draft drawn on BEA, exchanging for original-currency notes is charged 0.25% of the remittance amount (minimum HK$60).",
+        "citations": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-370",
+            "quote": "-  In exchange of original currency notes \n0.25% of the remittance amount (minimum \nHK$60)"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "For a foreign-currency demand draft drawn on BEA, compare remitting in the original currency by telegraphic transfer with exchanging for original-currency notes. Give rates and minima. BEA foreign-currency demand draft telegraphic transfer original currency notes rates minima",
+        "ms": 672
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，10904 字符",
+        "ms": 672
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2625
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2625
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2625
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 6281
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 7156
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 7156
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p14:1",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 14,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "47ba75f8cbf73dd8c8f9676d1dee12e64d95696479b9f0bba5177155da258d15",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p14:2",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 14,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "250fefd9a340ec2f6034eba4dd135bd58c0b6fcb25c0b3efb08101581f1de8c9",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p14:3",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 14,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "647dd42960fcafdc50b276a41a04422898a299b995cda057c5a83cf6e8b3b40f",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "a4bde25ebdca4413901e9beab44cf31f:p14:4",
+          "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+          "page": 14,
+          "region": "引用区域 a4bde25ebdca4413901e9beab44cf31f-370",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "702b89958921f4e485eb9092d1ed7228a65ffba2739d8ed7aa38579b565c677a",
+          "width": 1620,
+          "height": 135,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            105.6500015258789,
+            122.40196228027344,
+            510.399169921875,
+            155.90602111816406
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Demand draft/foreign currency cheque service\n1. Demand draft drawn on BEA in foreign currency\n- Remit in original currency via telegraphic transfer: 0.25% of the remittance amount (minimum HK$250)\n- In exchange of original currency notes: 0.25% of the remittance amount (minimum HK$60)",
+          "row_label": "1. Demand draft drawn on BEA in foreign currency",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "- Remit in original currency via telegraphic transfer | 0.25% of the remittance amount (minimum HK$250)",
+          "row_label": "- Remit in original currency via telegraphic transfer",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v3",
+          "transcription": "- In exchange of original currency notes | 0.25% of the remittance amount (minimum HK$60)",
+          "row_label": "- In exchange of original currency notes",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "For a foreign-currency demand draft drawn on BEA, compare remitting in the original currency by telegraphic transfer with exchanging for original-currency notes. Give rates and minima.",
+    "resolved_question": "For a foreign-currency demand draft drawn on BEA, compare remitting in the original currency by telegraphic transfer with exchanging for original-currency notes. Give rates and minima.",
+    "documents": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      14
+    ]
+  },
+  "seconds": 7.16
+}

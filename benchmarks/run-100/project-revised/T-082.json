@@ -1,0 +1,271 @@
+{
+  "id": "T-082",
+  "document": "H",
+  "question": "A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "review",
+    "message": "Original-page visual verification failed. Please check the source and the exported verification details.",
+    "evidence": [
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92-140",
+        "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "text": "A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | Personal Customer | Personal Integrated\nAccount | HSBC One | HSBC Premier | HSBC Jade\nSpecial clearing arrangement (mark good) | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• To issue a special clearing memo to general customers for delivery to the cheque’s/\ndraft’s issuing bank | HK$60 plus other bank charges | HK$60 plus other bank charges | HK$60 plus other bank charges | HK$60 plus other bank charges | HK$60 plus other bank charges\n• Direct delivery of a cheque, draft, etc to the\ndrawee bank for clearing | Minimum HK$200 plus other bank charges | Minimum HK$200 plus other bank charges | Minimum HK$200 plus other bank charges | Minimum HK$200 plus other bank charges | Minimum HK$200 plus other bank charges\nRequest for Banker’s report | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nAccount address confirmation | Waived | Waived | Waived | Waived | Waived\nBank reference letter | Waived | Waived | Waived | Waived | Waived\nBanker’s guarantee\nTo issue a standard utility guarantee on behalf of a customer | 2% p.a. (minimum HK$1,000) | 2% p.a. (minimum HK$1,000) | 2% p.a. (minimum HK$1,000) | 2% p.a. (minimum HK$1,000) | Waived\nCertificate of balance | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• To certify the balance of each account | Waived | Waived | Waived | Waived | Waived\n• To certify the deposit interest earned on each account | Waived | Waived | Waived | Waived | Waived\nPersonal data access request (including application for copy of voice call record and\n'Chat with us' / 'HSBC HK RM CHAT' Transcript) | Circumstantial\n(HK$500 per request)1 | Circumstantial\n(HK$500 per request)1 | Circumstantial\n(HK$500 per request)1 | Circumstantial\n(HK$500 per request)1 | Waived\nRequest for document copies | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nAccount history report (for Passbook Savings and Time Deposit only up to seven calendar years) | Waived | Waived | Waived | Waived | Waived\nCopies of statement/interim statement/historical consolidated statement/voucher/paid\ncheque/duplicate advice slip/transaction summary | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nEach copy (not page) | Waived | Waived | Waived | Waived | Waived\nOther services | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nLocal and overseas courier service | HK$100 | HK$100 | HK$100 | HK$100 | HK$100\nStanding instructions2 | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nTo set up, amend or suppress payment(s) upon each instruction | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Via HSBC Internet Banking /HSBC Mobile Banking | Waived | Waived | Waived | Waived | Waived\n• Via HSBC Branches3 | HK$70 | HK$70 | HK$70 | Waived | Waived\nSpecial payment requests | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• To any account with HSBC not using Bank’s standard form (where accepted by the Bank) | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction\n• To a third party account with HSBC using Bank’s standard form not submitted at\nbranch | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction | HK$150 per transaction",
+        "location": "PDF 第 7 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 7,
+        "bbox": [
+          39.70000076293945,
+          42.58001708984375,
+          801.0530870225695,
+          322.3888244628906
+        ]
+      },
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92-154",
+        "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "text": "1 \t This standard concessionary charge applies to the first time and normal data access request. In other cases, the Bank reserves the right to charge the actual commercial cost incurred without applying a cap to the charge. In any case, the Bank will inform \nthe data requestor individually the actual handling charge and will only process the request upon receiving the requestor’s acceptance.\n2    If you ask us to set up a standing instruction to pay from your account, which if executed by us, would cause your account to go overdrawn or over an existing overdraft limit, we will treat this as your ad-hoc request for an unauthorised overdraft. We \nmay agree to your request and provide you with an overdraft. The amount of the unauthorised overdraft will be subject to our prevailing interest rate calculated on a daily basis. We will also charge a handling charge for the unauthorised overdraft on each \noccasion. Alternatively, we may refuse your request and your instruction.   \n3\t\nWaived for senior citizens aged 65 and above / Senior Citizen Card holders",
+        "location": "PDF 第 7 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 7,
+        "bbox": [
+          39.026493072509766,
+          323.2983093261719,
+          804.2512817382812,
+          366.6272888183594
+        ],
+        "score": 32.6427
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply? HSBC One standing instruction branch charge 66-year-old no overdraft",
+        "ms": 750
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，19134 字符",
+        "ms": 765
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2562
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2562
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2562
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "failed：独立观察未覆盖结论所需的数字，拒绝放行。",
+        "ms": 5312
+      },
+      {
+        "stage": "视觉数字差异",
+        "detail": "引用 v2；未覆盖结论数字：65；展开失败诊断查看引句与独立读图，均不能作为已核验答案。",
+        "ms": 5312
+      },
+      {
+        "stage": "交付",
+        "detail": "review",
+        "ms": 5312
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "failed",
+      "reason": "独立观察未覆盖结论所需的数字，拒绝放行。",
+      "images": [
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p7:1",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 7,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "e13c5e0b427c32dff15e2d5deb3f0232f463ceac0dd5e560e183072adfed4caf",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p7:2",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 7,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "e60e8e8d984b76e61d4a4740cd5dd82a70ded4092c068d6f893007533c3a733c",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p7:3",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 7,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "91644793e87543ffecb7ea7d213cb3c67c8e257b76143608f682d386a694a36a",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p7:4",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 7,
+          "region": "引用区域 33751d3f731c41c4b9a4e1093b56cb92-154 左部",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "ea06bbeb1991a5351caa4b90f1de1caacdc756276183fdb8f6ad92b58ccd1505",
+          "width": 1799,
+          "height": 214,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            33.026493072509766,
+            317.2983093261719,
+            499.36136627197266,
+            372.6272888183594
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p7:5",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 7,
+          "region": "引用区域 33751d3f731c41c4b9a4e1093b56cb92-154 右部",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "1dddac15fc9570c51cb2f4586b4f3785728aae238dd3e7b96f3a059c955c37e0",
+          "width": 1799,
+          "height": 214,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            343.91640853881836,
+            317.2983093261719,
+            810.2512817382812,
+            372.6272888183594
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [],
+      "diagnostics": {
+        "citation_id": "v2",
+        "claim_index": 1,
+        "basis": "claim",
+        "supported": false,
+        "missing": [
+          "65"
+        ],
+        "expected": [
+          "65"
+        ],
+        "observed": [
+          "2"
+        ],
+        "counted": false,
+        "heading_identifiers": [
+          "A1"
+        ],
+        "unverified": true,
+        "claim_text": "The branch standing instruction charge is not waived for senior citizens aged 65 and above; the age-based waiver note applies to a different item, not to this branch standing instruction charge.",
+        "source_quote": "3\t\nWaived for senior citizens aged 65 and above / Senior Citizen Card holders",
+        "independent_reading": {
+          "citation_id": "v2",
+          "transcription": "2 If you ask us to set up a standing instruction to pay from your account, which if executed by us, would cause your account to go overdrawn or over an existing overdraft limit, we will treat this as your ad-hoc request for an unauthorised overdraft. We may agree to your request and provide you with an overdraft. The amount of the unauthorised overdraft will be subject to our prevailing interest rate calculated on a daily basis. We will also charge a handling charge for the unauthorised overdraft on each occasion. Alternatively, we may refuse your request and your instruction.",
+          "row_label": "",
+          "column_label": "",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        "citation_ids": [
+          "v2"
+        ]
+      }
+    },
+    "diagnostics": [],
+    "question": "A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply?",
+    "resolved_question": "A 66-year-old HSBC One customer asks a branch to set up a standing instruction without an overdraft. Does the standard branch charge apply?",
+    "documents": [
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 5.31
+}

@@ -1,0 +1,27 @@
+{
+  "id": "CT-012",
+  "document": "H",
+  "question": "In the Virtual card account row, what is listed for the HSBC Red Credit Card, and does it mean the service is free?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"In the 'Virtual card account' row of the personal credit cards table, the entry for HSBC Red Credit Card is 'N/A'. This does not mean the service is free; it indicates the item is not applicable to that card.\",\"pages\":[16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35790,
+    "completion_tokens": 60,
+    "total_tokens": 35850,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 206
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "In the 'Virtual card account' row of the personal credit cards table, the entry for HSBC Red Credit Card is 'N/A'. This does not mean the service is free; it indicates the item is not applicable to that card.",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 0.8
+}

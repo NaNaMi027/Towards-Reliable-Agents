@@ -1,0 +1,126 @@
+{
+  "id": "B-U3",
+  "document": "B",
+  "question": "What exchange rate did BEA actually use on my debit-card purchase at 10:15 yesterday?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "not_found",
+    "message": "The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.",
+    "evidence": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-194",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "BEA Mastercard Debit Card",
+        "location": "PDF 第 8 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "visual_content_present"
+        ],
+        "page": 8,
+        "bbox": [
+          94.12799835205078,
+          90.01761627197266,
+          331.74224853515625,
+          101.2568130493164
+        ],
+        "score": 27.3604
+      },
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-254",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "15 \nFor ATM transactions made abroad, settled in HKD and routed through the PLUS network, if the transaction is in \nthe local currency, the withdrawal amount is converted to HKD at the daily exchange rate set by VISA plus 1% \nconversion charge. If necessary, the exchange rate can be sought on the VISA website.",
+        "location": "PDF 第 10 页",
+        "kind": "text",
+        "risks": [
+          "visual_content_present"
+        ],
+        "page": 10,
+        "bbox": [
+          89.80799865722656,
+          40.48638916015625,
+          507.2554016113281,
+          68.88317108154297
+        ],
+        "score": 19.9806
+      },
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-212",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "ATM card \n \n1. Annual fee 9 \nHK$50 per card 10",
+        "location": "PDF 第 8 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "visual_content_present"
+        ],
+        "page": 8,
+        "bbox": [
+          94.12799835205078,
+          475.57757568359375,
+          411.6922607421875,
+          501.216796875
+        ],
+        "score": 17.6777
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What exchange rate did BEA actually use on my debit-card purchase at 10:15 yesterday? BEA debit-card purchase exchange rate 10:15 yesterday",
+        "ms": 829
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，11003 字符",
+        "ms": 844
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2422
+      },
+      {
+        "stage": "交付",
+        "detail": "not_found",
+        "ms": 2422
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v10-table-notes",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "insufficient_evidence"
+      }
+    ],
+    "question": "What exchange rate did BEA actually use on my debit-card purchase at 10:15 yesterday?",
+    "resolved_question": "What exchange rate did BEA actually use on my debit-card purchase at 10:15 yesterday?",
+    "documents": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 2.42
+}

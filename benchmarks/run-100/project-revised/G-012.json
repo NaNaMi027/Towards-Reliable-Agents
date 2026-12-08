@@ -1,0 +1,286 @@
+{
+  "id": "G-012",
+  "document": "H",
+  "question": "What is the charging rule when a Personal Customer pays in exactly 500 pre-sorted coins in one day?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For a Personal Customer paying in 500 coins or more that are pre-sorted, the charge is 2% of the full amount paid-in, with a minimum of HK$50.",
+    "evidence": [
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92-105",
+        "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "text": "A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts\nItem | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | Personal Customer | Personal Integrated\nAccount | HSBC One | HSBC Premier | HSBC Jade\nCashier’s order | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Issue/repurchase a cashier’s order1\n(This charge will be wavied if the repurchase of cashier’s order follows the cheque\nclearing process) | HK$75 | HK$75 | HK$60 | HK$40 | Waived\n• Loss of a cashier’s order | HK$60 plus HK$331 collected on behalf of Hong Kong\nInterbank Clearing Limited on circulars issued | HK$60 plus HK$331 collected on behalf of Hong Kong\nInterbank Clearing Limited on circulars issued | HK$60 plus HK$331 collected on behalf of Hong Kong\nInterbank Clearing Limited on circulars issued | HK$60 plus HK$331 collected on behalf of Hong Kong\nInterbank Clearing Limited on circulars issued | HK$60 plus HK$331 collected on behalf of Hong Kong\nInterbank Clearing Limited on circulars issued\n• Additional fee for handling instructions not using Bank’s standard form (where\naccepted by the Bank) | HK$150 | HK$150 | HK$150 | HK$150 | HK$150\nCoins changing/withdrawal/exchange to notes\nEach bag of coins | HK$2 | HK$2 | HK$2 | HK$1 | Waived\nCoins paid-in\n(must be pre-sorted, per customer per day) | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Below 500 coins | Waived | Waived | Waived | Waived | Waived\n• 500 coins or more | 2% of the full amount paid-in\n(minimum HK$50) | 2% of the full amount paid-in\n(minimum HK$50) | 2% of the full amount paid-in\n(minimum HK$50) | 1% of the full amount\npaid-in\n(minimum HK$25) | Waived\nBulk cash deposit - Hong Kong dollar notes (per customer per day) | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Up to 200 pieces of notes | Waived | Waived | Waived | Waived | Waived\n• Over 200 pieces of notes | 0.25% of the full amount deposited\n(minimum HK$50) | 0.25% of the full amount deposited\n(minimum HK$50) | 0.25% of the full amount deposited\n(minimum HK$50) | 0.25% of the full amount deposited\n(minimum HK$50) | 0.25% of the full amount deposited\n(minimum HK$50)\nBulk cheque deposit (per customer per day) | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Up to 30 cheques | Waived | Waived | Waived | Waived | Waived\n• Over 30 cheques | HK$1 per additional cheque2 | HK$1 per additional cheque2 | HK$1 per additional cheque2 | HK$1 per additional cheque2 | HK$1 per additional cheque2\nRenminbi notes deposits/withdrawals | Waived | Waived | Waived | Waived | Waived\nForeign currency notes deposits/withdrawals | Waived | Waived | Waived | Waived | Waived\nGift cheque (per cheque)\nVia HSBC branches1 | HK$10 | HK$10 | HK$8 Waived | HK$8 Waived | HK$8 Waived\nPaper statement3\nTo receive paper statements | HK$60 per customer p.a | HK$60 per customer p.a | HK$60 per customer p.a. | HK$60 per customer p.a. | HK$60 per customer p.a.\nSafe deposit boxes\nAnnual rental and other charges | 1. Please refer to appropriate branch\n2. Customer has to set up autopay from his/her HSBC\naccount for the annual safe deposit box rental fee. | [空白/合并] | 1. Please refer to appropriate branch\n2. Customer has to set up autopay from his/her HSBC Jade, HSBC Premier or HSBC One\naccount for the annual safe deposit box rental fee. | [空白/合并] | [空白/合并]",
+        "location": "PDF 第 6 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 6,
+        "bbox": [
+          40.04899978637695,
+          60.91998291015625,
+          801.4032287597656,
+          391.07269287109375
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For a Personal Customer paying in 500 coins or more that are pre-sorted, the charge is 2% of the full amount paid-in, with a minimum of HK$50.",
+        "citations": [
+          {
+            "id": "33751d3f731c41c4b9a4e1093b56cb92-105",
+            "quote": "Coins paid-in\n(must be pre-sorted, per customer per day) | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Below 500 coins | Waived | Waived | Waived | Waived | Waived\n• 500 coins or more | 2% of the full amount paid-in\n(minimum HK$50) | 2% of the full amount paid-in\n(minimum HK$50) | 2% of the full amount paid-in\n(minimum HK$50) | 1% of the full amount\npaid-in\n(minimum HK$25) | Waived"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What is the charging rule when a Personal Customer pays in exactly 500 pre-sorted coins in one day? Personal Customer 500 pre-sorted coins charging rule",
+        "ms": 656
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，16746 字符",
+        "ms": 671
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2000
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2000
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2000
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 4593
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5078
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5078
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p6:1",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 6,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "9122d1e7d08a0edfe32d44df49f20e90d73982cadcf3140d89bfe9ef67f87ed3",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p6:2",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 6,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "2bb451523cf450ffdecd5ed43dfcc5da84191d7969ad670e5d6d4d363ebbec17",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p6:3",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 6,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "0d38da6c2b5db841017c245a300c71859dc691a832bd9142ab017b036b08493c",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p6:4",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 6,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "8c9f9c6d7584479bcb1b129cc77f683326a07c22c3b8cee9ac2da20ee98a01df",
+          "width": 1799,
+          "height": 781,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            40.04899978637695,
+            60.91998291015625,
+            496.8615188598633,
+            259.0116088867187
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p6:5",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 6,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "5f012e62cb3dfbc22337d8a8be138d5d6817ed9e2cefed27a7c75c402493b1cc",
+          "width": 1799,
+          "height": 781,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            40.04899978637695,
+            192.98106689453127,
+            496.8615188598633,
+            391.07269287109375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p6:6",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 6,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "d36874e92ca40263521d1d59ec5004156aaa567ef8ccad997f8702f5d3f9cf3a",
+          "width": 1799,
+          "height": 781,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.5906791687012,
+            60.91998291015625,
+            801.4031982421875,
+            259.0116088867187
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "33751d3f731c41c4b9a4e1093b56cb92:p6:7",
+          "doc_id": "33751d3f731c41c4b9a4e1093b56cb92",
+          "page": 6,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "22830f50ff1af2135d66e687c9911390113e51e2a281ae0c9ffbbbf86d0c2474",
+          "width": 1799,
+          "height": 781,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.5906791687012,
+            192.98106689453127,
+            801.4031982421875,
+            391.07269287109375
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Coins paid-in (must be pre-sorted, per customer per day) • 500 coins or more: 2% of the full amount paid-in (minimum HK$50)",
+          "row_label": "500 coins or more",
+          "column_label": "Personal Customer",
+          "conditions": "must be pre-sorted, per customer per day; minimum HK$50",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What is the charging rule when a Personal Customer pays in exactly 500 pre-sorted coins in one day?",
+    "resolved_question": "What is the charging rule when a Personal Customer pays in exactly 500 pre-sorted coins in one day?",
+    "documents": [
+      {
+        "id": "33751d3f731c41c4b9a4e1093b56cb92",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      6
+    ]
+  },
+  "seconds": 5.08
+}

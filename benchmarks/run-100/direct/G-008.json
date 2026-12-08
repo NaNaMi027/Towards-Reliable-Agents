@@ -1,0 +1,27 @@
+{
+  "id": "G-008",
+  "document": "H",
+  "question": "What is the standard branch fee for issuing a cashier's order for an HSBC One customer who does not qualify for a footnote exemption?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC One customer, the standard branch fee for issuing/repurchasing a cashier's order is HK$60 (this charge is waived if the repurchase follows the cheque clearing process).\",\"pages\":[6]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35791,
+    "completion_tokens": 53,
+    "total_tokens": 35844,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 35791
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For an HSBC One customer, the standard branch fee for issuing/repurchasing a cashier's order is HK$60 (this charge is waived if the repurchase follows the cheque clearing process).",
+    "pages": [
+      6
+    ]
+  },
+  "seconds": 0.75
+}

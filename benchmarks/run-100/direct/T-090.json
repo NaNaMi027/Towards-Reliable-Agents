@@ -1,0 +1,28 @@
+{
+  "id": "T-090",
+  "document": "H",
+  "question": "For a standard outward RTGS payment that can be effected as RTGS, which charge applies for HSBC Jade at a branch and which via HSBC Mobile Banking?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For HSBC Jade, a standard outward RTGS payment to another local bank is HK$100 when made via HSBC branches, and waived when made via HSBC Mobile Banking (or HSBC Internet Banking).\",\"pages\":[12,19]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35796,
+    "completion_tokens": 56,
+    "total_tokens": 35852,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 212
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For HSBC Jade, a standard outward RTGS payment to another local bank is HK$100 when made via HSBC branches, and waived when made via HSBC Mobile Banking (or HSBC Internet Banking).",
+    "pages": [
+      12,
+      19
+    ]
+  },
+  "seconds": 0.66
+}

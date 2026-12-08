@@ -1,0 +1,27 @@
+{
+  "id": "B-16",
+  "document": "B",
+  "question": "For a BEA Mastercard Debit Card online purchase made in a non-supported foreign currency, what percentage of the transaction amount is charged?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"For a BEA Mastercard Debit Card online purchase in a non-supported foreign currency, the charge is 1.95% of the transaction amount.\", \"pages\": [8]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11126,
+    "completion_tokens": 47,
+    "total_tokens": 11173,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 246
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For a BEA Mastercard Debit Card online purchase in a non-supported foreign currency, the charge is 1.95% of the transaction amount.",
+    "pages": [
+      8
+    ]
+  },
+  "seconds": 0.52
+}

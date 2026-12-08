@@ -1,0 +1,193 @@
+{
+  "id": "B-06",
+  "document": "B",
+  "question": "What is the charge for an ad hoc paper statement for a deposit account?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "The ad hoc paper statement request for a deposit account is charged HK$70 per statement (or its equivalent in other currencies).",
+    "evidence": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-109",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "HK$70 per statement (or its equivalent in \nother currencies)",
+        "location": "PDF 第 3 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 3,
+        "bbox": [
+          322.4599914550781,
+          459.2575988769531,
+          506.4305725097656,
+          482.01678466796875
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "The ad hoc paper statement request for a deposit account is charged HK$70 per statement (or its equivalent in other currencies).",
+        "citations": [
+          {
+            "id": "8b80671750174d64ae5342bce8f08f0d-109",
+            "quote": "HK$70 per statement (or its equivalent in \nother currencies)"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What is the charge for an ad hoc paper statement for a deposit account? ad hoc paper statement deposit account charge",
+        "ms": 921
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，16079 字符",
+        "ms": 921
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2140
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2140
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2140
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 4656
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5328
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5328
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v10-table-notes",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:1",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "80f42308fc2a523d15f5dc5d8756ec13674398e46b8bb53bcb8546b8b18a1a4c",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:2",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "c3b2f51ba352e40d84515444e833d18d63ab4e21a8614031d2ccf9f2ccc8c6ab",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:3",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "18d93ea56e3d2991efe12344b3bc6022fddf50a68f9007ca7d225d50415cb80a",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Paper statement request for deposit accounts (ad hoc) | HK$70 per statement (or its equivalent in other currencies)",
+          "row_label": "Paper statement request for deposit accounts (ad hoc)",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What is the charge for an ad hoc paper statement for a deposit account?",
+    "resolved_question": "What is the charge for an ad hoc paper statement for a deposit account?",
+    "documents": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      3
+    ]
+  },
+  "seconds": 5.33
+}

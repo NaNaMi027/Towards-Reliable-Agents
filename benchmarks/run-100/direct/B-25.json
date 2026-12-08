@@ -1,0 +1,27 @@
+{
+  "id": "B-25",
+  "document": "B",
+  "question": "What does BEA charge for stopping payment of a demand draft, including potential additional charges?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"BEA charges HK$300 for stop payment of a demand draft, plus cable charge and correspondent bank charges (if any).\", \"pages\": [14]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11116,
+    "completion_tokens": 42,
+    "total_tokens": 11158,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 236
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "BEA charges HK$300 for stop payment of a demand draft, plus cable charge and correspondent bank charges (if any).",
+    "pages": [
+      14
+    ]
+  },
+  "seconds": 0.66
+}

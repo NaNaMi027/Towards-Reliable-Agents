@@ -1,0 +1,232 @@
+{
+  "id": "B-09",
+  "document": "B",
+  "question": "For an HKD current-account cheque returned by BEA, compare insufficient funds and a technical error.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For an HKD current-account cheque returned by BEA due to insufficient funds, the charge is HK$160 per item.\n\nFor an HKD current-account cheque returned by BEA due to a technical error, the charge is HK$100 per item.",
+    "evidence": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-160",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "• HKD current account \nHK$160",
+        "location": "PDF 第 6 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 6,
+        "bbox": [
+          120.7699966430664,
+          143.03958129882812,
+          361.50225830078125,
+          155.34725952148438
+        ],
+        "score": 22.1648
+      },
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-165",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "• HKD current account  \nHK$100",
+        "location": "PDF 第 6 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 6,
+        "bbox": [
+          120.7699966430664,
+          232.81961059570312,
+          361.50225830078125,
+          245.12728881835938
+        ],
+        "score": 22.1648
+      }
+    ],
+    "claims": [
+      {
+        "text": "For an HKD current-account cheque returned by BEA due to insufficient funds, the charge is HK$160 per item.",
+        "citations": [
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-160",
+            "quote": "• HKD current account \nHK$160"
+          }
+        ]
+      },
+      {
+        "text": "For an HKD current-account cheque returned by BEA due to a technical error, the charge is HK$100 per item.",
+        "citations": [
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-165",
+            "quote": "• HKD current account  \nHK$100"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "For an HKD current-account cheque returned by BEA, compare insufficient funds and a technical error. BEA HKD current-account cheque returned insufficient funds technical error",
+        "ms": 562
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 27 个片段，5827 字符",
+        "ms": 578
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1547
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1547
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1547
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 3594
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 4203
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 4203
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p6:1",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 6,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "20afea16d457cb7b3f14cfaf7c211e92405a9104c4d535f5f33114e09178c38b",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p6:2",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 6,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "673b01e7b6c8a13039501b23987db4b850f5894c38f6855a14564ad8981c4c49",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p6:3",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 6,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "bb6c1dd8ce5a15c1bc94c8c630436b893245a49bbed56c099eed3475e8b74b0a",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "HKD current account HK$160",
+          "row_label": "Due to insufficient funds - HKD current account",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "HKD current account HK$100",
+          "row_label": "Due to technical error - HKD current account",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "For an HKD current-account cheque returned by BEA, compare insufficient funds and a technical error.",
+    "resolved_question": "For an HKD current-account cheque returned by BEA, compare insufficient funds and a technical error.",
+    "documents": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      6
+    ]
+  },
+  "seconds": 4.2
+}

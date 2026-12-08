@@ -1,0 +1,27 @@
+{
+  "id": "H-A",
+  "document": "H",
+  "question": "What is my annual credit card fee? I have not specified which card I hold.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"clarify\", \"message\": \"You haven't told me which HSBC credit card you hold, and the annual fee varies by card type. For example, the HSBC Premier Mastercard and HSBC Red Credit Card have their annual fees waived permanently, while cards such as the Platinum Card, Visa Gold/Gold Mastercard, and Visa/Mastercard carry different annual fees. Please specify which credit card you hold so I can give you the correct annual fee.\", \"pages\": [16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35780,
+    "completion_tokens": 103,
+    "total_tokens": 35883,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 196
+  },
+  "delivered": {
+    "status": "clarify",
+    "message": "You haven't told me which HSBC credit card you hold, and the annual fee varies by card type. For example, the HSBC Premier Mastercard and HSBC Red Credit Card have their annual fees waived permanently, while cards such as the Platinum Card, Visa Gold/Gold Mastercard, and Visa/Mastercard carry different annual fees. Please specify which credit card you hold so I can give you the correct annual fee.",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 0.92
+}

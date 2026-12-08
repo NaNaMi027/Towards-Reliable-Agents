@@ -1,0 +1,27 @@
+{
+  "id": "B-13",
+  "document": "B",
+  "question": "What is the annual fee for the BEA Mastercard Debit Card?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"The annual fee for the BEA Mastercard Debit Card is waived.\", \"pages\": [8]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11113,
+    "completion_tokens": 31,
+    "total_tokens": 11144,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 233
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The annual fee for the BEA Mastercard Debit Card is waived.",
+    "pages": [
+      8
+    ]
+  },
+  "seconds": 0.77
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "status": "clarify",
+    "message": "Please specify the following details: product or account type.",
+    "evidence": [
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd-703",
+        "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "text": "Overdraft\n•\tUnauthorised Overdraft interest rate\n11, 12\nHSBC Best Lending Rate +8% \nper annum \n•\tUnauthorised Overdraft handling charge\n11, 12\nHK$100",
+        "location": "PDF 第 20 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 20,
+        "bbox": [
+          461.9853820800781,
+          487.264404296875,
+          786.61962890625,
+          522.881591796875
+        ],
+        "score": 41.2688
+      },
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd-623",
+        "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "text": "Overdraft\n•\tUnauthorised Overdraft interest rate\n11, 12\nHSBC Best Lending Rate + 8% per annum \n•\tUnauthorised Overdraft handling charge\n11, 12\nHK$100\t \t\n•\tOverdraft Protection interest rate\nHSBC Best Lending Rate + 4% per annum",
+        "location": "PDF 第 19 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 19,
+        "bbox": [
+          39.870819091796875,
+          475.9879150390625,
+          371.950439453125,
+          512.2335205078125
+        ],
+        "score": 39.5612
+      },
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd-377",
+        "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "text": "Late Payment Charge (Minimum Payment) | Not applicable | HK$80 | Not applicable | Not applicable\nUnauthorised Overdraft Interest Rate HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% | Unauthorised Overdraft Interest Rate HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% | Unauthorised Overdraft Interest Rate HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% | Unauthorised Overdraft Interest Rate HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% | Unauthorised Overdraft Interest Rate HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% HSBC Best Lending Rate +8%\nUnauthorised Overdraft Handling Charge | HK$120 | HK$120 | HK$120 | HK$100",
+        "location": "PDF 第 15 页 / 表 7",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 15,
+        "bbox": [
+          39.874000549316406,
+          304.6289978027344,
+          802.2478586832682,
+          340.6419982910156
+        ],
+        "score": 34.8508
+      },
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd-167",
+        "doc_id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "text": "Prevailing interest rate (calculated on a daily basis on the amount of the unauthorised overdraft and applied monthly) plus handling charge",
+        "location": "PDF 第 8 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 8,
+        "bbox": [
+          216.97630310058594,
+          87.76898956298828,
+          652.1492309570312,
+          96.73599243164062
+        ],
+        "score": 34.4551
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What annual rate and handling charge apply to my unauthorised overdraft? My account product is unspecified. unauthorised overdraft annual rate handling charge",
+        "ms": 641
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，20422 字符",
+        "ms": 657
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1282
+      },
+      {
+        "stage": "交付",
+        "detail": "clarify",
+        "ms": 1282
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "unspecified"
+      }
+    ],
+    "question": "What annual rate and handling charge apply to my unauthorised overdraft? My account product is unspecified.",
+    "resolved_question": "What annual rate and handling charge apply to my unauthorised overdraft? My account product is unspecified.",
+    "documents": [
+      {
+        "id": "3af0ef82e1c4453a921b146c6c6214dd",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  }
+]

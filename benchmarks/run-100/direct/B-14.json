@@ -1,0 +1,27 @@
+{
+  "id": "B-14",
+  "document": "B",
+  "question": "What does BEA charge per Mastercard Debit Card re-issued because it is lost or damaged?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"BEA charges HK$50 per card for re-issuance of a BEA Mastercard Debit Card due to loss or damage of the card.\", \"pages\": [8]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11119,
+    "completion_tokens": 48,
+    "total_tokens": 11167,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 239
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "BEA charges HK$50 per card for re-issuance of a BEA Mastercard Debit Card due to loss or damage of the card.",
+    "pages": [
+      8
+    ]
+  },
+  "seconds": 0.55
+}

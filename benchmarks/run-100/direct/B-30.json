@@ -1,0 +1,27 @@
+{
+  "id": "B-30",
+  "document": "B",
+  "question": "What annual fee does BEA list for account transaction downloads on BEA Corporate Online under merchant collection?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"Under merchant collection service through electronic channels, the annual fee for account transaction download on BEA Corporate Online is HK$1,200 per year.\", \"pages\": [18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11118,
+    "completion_tokens": 45,
+    "total_tokens": 11163,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 238
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "Under merchant collection service through electronic channels, the annual fee for account transaction download on BEA Corporate Online is HK$1,200 per year.",
+    "pages": [
+      18
+    ]
+  },
+  "seconds": 0.58
+}

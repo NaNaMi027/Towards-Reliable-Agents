@@ -1,0 +1,226 @@
+{
+  "id": "B-10",
+  "document": "B",
+  "question": "What fee applies to a top-up transfer from a deposit account to cover insufficient funds in an RMB current account?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "A top-up arrangement for an RMB current account with insufficient funds, funded by transferring from a deposit account, is charged 1% on the total amount of transfer, with a minimum of CNY200.",
+    "evidence": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-170",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "1% on the total amount of transfer \n(minimum CNY200)",
+        "location": "PDF 第 6 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 6,
+        "bbox": [
+          322.4599914550781,
+          314.2575988769531,
+          475.94854736328125,
+          337.01678466796875
+        ]
+      },
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-169",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "- Top-up arrangement for a RMB current  \n \n account with insufficient funds (transferring \n \n funds from a deposit account)",
+        "location": "PDF 第 6 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 6,
+        "bbox": [
+          93.64800262451172,
+          314.2575988769531,
+          313.1468200683594,
+          348.5367736816406
+        ],
+        "score": 79.2287
+      }
+    ],
+    "claims": [
+      {
+        "text": "A top-up arrangement for an RMB current account with insufficient funds, funded by transferring from a deposit account, is charged 1% on the total amount of transfer, with a minimum of CNY200.",
+        "citations": [
+          {
+            "id": "8b80671750174d64ae5342bce8f08f0d-170",
+            "quote": "1% on the total amount of transfer \n(minimum CNY200)"
+          },
+          {
+            "id": "8b80671750174d64ae5342bce8f08f0d-169",
+            "quote": "- Top-up arrangement for a RMB current  \n \n account with insufficient funds (transferring \n \n funds from a deposit account)"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What fee applies to a top-up transfer from a deposit account to cover insufficient funds in an RMB current account? top-up transfer fee insufficient funds RMB current account deposit account",
+        "ms": 1031
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，9002 字符",
+        "ms": 1047
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2453
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2453
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2453
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 5343
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 5875
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 5875
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v10-table-notes",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p6:1",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 6,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "20afea16d457cb7b3f14cfaf7c211e92405a9104c4d535f5f33114e09178c38b",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p6:2",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 6,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "673b01e7b6c8a13039501b23987db4b850f5894c38f6855a14564ad8981c4c49",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p6:3",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 6,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "bb6c1dd8ce5a15c1bc94c8c630436b893245a49bbed56c099eed3475e8b74b0a",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "1% on the total amount of transfer (minimum CNY200)",
+          "row_label": "Top-up arrangement for a RMB current account with insufficient funds (transferring funds from a deposit account)",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "2. Cheque handling fee (RMB current account only) - Top-up arrangement for a RMB current account with insufficient funds (transferring funds from a deposit account)",
+          "row_label": "Top-up arrangement for a RMB current account with insufficient funds (transferring funds from a deposit account)",
+          "column_label": "",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What fee applies to a top-up transfer from a deposit account to cover insufficient funds in an RMB current account?",
+    "resolved_question": "What fee applies to a top-up transfer from a deposit account to cover insufficient funds in an RMB current account?",
+    "documents": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      6
+    ]
+  },
+  "seconds": 5.88
+}

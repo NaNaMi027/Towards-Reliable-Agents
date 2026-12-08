@@ -1,0 +1,27 @@
+{
+  "id": "T-081",
+  "document": "H",
+  "question": "For an HSBC One customer aged 40 without a Senior Citizen Card, what is the listed charge to amend a standing instruction at a branch, versus via HSBC Internet Banking? Assume no overdraft.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC One customer, amending a standing instruction at a branch is HK$70, while via HSBC Internet Banking or HSBC Mobile Banking it is waived.\",\"pages\":[7]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35804,
+    "completion_tokens": 47,
+    "total_tokens": 35851,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 220
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For an HSBC One customer, amending a standing instruction at a branch is HK$70, while via HSBC Internet Banking or HSBC Mobile Banking it is waived.",
+    "pages": [
+      7
+    ]
+  },
+  "seconds": 0.78
+}

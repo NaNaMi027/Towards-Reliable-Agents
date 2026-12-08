@@ -1,0 +1,27 @@
+{
+  "id": "T-098",
+  "document": "H",
+  "question": "Compare the annual fee for an additional US dollar Visa Gold card under separate billing and combined billing.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"not_found\",\"message\":\"The attached document does not clearly state the annual fee for an additional US dollar Visa Gold card under separate billing versus combined billing. The credit card annual fee table on page 16 is garbled and does not reliably distinguish these two cases for the US dollar Visa Gold card, so I cannot provide a supported comparison.\",\"pages\":[16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35782,
+    "completion_tokens": 76,
+    "total_tokens": 35858,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 198
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The attached document does not clearly state the annual fee for an additional US dollar Visa Gold card under separate billing versus combined billing. The credit card annual fee table on page 16 is garbled and does not reliably distinguish these two cases for the US dollar Visa Gold card, so I cannot provide a supported comparison.",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 0.92
+}

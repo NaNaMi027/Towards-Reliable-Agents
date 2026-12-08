@@ -1,0 +1,27 @@
+{
+  "id": "H-84",
+  "document": "H",
+  "question": "For an HKD savings account, is the paper cheque stop-payment entry a zero fee or marked not applicable?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For an HKD savings account, the paper cheque stop-payment entry is marked 'N/A' (not applicable), not zero fee. The HK$150 paper cheque stop/cancel stop payment charge applies to HKD current accounts, not HKD savings accounts.\",\"pages\":[9]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35786,
+    "completion_tokens": 65,
+    "total_tokens": 35851,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 202
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For an HKD savings account, the paper cheque stop-payment entry is marked 'N/A' (not applicable), not zero fee. The HK$150 paper cheque stop/cancel stop payment charge applies to HKD current accounts, not HKD savings accounts.",
+    "pages": [
+      9
+    ]
+  },
+  "seconds": 0.94
+}

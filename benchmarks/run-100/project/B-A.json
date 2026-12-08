@@ -1,0 +1,300 @@
+{
+  "id": "B-A",
+  "document": "B",
+  "question": "What does BEA charge for a facsimile? I have not specified the destination or number of pages.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "For a facsimile within Hong Kong, BEA charges HK$20 per page (minimum HK$100) for the first 5 pages and HK$50 per page for each subsequent page over 5 pages.\n\nFor a facsimile outside Hong Kong, BEA charges HK$80 per page (minimum HK$100).",
+    "evidence": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-122",
+        "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nFacsimile\n1. Within Hong Kong\n• First 5 pages\n• Each subsequent page over 5 pages\n2. Outside Hong Kong | Facsimile\n1. Within Hong Kong\n• First 5 pages\n• Each subsequent page over 5 pages\n2. Outside Hong Kong | Facsimile\n1. Within Hong Kong\n• First 5 pages\n• Each subsequent page over 5 pages\n2. Outside Hong Kong | HK$20 per page (minimum HK$100)\nHK$50 per page\nHK$80 per page (minimum HK$100) | HK$20 per page (minimum HK$100)\nHK$50 per page\nHK$80 per page (minimum HK$100) | HK$20 per page (minimum HK$100)\nHK$50 per page\nHK$80 per page (minimum HK$100)",
+        "location": "PDF 第 4 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 4,
+        "bbox": [
+          90.08000030517579,
+          40.980000813802086,
+          507.7859822591146,
+          155.33001708984375
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For a facsimile within Hong Kong, BEA charges HK$20 per page (minimum HK$100) for the first 5 pages and HK$50 per page for each subsequent page over 5 pages.",
+        "citations": [
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-122",
+            "first_line": 4,
+            "last_line": 7,
+            "quote": "Facsimile\n1. Within Hong Kong\n• First 5 pages\n• Each subsequent page over 5 pages"
+          },
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-122",
+            "first_line": 18,
+            "last_line": 19,
+            "quote": "HK$80 per page (minimum HK$100) | HK$20 per page (minimum HK$100)\nHK$50 per page"
+          }
+        ]
+      },
+      {
+        "text": "For a facsimile outside Hong Kong, BEA charges HK$80 per page (minimum HK$100).",
+        "citations": [
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-122",
+            "first_line": 8,
+            "last_line": 8,
+            "quote": "2. Outside Hong Kong | Facsimile"
+          },
+          {
+            "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f-122",
+            "first_line": 20,
+            "last_line": 20,
+            "quote": "HK$80 per page (minimum HK$100) | HK$20 per page (minimum HK$100)"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What does BEA charge for a facsimile? I have not specified the destination or number of pages. BEA facsimile charge",
+        "ms": 594
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，14570 字符",
+        "ms": 609
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2000
+      },
+      {
+        "stage": "引句复查",
+        "detail": "表格引句未逐字匹配，按原结论重新定位证据一次",
+        "ms": 2000
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 3203
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 3203
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 6156
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 6641
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 6641
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p4:1",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 4,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "3207f791606b39a78760af7823294fa9a2ab4e90a240176440adef2cac646deb",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p4:2",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 4,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "8a38461655a1f8a43c9c35d8d17663218ee24bf724d60baf2c80e5598ed41b07",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p4:3",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 4,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "82fb46087644b2f598a2dba8b6825b81fa8a0a06cf073d99522ee8fc140dbff5",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p4:4",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 4,
+          "region": "引用区域 ae4a24e1d7c149a9a4a83cb8b45bc36f-122 左部",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "c0e0d8e080e8674217841d23f49548179e04d54eb5642cb96bb507118feb68d2",
+          "width": 1032,
+          "height": 507,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            84.08000183105469,
+            34.97999954223633,
+            341.9036071777344,
+            161.33001708984375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f:p4:5",
+          "doc_id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+          "page": 4,
+          "region": "引用区域 ae4a24e1d7c149a9a4a83cb8b45bc36f-122 右部",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "f46899fd23cc2fc7a164c862d824188aa4d82109fda98569ffb2cf753f3fac3c",
+          "width": 1033,
+          "height": 507,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            255.96240539550783,
+            34.97999954223633,
+            513.7860107421875,
+            161.33001708984375
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Facsimile 1. Within Hong Kong • First 5 pages HK$20 per page (minimum HK$100)",
+          "row_label": "1. Within Hong Kong — First 5 pages",
+          "column_label": "Charge per item",
+          "conditions": "minimum HK$100",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "Facsimile 1. Within Hong Kong • Each subsequent page over 5 pages HK$50 per page",
+          "row_label": "1. Within Hong Kong — Each subsequent page over 5 pages",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v3",
+          "transcription": "Facsimile 2. Outside Hong Kong HK$80 per page (minimum HK$100)",
+          "row_label": "2. Outside Hong Kong",
+          "column_label": "Charge per item",
+          "conditions": "minimum HK$100",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v4",
+          "transcription": "Category | Charge per item; Facsimile 1. Within Hong Kong • First 5 pages HK$20 per page (minimum HK$100) • Each subsequent page over 5 pages HK$50 per page; 2. Outside Hong Kong HK$80 per page (minimum HK$100)",
+          "row_label": "Facsimile",
+          "column_label": "Charge per item",
+          "conditions": "Within Hong Kong: minimum HK$100 for first 5 pages; Outside Hong Kong: minimum HK$100",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What does BEA charge for a facsimile? I have not specified the destination or number of pages.",
+    "resolved_question": "What does BEA charge for a facsimile? I have not specified the destination or number of pages.",
+    "documents": [
+      {
+        "id": "ae4a24e1d7c149a9a4a83cb8b45bc36f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      4
+    ]
+  },
+  "seconds": 6.64
+}

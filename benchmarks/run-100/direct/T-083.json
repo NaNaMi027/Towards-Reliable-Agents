@@ -1,0 +1,28 @@
+{
+  "id": "T-083",
+  "document": "H",
+  "question": "Compare the tariff for issuing a standard utility guarantee on behalf of an HSBC One customer and an HSBC Jade customer.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For issuing a standard utility guarantee on behalf of a customer, the tariff is 2% p.a. (minimum HK$1,000) for an HSBC One customer, while for an HSBC Jade customer the charge is waived.\",\"pages\":[7,19]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35787,
+    "completion_tokens": 62,
+    "total_tokens": 35849,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 203
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For issuing a standard utility guarantee on behalf of a customer, the tariff is 2% p.a. (minimum HK$1,000) for an HSBC One customer, while for an HSBC Jade customer the charge is waived.",
+    "pages": [
+      7,
+      19
+    ]
+  },
+  "seconds": 0.81
+}

@@ -1,0 +1,27 @@
+{
+  "id": "G-012",
+  "document": "H",
+  "question": "What is the charging rule when a Personal Customer pays in exactly 500 pre-sorted coins in one day?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For a Personal Customer paying in coins that must be pre-sorted, per customer per day: below 500 coins is waived; 500 coins or more is charged at 2% of the full amount paid-in (minimum HK$50). Therefore, exactly 500 coins falls under '500 coins or more' and is charged 2% of the full amount paid-in, subject to a minimum of HK$50.\",\"pages\":[6]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35785,
+    "completion_tokens": 97,
+    "total_tokens": 35882,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 35785
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For a Personal Customer paying in coins that must be pre-sorted, per customer per day: below 500 coins is waived; 500 coins or more is charged at 2% of the full amount paid-in (minimum HK$50). Therefore, exactly 500 coins falls under '500 coins or more' and is charged 2% of the full amount paid-in, subject to a minimum of HK$50.",
+    "pages": [
+      6
+    ]
+  },
+  "seconds": 0.88
+}

@@ -1,0 +1,27 @@
+{
+  "id": "G-001",
+  "document": "H",
+  "question": "What is the effective date of this tariff guide?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"The effective date of this tariff guide is 1 November 2023.\",\"pages\":[1]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35773,
+    "completion_tokens": 27,
+    "total_tokens": 35800,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 35773
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The effective date of this tariff guide is 1 November 2023.",
+    "pages": [
+      1
+    ]
+  },
+  "seconds": 0.48
+}

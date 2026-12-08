@@ -1,0 +1,100 @@
+{
+  "id": "T-091",
+  "document": "H",
+  "question": "Compare cancelling an outward RTGS payment with requesting cancellation of an outward FPS payment. State HSBC's fee and whether another institution can levy a charge.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "review",
+    "message": "The candidate failed source or citation checks (unacknowledged_waiver). Please check the original source; diagnostic details are available in the exported record.",
+    "evidence": [
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72-282",
+        "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "text": "C4. Interbank fund transfers | C4. Interbank fund transfers | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nItem | Item | Charge | Charge | Charge | Charge | Charge | [空白/合并]\n[空白/合并] | [空白/合并] | Personal Customer | Personal Integrated Account | HSBC One | HSBC Premier | HSBC Premier | HSBC Jade\nPayment through Real Time Gross Settlement (RTGS)g*\nEach real time outward RTGS payment to the credit of an account held with other local banks~ | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Via HSBC Internet Banking | • Via HSBC Internet Banking | Waived§ | Waived§ | Waived§ | Waived§ | Waived§ | Waived§\n• Via HSBC Mobile Banking | • Via HSBC Mobile Banking | Waived§ | Waived§ | Waived§ | Waived§ | Waived§ | Waived§\n• Via HSBC branches | • Via HSBC branches | HK$200§ | HK$200§ | HK$180§ | HK$160§ | HK$100§ | HK$100§\nAdditional fee for handling instructions not using Bank’s standard form or instructions submitted\nby facsimile (where accepted by the Bank) | Additional fee for handling instructions not using Bank’s standard form or instructions submitted\nby facsimile (where accepted by the Bank) | HK$150 | HK$150 | HK$150 | HK$150 | HK$150 | HK$150\nEach real time outward RTGS payment amendment/enquiry/cancellation±/returned | Each real time outward RTGS payment amendment/enquiry/cancellation±/returned | HK$250 plus any additional charges levied\nby the beneficiary bank | HK$250 plus any additional charges levied\nby the beneficiary bank | HK$250 plus any additional charges levied by the beneficiary bank | HK$250 plus any additional charges levied by the beneficiary bank | HK$250 plus any additional charges levied by the beneficiary bank | HK$250 plus any additional charges levied by the beneficiary bank\nEach inward payment credited to an account with HSBC^ | Each inward payment credited to an account with HSBC^ | Waived^ | Waived^ | Waived^ | Waived^ | Waived^ | Waived^\nPayment through Faster Payment System (FPS) | Payment through Faster Payment System (FPS) | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nEach Hong Kong dollar/Renminbi outward payment to the credit of an account held with other\nParticipants@ | Each Hong Kong dollar/Renminbi outward payment to the credit of an account held with other\nParticipants@ | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n• Via HSBC Internet Banking | • Via HSBC Internet Banking | Waived | Waived | Waived | Waived | Waived | Waived\n• Via HSBC Mobile Banking | • Via HSBC Mobile Banking | Waived | Waived | Waived | Waived | Waived | Waived\nEach outward FPS payment cancellation request to other Participants@ | Each outward FPS payment cancellation request to other Participants@ | Our handling charge will be waived plus any additional\ncharges levied by other Participants@ | Our handling charge will be waived plus any additional\ncharges levied by other Participants@ | Our handling charge will be waived plus any additional charges levied by other\nParticipants@ | Our handling charge will be waived plus any additional charges levied by other\nParticipants@ | Our handling charge will be waived plus any additional charges levied by other\nParticipants@ | Our handling charge will be waived plus any additional charges levied by other\nParticipants@\nEach inward payment from other Participants@ and credited to an account with HSBC | Each inward payment from other Participants@ and credited to an account with HSBC | Waived | Waived | Waived | Waived | Waived | Waived\nC5. PayMe from HSBC | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge | Charge | Charge",
+        "location": "PDF 第 12 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 12,
+        "bbox": [
+          39.5856116445441,
+          42.58099365234375,
+          802.1373203822544,
+          289.5140075683594
+        ]
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "Compare cancelling an outward RTGS payment with requesting cancellation of an outward FPS payment. State HSBC's fee and whether another institution can levy a charge. HSBC cancel outward RTGS payment fee FPS cancellation charge other institution",
+        "ms": 1188
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，15948 字符",
+        "ms": 1219
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 3000
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "unacknowledged_waiver",
+        "ms": 3000
+      },
+      {
+        "stage": "交付",
+        "detail": "review",
+        "ms": 3000
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v10-table-notes",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "citation_gate",
+        "reason": "unacknowledged_waiver",
+        "source_risks": [
+          {
+            "id": "6cfc434e5ce04b86aed9014511d01e72-282",
+            "risks": [
+              "merged_or_empty_cells",
+              "pdf_table_alignment_unverified"
+            ]
+          }
+        ]
+      }
+    ],
+    "question": "Compare cancelling an outward RTGS payment with requesting cancellation of an outward FPS payment. State HSBC's fee and whether another institution can levy a charge.",
+    "resolved_question": "Compare cancelling an outward RTGS payment with requesting cancellation of an outward FPS payment. State HSBC's fee and whether another institution can levy a charge.",
+    "documents": [
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 3.0
+}

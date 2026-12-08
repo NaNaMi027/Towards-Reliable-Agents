@@ -1,0 +1,28 @@
+{
+  "id": "CT-029",
+  "document": "H",
+  "question": "For an HSBC One customer using the HSBC Group ATM network outside Hong Kong, compare the listed withdrawal fees under G2 ATM card/Other account cards and G3 Mastercard Debit Card. Exclude conversion charges and overseas bank surcharges from the comparison.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"Under G2 (ATM card/Other account cards), for an HSBC One customer, overseas ATM cash withdrawal from the HSBC Group's ATM network outside of HK is HK$20 per transaction. Under G3 (Mastercard Debit Card/Mastercard Supplementary Debit Card), for HSBC One, overseas ATM cash withdrawal from the HSBC Group's ATM network outside of HK is Waived. So the G3 Mastercard Debit Card is cheaper for this scenario (waived vs HK$20 per transaction), excluding conversion charges and overseas bank surcharges.\",\"pages\":[17,18]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35817,
+    "completion_tokens": 129,
+    "total_tokens": 35946,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 233
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "Under G2 (ATM card/Other account cards), for an HSBC One customer, overseas ATM cash withdrawal from the HSBC Group's ATM network outside of HK is HK$20 per transaction. Under G3 (Mastercard Debit Card/Mastercard Supplementary Debit Card), for HSBC One, overseas ATM cash withdrawal from the HSBC Group's ATM network outside of HK is Waived. So the G3 Mastercard Debit Card is cheaper for this scenario (waived vs HK$20 per transaction), excluding conversion charges and overseas bank surcharges.",
+    "pages": [
+      17,
+      18
+    ]
+  },
+  "seconds": 1.0
+}

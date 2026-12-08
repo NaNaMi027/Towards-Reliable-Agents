@@ -1,0 +1,464 @@
+[
+  {
+    "status": "clarify",
+    "message": "Please specify the following details: currency, reason for the transaction or return.",
+    "evidence": [
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-149",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "5 A paper statement fee applies to the following accounts: HKD current, RMB current, USD current, multi-currency \nstatement savings, SupremeGold Account, Supreme Account, BEA GOAL, i-Account, and CorporatePlus Account.",
+        "location": "PDF 第 5 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 5,
+        "bbox": [
+          85.48799896240234,
+          619.3687744140625,
+          506.1034851074219,
+          637.8331909179688
+        ],
+        "score": 30.6899
+      },
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-168",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "2. Cheque handling fee (RMB current account \n \nonly)",
+        "location": "PDF 第 6 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 6,
+        "bbox": [
+          93.64800262451172,
+          285.4275817871094,
+          307.00225830078125,
+          308.2167663574219
+        ],
+        "score": 27.4827
+      },
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-151",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "7   Other accounts refer to the accounts except BEA GOAL, including HKD current, RMB current, USD current, multi-\ncurrency statement savings, SupremeGold Account, Supreme Account, i-Account, and CorporatePlus Account.",
+        "location": "PDF 第 5 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 5,
+        "bbox": [
+          85.48799896240234,
+          699.0687866210938,
+          503.4973449707031,
+          717.7852172851562
+        ],
+        "score": 22.4351
+      },
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-148",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "4     Other accounts refer to the accounts except BEA GOAL, including HKD current, RMB current, USD current, multi-\ncurrency statement savings, savings, time deposit, SupremeGold Account, Supreme Account, i-Account, and \nCorporatePlus Account.",
+        "location": "PDF 第 5 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 5,
+        "bbox": [
+          85.48799896240234,
+          588.8887939453125,
+          506.10565185546875,
+          616.4732055664062
+        ],
+        "score": 21.6096
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What fee applies to my returned current-account cheque? I have not said which currency or return reason. returned current-account cheque fee",
+        "ms": 859
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 35 个片段，8741 字符",
+        "ms": 875
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1437
+      },
+      {
+        "stage": "交付",
+        "detail": "clarify",
+        "ms": 1437
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "unspecified"
+      }
+    ],
+    "question": "What fee applies to my returned current-account cheque? I have not said which currency or return reason.",
+    "resolved_question": "What fee applies to my returned current-account cheque? I have not said which currency or return reason.",
+    "documents": [
+      {
+        "id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  },
+  {
+    "status": "clarify",
+    "message": "Please specify the following details: reason for the transaction or return.",
+    "evidence": [
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-209",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "7. Transactions in Hong Kong dollars incurred \noutside of Hong Kong 6",
+        "location": "PDF 第 8 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "visual_content_present"
+        ],
+        "page": 8,
+        "bbox": [
+          97.72799682617188,
+          365.1375732421875,
+          310.2740478515625,
+          390.5567932128906
+        ],
+        "score": 29.6192
+      },
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-210",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "1% of transaction fee on the relevant \ntransactions in Hong Kong dollars \nmade outside of Hong Kong or with any \nmerchant not registered in Hong Kong \n(e.g. internet transaction). This fee is \ncharged by Mastercard.",
+        "location": "PDF 第 8 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "visual_content_present"
+        ],
+        "page": 8,
+        "bbox": [
+          328.94000244140625,
+          365.1375732421875,
+          504.33245849609375,
+          446.4767761230469
+        ],
+        "score": 28.7716
+      },
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-168",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "2. Cheque handling fee (RMB current account \n \nonly)",
+        "location": "PDF 第 6 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 6,
+        "bbox": [
+          93.64800262451172,
+          285.4275817871094,
+          307.00225830078125,
+          308.2167663574219
+        ],
+        "score": 27.5681
+      },
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-149",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "5 A paper statement fee applies to the following accounts: HKD current, RMB current, USD current, multi-currency \nstatement savings, SupremeGold Account, Supreme Account, BEA GOAL, i-Account, and CorporatePlus Account.",
+        "location": "PDF 第 5 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 5,
+        "bbox": [
+          85.48799896240234,
+          619.3687744140625,
+          506.1034851074219,
+          637.8331909179688
+        ],
+        "score": 24.9013
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "上下文整合",
+        "detail": "What fee applies to my returned current-account cheque in Hong Kong dollars?",
+        "ms": 1203
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What fee applies to my returned current-account cheque in Hong Kong dollars? returned current-account cheque fee Hong Kong dollars",
+        "ms": 1203
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，12751 字符",
+        "ms": 1219
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2141
+      },
+      {
+        "stage": "交付",
+        "detail": "clarify",
+        "ms": 2141
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "unspecified"
+      }
+    ],
+    "question": "Hong Kong dollars.",
+    "resolved_question": "What fee applies to my returned current-account cheque in Hong Kong dollars?",
+    "documents": [
+      {
+        "id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  },
+  {
+    "status": "answer",
+    "message": "For a HKD current-account cheque returned by BEA due to insufficient funds, the charge is HK$160 per item.",
+    "evidence": [
+      {
+        "id": "91bedb606e364aefab7bc35738eef636-160",
+        "doc_id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "text": "• HKD current account \nHK$160",
+        "location": "PDF 第 6 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 6,
+        "bbox": [
+          120.7699966430664,
+          143.03958129882812,
+          361.50225830078125,
+          155.34725952148438
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For a HKD current-account cheque returned by BEA due to insufficient funds, the charge is HK$160 per item.",
+        "citations": [
+          {
+            "id": "91bedb606e364aefab7bc35738eef636-160",
+            "quote": "• HKD current account \nHK$160"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "上下文整合",
+        "detail": "What fee applies to my returned current-account cheque in Hong Kong dollars that was returned for insufficient funds?",
+        "ms": 640
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What fee applies to my returned current-account cheque in Hong Kong dollars that was returned for insufficient funds? returned cheque fee Hong Kong dollars insufficient funds",
+        "ms": 640
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，13369 字符",
+        "ms": 656
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1734
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1734
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1734
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 3843
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 4468
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 4468
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "91bedb606e364aefab7bc35738eef636:p6:1",
+          "doc_id": "91bedb606e364aefab7bc35738eef636",
+          "page": 6,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "20afea16d457cb7b3f14cfaf7c211e92405a9104c4d535f5f33114e09178c38b",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "91bedb606e364aefab7bc35738eef636:p6:2",
+          "doc_id": "91bedb606e364aefab7bc35738eef636",
+          "page": 6,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "673b01e7b6c8a13039501b23987db4b850f5894c38f6855a14564ad8981c4c49",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "91bedb606e364aefab7bc35738eef636:p6:3",
+          "doc_id": "91bedb606e364aefab7bc35738eef636",
+          "page": 6,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "bb6c1dd8ce5a15c1bc94c8c630436b893245a49bbed56c099eed3475e8b74b0a",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "HKD current account HK$160",
+          "row_label": "Cheque returned by BEA - Due to insufficient funds - HKD current account",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "It was returned for insufficient funds.",
+    "resolved_question": "What fee applies to my returned current-account cheque in Hong Kong dollars that was returned for insufficient funds?",
+    "documents": [
+      {
+        "id": "91bedb606e364aefab7bc35738eef636",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  }
+]

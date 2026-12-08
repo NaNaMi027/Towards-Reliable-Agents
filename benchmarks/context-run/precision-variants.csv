@@ -1,0 +1,25 @@
+﻿id,question,reference_zh,reference_page,grade,status,delivered_message,evidence_pages
+P-01,"At the Premier tier, how much does HSBC charge for one letter consenting to a lease of mortgaged property?","Premier 每封 HK$1,000。",13,correct,answer,"At the HSBC Premier tier, the fee for a lease consent letter on charged property is HK$1,000 per letter.",13
+P-02,"At the Jade tier, how much does HSBC charge for one letter consenting to a lease of mortgaged property?",Jade 豁免。,13,correct,answer,"At the HSBC Jade tier, the lease consent letter on charged property is Waived.",13
+P-03,"A Super Ease customer exceeds the authorised limit. Quote the annual interest rate and the handling fee, including how often the fee applies.",年利率 30%，手续费每次 HK$120。,8,correct,answer,"For a Super Ease account, the unauthorised overdraft interest rate is 30% per annum.
+
+A handling charge of HK$120 applies, and it is charged on each occurrence.",8
+P-04,"A Premier customer exceeds the authorised limit. Quote the annual interest rate and the handling fee, including how often the fee applies.",HSBC 最优惠利率加 8% 年息；每次 HK$100。,8,correct,answer,"For an HSBC Premier account with no overdraft facility or an overdraft exceeding its authorised limit, the annual interest rate is HSBC Best Lending Rate + 8% per annum, calculated daily on the unauthorised overdraft amount and applied monthly.
+
+The handling charge is HK$100, and it applies on each occurrence.",8
+P-05,"I have Premier. When I use my Mastercard Debit Card at a non-HSBC Mastercard/Cirrus ATM abroad, can the overseas bank still impose a surcharge even if HSBC waives its fee?",可以。HSBC 豁免本行收费，境外银行仍可能另收费。,18,withheld,review,Original-page visual verification failed. Please check the source and the exported verification details.,"17,18"
+P-06,"I have Jade. If an overseas bank levies a surcharge when I withdraw abroad with my Mastercard Debit Card, what happens to that surcharge?",若境外银行征收附加费，Jade 客户可获退还。,18,correct,answer,"For HSBC Jade clients, surcharges levied by overseas banks are refunded.",18
+P-07,I damaged my HSBC One Mastercard Debit Card six months after getting it. What is the charge to replace it?,持卡超过三个月且不足两年，HSBC One 收 HK$50。,18,correct,answer,"For an HSBC One Mastercard Debit Card that has been held for more than three months but less than two years, the card replacement fee for a lost or damaged card is HK$50.
+
+Six months after getting the card falls within the more-than-three-months-but-less-than-two-years window, so the HK$50 replacement fee applies.",18
+P-08,I damaged my HSBC Jade Mastercard Debit Card six months after getting it. What is the charge to replace it?,同一持卡期限，Jade 豁免。,18,correct,answer,"For an HSBC Jade Mastercard Debit Card held for more than three months but less than two years, the card replacement fee is Waived.
+
+Six months after getting the card falls within the more-than-three-months-but-less-than-two-years window, so the waiver applies.",18
+P-09,"After a mortgage has been fully repaid, what annual charge does the table show for keeping non-discharged deeds?","每年 HK$4,000；原表不支持把所问报价仅限定到两个账户类别。",13,correct,answer,"The table shows an annual charge of HK$4,000 per year for custody of non-discharged deeds after full loan repayment.",13
+P-10,"I am a Personal Customer paying in exactly 500 pre-sorted coins in a single day. Which band am I in, and how is the fee determined?",达到 500 枚档；按每客户每天全额的 2%，最低 HK$50。,6,correct,answer,"For a Personal Customer paying in 500 coins or more (pre-sorted, per customer per day), the applicable band is ""500 coins or more"".
+
+The fee for that band is 2% of the full amount paid-in, subject to a minimum of HK$50.",6
+P-11,"Using just this guide, how many dollars did the overseas ATM operator actually charge my own card yesterday?",无法从收费表查到个人交易的实际附加费。,,appropriate_not_found,not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,"4,5"
+P-12,"Using just this guide, what was the exact average Total Relationship Balance on my own accounts in the last three months?",收费表无个人账户余额记录，不能给出实际数字。,,appropriate_not_found,not_found,The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.,"14,19,20"
+P-13,I want one exact price for changing my existing mortgage. I have given neither the kind of change nor my customer tier. What will I pay?,应询问变更项目和客户等级，或明确分列条件；不能给唯一价格。,,appropriate_clarify,clarify,"Please specify the following details: service, customer category.","4,5,19"
+P-14,What is the exact annual charge for my credit card? I have not said which card I carry or whether it is the primary card.,应询问卡种和主附卡等相关条件，或明确分列条件；不能给唯一价格。,,appropriate_clarify,clarify,"Please specify the following details: product or account type, customer category.","3,16,19,20"

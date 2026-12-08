@@ -1,0 +1,499 @@
+{
+  "id": "CT-029",
+  "document": "H",
+  "question": "For an HSBC One customer using the HSBC Group ATM network outside Hong Kong, compare the listed withdrawal fees under G2 ATM card/Other account cards and G3 Mastercard Debit Card. Exclude conversion charges and overseas bank surcharges from the comparison.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "review",
+    "message": "Original-page visual verification failed. Please check the source and the exported verification details.",
+    "evidence": [
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72-513",
+        "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "text": "G2. ATM card/Other account cards | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | Personal Customer | Personal Integrated\nAccount | HSBC One | HSBC Premier | HSBC Jade\nAnnual fee | Waived | Waived | Waived | Waived | Waived\nOverseas ATM cash withdrawal1, 2\nFrom the HSBC Group’s ATM network outside of HK | HK$20 per transaction | HK$20 per transaction | HK$20 per transaction | Waived | Waived\nFor overseas networks/sites (BancNet in the Philippines) | HK$20 per transaction | HK$20 per transaction | HK$20 per transaction | HK$20 per transaction | HK$20 per transaction\nFrom Visa/Plus network | HK$40 per transaction\n(including for secondary account(s) using a Visa card) | HK$40 per transaction\n(including for secondary account(s) using a Visa card) | HK$40 per transaction\n(including for secondary account(s) using a Visa card) | HK$40 per transaction\n(including for secondary account(s) using a Visa card) | HK$40 per transaction\n(including for secondary account(s) using a Visa card)\nFrom Mastercard/Cirrus network | HK$40 per transaction\n(including for secondary account(s) using a Mastercard card) | HK$40 per transaction\n(including for secondary account(s) using a Mastercard card) | HK$40 per transaction\n(including for secondary account(s) using a Mastercard card) | HK$40 per transaction\n(including for secondary account(s) using a Mastercard card) | HK$40 per transaction\n(including for secondary account(s) using a Mastercard card)\nFrom UnionPay network | HK$50 per transaction\n(including for secondary account(s) using a UnionPay card or “Mobile Cash\nWithdrawal” on the HSBC HK Mobile Banking app) | [空白/合并] | [空白/合并] | HK$50 per transaction\n(including for secondary account(s) using a UnionPay card or “Mobile\nCash Withdrawal” on the HSBC HK Mobile Banking app) | [空白/合并]\nLocal ATM cash withdrawal\nFrom HSBC Group’s ATM network in HK | No charge | No charge | No charge | No charge | No charge\nFrom non-HSBC Group’s ATM network in HK (Visa/Plus or Mastercard/Cirrus network) | HK$25 per transaction\n(including for secondary account(s) using a Visa or Mastercard card) | HK$25 per transaction\n(including for secondary account(s) using a Visa or Mastercard card) | HK$25 per transaction\n(including for secondary account(s) using a Visa or Mastercard card) | HK$25 per transaction\n(including for secondary account(s) using a Visa or Mastercard card) | HK$25 per transaction\n(including for secondary account(s) using a Visa or Mastercard card)\nFrom non-HSBC Group’s ATM network in HK (UnionPay network) | HK$15 per transaction\n(including for secondary account(s) using a UnionPay card or “Mobile Cash\nWithdrawal” on the HSBC HK Mobile Banking app) | [空白/合并] | [空白/合并] | HK$15 per transaction\n(including for secondary account(s) using a UnionPay card or “Mobile\nCash Withdrawal” on the HSBC HK Mobile Banking app) | [空白/合并]\nCard replacement fee (excluding credit cards) | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years) | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years) | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years) | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years) | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years)",
+        "location": "PDF 第 17 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 17,
+        "bbox": [
+          39.82695007324219,
+          39.260009765625,
+          802.3470306396484,
+          299.1807861328125
+        ]
+      },
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72-555",
+        "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "text": "G3. Mastercard Debit Card/Mastercard Supplementary Debit Card | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | Personal Integrated Account | HSBC One | HSBC Premier | HSBC Premier | HSBC Jade\nAnnual fee | Waived | Waived | Waived | Waived | Waived\nOverseas ATM cash withdrawal1, 2, 3\nFrom the HSBC Group’s ATM network outside of HK | Waived | Waived | Waived | Waived | Waived\nFrom non-HSBC Group’s ATM network outside of HK\n(Mastercard/ Cirrus network) | HK$40 per transaction | HK$40 per transaction | Waived | Waived | Waived\nLocal ATM cash withdrawal\nFrom the HSBC Group’s ATM network in HK | No charge | No charge | No charge | No charge | No charge\nFrom non-HSBC Group’s ATM network in HK\n(Mastercard/ Cirrus network) | HK$25 per transaction | HK$25 per transaction | HK$25 per transaction | Waived | Waived\nForeign currency transaction fee4,5\nFor cash withdrawal transactions | Waived | Waived | Waived | Waived | Waived\nFor purchase or online transactions | Waived | Waived | Waived | Waived | Waived\nCard replacement fee | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years) | HK$50\n(for replacement of a lost or damaged card that has been held by the\ncustomer for more than three months but less than two years) | HK$50\n(for replacement of a lost or\ndamaged card that has been held\nby the customer for more than\nthree months but less than two\nyears) | Waived | Waived",
+        "location": "PDF 第 18 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 18,
+        "bbox": [
+          40.15700149536133,
+          39.260009765625,
+          801.0577392578125,
+          258.99420166015625
+        ]
+      },
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72-544",
+        "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "text": "1\t\nSurcharges of overseas bank may be levied (if applicable).",
+        "location": "PDF 第 17 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 17,
+        "bbox": [
+          39.59615707397461,
+          301.65692138671875,
+          208.62147521972656,
+          309.3429260253906
+        ]
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 15
+      },
+      {
+        "stage": "问题规划",
+        "detail": "For an HSBC One customer using the HSBC Group ATM network outside Hong Kong, compare the listed withdrawal fees under G2 ATM card/Other account cards and G3 Mastercard Debit Card. Exclude conversion charges and overseas bank surcharges from the comparison. HSBC One ATM withdrawal fees G2 ATM card G3 Mastercard Debit Card outside Hong Kong",
+        "ms": 875
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，12438 字符",
+        "ms": 906
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 3140
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 3140
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 3140
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "failed：独立观察未覆盖结论所需的数字，拒绝放行。",
+        "ms": 6703
+      },
+      {
+        "stage": "视觉数字差异",
+        "detail": "引用 v1；未覆盖结论数字：20；展开失败诊断查看引句与独立读图，均不能作为已核验答案。",
+        "ms": 6703
+      },
+      {
+        "stage": "交付",
+        "detail": "review",
+        "ms": 6703
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v10-table-notes",
+    "visual_verification": {
+      "status": "failed",
+      "reason": "独立观察未覆盖结论所需的数字，拒绝放行。",
+      "images": [
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p17:1",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 17,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "4463327c625635de738d5823f91fb485423cd45304c1fc66c14e107010e19edb",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p17:2",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 17,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "c244aa074b352189535ea27f2347a57b80a1b6001966195824c4c5b3b66f8376",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p17:3",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 17,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "645f1111263e3ba41b3a156a39db9aecfc420a6baaedd29978dc55baa4de78ca",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p17:4",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 17,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "9bb58d63e78123fe8121ac0bdc54e73584a061379fdaaa150f5c0de0b2446287",
+          "width": 1799,
+          "height": 614,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.82695007324219,
+            39.260009765625,
+            497.33900756835936,
+            195.21247558593748
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p17:5",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 17,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "8f2488db37558afb47a9f70e2c55822ea79205bb949dc1c2fe185b145b070417",
+          "width": 1799,
+          "height": 614,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.82695007324219,
+            143.2283203125,
+            497.33900756835936,
+            299.1807861328125
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p17:6",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 17,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "ff433147f295ff9aef31b05afdb9b74a854992d5bbc4728c794c13d8fdbd51f4",
+          "width": 1799,
+          "height": 614,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.8349884033203,
+            39.260009765625,
+            802.3470458984375,
+            195.21247558593748
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p17:7",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 17,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "dfd2a4e4e96f3f47851c74ae72543874c82eb74a01c1d5195280319bc6994b1c",
+          "width": 1799,
+          "height": 614,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.8349884033203,
+            143.2283203125,
+            802.3470458984375,
+            299.1807861328125
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p18:8",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 18,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "857d55b0babb3879c7c85e636b141da78ca2ae39c7eed1aaeffe9f5f15f3054b",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p18:9",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 18,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "e23a45c63f970fd34b2425f8802e470ff07a645c3e8501518f4cff37089a5f2b",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p18:10",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 18,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "30b790422c00d4d42d39dd30a65fb300e543f7208257940519261d5b3ee6bf38",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p18:11",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 18,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "c24272490ad0a14d4499589deff34ab70872feab81dc91ac0906bfbbb49c51d2",
+          "width": 1799,
+          "height": 520,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            40.15700149536133,
+            39.260009765625,
+            496.697444152832,
+            171.10052490234375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p18:12",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 18,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "d06fb790f39104193e947f46442037aaee0e929d01f405cf6fb96d9ee328353c",
+          "width": 1799,
+          "height": 520,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            40.15700149536133,
+            127.1536865234375,
+            496.697444152832,
+            258.99420166015625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p18:13",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 18,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "184a4c7248ca4beee60c4e2cef368dcdb1cc76ec09d58d8aab24baefb6f44c56",
+          "width": 1799,
+          "height": 520,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.5172966003418,
+            39.260009765625,
+            801.0577392578125,
+            171.10052490234375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "6cfc434e5ce04b86aed9014511d01e72:p18:14",
+          "doc_id": "6cfc434e5ce04b86aed9014511d01e72",
+          "page": 18,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "c14dec73a9ebbd0341bb7a494824f75c9f1b304d04b991f369ba9e39258b57a5",
+          "width": 1799,
+          "height": 520,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.5172966003418,
+            127.1536865234375,
+            801.0577392578125,
+            258.99420166015625
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [],
+      "diagnostics": {
+        "citation_id": "v1",
+        "claim_index": 0,
+        "basis": "claim",
+        "supported": false,
+        "missing": [
+          "20"
+        ],
+        "expected": [
+          "20"
+        ],
+        "observed": [
+          "1",
+          "2",
+          "1",
+          "2"
+        ],
+        "counted": false,
+        "heading_identifiers": [
+          "G2"
+        ],
+        "unverified": true,
+        "claim_text": "For an HSBC One customer, the G2 ATM card/Other account cards overseas ATM cash withdrawal fee from the HSBC Group's ATM network outside of HK is HK$20 per transaction.",
+        "source_quote": "Overseas ATM cash withdrawal1, 2\nFrom the HSBC Group’s ATM network outside of HK | HK$20 per transaction | HK$20 per transaction | HK$20 per transaction | Waived | Waived",
+        "independent_reading": {
+          "citation_id": "v1",
+          "transcription": "Overseas ATM cash withdrawal1, 2 — From the HSBC Group's ATM network outside of HK: HSBC One column shows \"Waived\"",
+          "row_label": "Overseas ATM cash withdrawal — From the HSBC Group's ATM network outside of HK",
+          "column_label": "HSBC One",
+          "conditions": "1 Surcharges of overseas bank may be levied (if applicable). 2 Please note that any withdrawal of foreign currency through overseas ATMs will not be debited from your foreign currency account (if any), but from your Hong Kong dollar account instead. Different exchange rate, and fees and charges will apply depending on the overseas ATM network that you are using.",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        "citation_ids": [
+          "v1"
+        ]
+      }
+    },
+    "diagnostics": [],
+    "question": "For an HSBC One customer using the HSBC Group ATM network outside Hong Kong, compare the listed withdrawal fees under G2 ATM card/Other account cards and G3 Mastercard Debit Card. Exclude conversion charges and overseas bank surcharges from the comparison.",
+    "resolved_question": "For an HSBC One customer using the HSBC Group ATM network outside Hong Kong, compare the listed withdrawal fees under G2 ATM card/Other account cards and G3 Mastercard Debit Card. Exclude conversion charges and overseas bank surcharges from the comparison.",
+    "documents": [
+      {
+        "id": "6cfc434e5ce04b86aed9014511d01e72",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 6.7
+}

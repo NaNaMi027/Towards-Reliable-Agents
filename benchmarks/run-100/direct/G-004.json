@@ -1,0 +1,27 @@
+{
+  "id": "G-004",
+  "document": "H",
+  "question": "Are the charges in this guide guaranteed to remain unchanged?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"No. The guide states that the charges were correct at the time of release but remain subject to change, and customers are advised to seek confirmation of the prevailing charge for the service they need.\", \"pages\": [2]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35774,
+    "completion_tokens": 54,
+    "total_tokens": 35828,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 35774
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "No. The guide states that the charges were correct at the time of release but remain subject to change, and customers are advised to seek confirmation of the prevailing charge for the service they need.",
+    "pages": [
+      2
+    ]
+  },
+  "seconds": 0.72
+}

@@ -1,0 +1,27 @@
+{
+  "id": "B-18",
+  "document": "B",
+  "question": "For an ATM card cash withdrawal in Hong Kong, compare a PLUS/CIRRUS ATM with a UnionPay ATM.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"For an ATM card cash withdrawal performed in Hong Kong: at a PLUS/CIRRUS ATM the charge is HK$30 per transaction, while at a UnionPay ATM the charge is HK$15 per transaction. So the UnionPay ATM is HK$15 cheaper per transaction.\", \"pages\": [9]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11122,
+    "completion_tokens": 72,
+    "total_tokens": 11194,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 242
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For an ATM card cash withdrawal performed in Hong Kong: at a PLUS/CIRRUS ATM the charge is HK$30 per transaction, while at a UnionPay ATM the charge is HK$15 per transaction. So the UnionPay ATM is HK$15 cheaper per transaction.",
+    "pages": [
+      9
+    ]
+  },
+  "seconds": 0.66
+}

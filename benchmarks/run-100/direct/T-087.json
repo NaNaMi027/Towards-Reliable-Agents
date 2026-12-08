@@ -1,0 +1,27 @@
+{
+  "id": "T-087",
+  "document": "H",
+  "question": "In the damaged-passbook replacement row, compare an RMB savings account with a US dollar savings account. Is either entry marked N/A?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"not_found\",\"message\":\"The document does not provide a clear, reliable comparison for the damaged-passbook replacement row between an RMB savings account and a US dollar savings account. The passbook replacement row on page 9 is garbled/ambiguous in the provided text, so I cannot confirm whether either entry is marked N/A.\",\"pages\":[9]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35790,
+    "completion_tokens": 74,
+    "total_tokens": 35864,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 206
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The document does not provide a clear, reliable comparison for the damaged-passbook replacement row between an RMB savings account and a US dollar savings account. The passbook replacement row on page 9 is garbled/ambiguous in the provided text, so I cannot confirm whether either entry is marked N/A.",
+    "pages": [
+      9
+    ]
+  },
+  "seconds": 1.06
+}

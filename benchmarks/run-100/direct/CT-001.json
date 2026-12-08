@@ -1,0 +1,27 @@
+{
+  "id": "CT-001",
+  "document": "H",
+  "question": "What is the listed annual fee for an HSBC Pulse UnionPay Dual Currency Diamond primary card?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"The listed annual fee for the HSBC Pulse UnionPay Dual Currency Diamond primary card is HK$1,800.\",\"pages\":[16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35782,
+    "completion_tokens": 35,
+    "total_tokens": 35817,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 198
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The listed annual fee for the HSBC Pulse UnionPay Dual Currency Diamond primary card is HK$1,800.",
+    "pages": [
+      16
+    ]
+  },
+  "seconds": 0.98
+}

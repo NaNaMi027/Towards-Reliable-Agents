@@ -1,0 +1,617 @@
+[
+  {
+    "status": "clarify",
+    "message": "Please specify the following details: customer category.",
+    "evidence": [
+      {
+        "id": "34eef3ec85b14d5e864cf22d5a631d5c-623",
+        "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+        "name": "20231101-guide.pdf",
+        "text": "Overdraft\n•\tUnauthorised Overdraft interest rate\n11, 12\nHSBC Best Lending Rate + 8% per annum \n•\tUnauthorised Overdraft handling charge\n11, 12\nHK$100\t \t\n•\tOverdraft Protection interest rate\nHSBC Best Lending Rate + 4% per annum",
+        "location": "PDF 第 19 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 19,
+        "bbox": [
+          39.870819091796875,
+          475.9879150390625,
+          371.950439453125,
+          512.2335205078125
+        ],
+        "score": 44.06
+      },
+      {
+        "id": "34eef3ec85b14d5e864cf22d5a631d5c-703",
+        "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+        "name": "20231101-guide.pdf",
+        "text": "Overdraft\n•\tUnauthorised Overdraft interest rate\n11, 12\nHSBC Best Lending Rate +8% \nper annum \n•\tUnauthorised Overdraft handling charge\n11, 12\nHK$100",
+        "location": "PDF 第 20 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 20,
+        "bbox": [
+          461.9853820800781,
+          487.264404296875,
+          786.61962890625,
+          522.881591796875
+        ],
+        "score": 43.6443
+      },
+      {
+        "id": "34eef3ec85b14d5e864cf22d5a631d5c-377",
+        "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+        "name": "20231101-guide.pdf",
+        "text": "Late Payment Charge (Minimum Payment) | Not applicable | HK$80 | Not applicable | Not applicable\nUnauthorised Overdraft Interest Rate HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% | Unauthorised Overdraft Interest Rate HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% | Unauthorised Overdraft Interest Rate HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% | Unauthorised Overdraft Interest Rate HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% | Unauthorised Overdraft Interest Rate HSBC Best Lending Rate +8% HSBC Best Lending Rate +8% HSBC Best Lending Rate +8%\nUnauthorised Overdraft Handling Charge | HK$120 | HK$120 | HK$120 | HK$100",
+        "location": "PDF 第 15 页 / 表 7",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 15,
+        "bbox": [
+          39.874000549316406,
+          304.6289978027344,
+          802.2478586832682,
+          340.6419982910156
+        ],
+        "score": 39.5221
+      },
+      {
+        "id": "34eef3ec85b14d5e864cf22d5a631d5c-167",
+        "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+        "name": "20231101-guide.pdf",
+        "text": "Prevailing interest rate (calculated on a daily basis on the amount of the unauthorised overdraft and applied monthly) plus handling charge",
+        "location": "PDF 第 8 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 8,
+        "bbox": [
+          216.97630310058594,
+          87.76898956298828,
+          652.1492309570312,
+          96.73599243164062
+        ],
+        "score": 36.8815
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What is my unauthorised overdraft interest rate and handling fee? My account type is unspecified. unauthorised overdraft interest rate handling fee",
+        "ms": 1187
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，18006 字符",
+        "ms": 1218
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1875
+      },
+      {
+        "stage": "交付",
+        "detail": "clarify",
+        "ms": 1875
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "unspecified"
+      }
+    ],
+    "question": "What is my unauthorised overdraft interest rate and handling fee? My account type is unspecified.",
+    "resolved_question": "What is my unauthorised overdraft interest rate and handling fee? My account type is unspecified.",
+    "documents": [
+      {
+        "id": "34eef3ec85b14d5e864cf22d5a631d5c",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  },
+  {
+    "status": "answer",
+    "message": "For a Super Ease account, the unauthorised overdraft interest rate is 30% per annum.\n\nFor a Super Ease account, the unauthorised overdraft handling charge is HK$120.",
+    "evidence": [
+      {
+        "id": "34eef3ec85b14d5e864cf22d5a631d5c-158",
+        "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+        "name": "20231101-guide.pdf",
+        "text": "A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts | A1. General services – all accounts\nItem | Charge | Charge | Charge | Charge | [空白/合并]\nUnauthorised overdraft1\nIf any of the following accounts has no overdraft\nfacility or if an overdraft exceeds its authorised limit\n(each occurrence) | Prevailing interest rate (calculated on a daily basis on the amount of the unauthorised overdraft and applied monthly) plus handling charge | Prevailing interest rate (calculated on a daily basis on the amount of the unauthorised overdraft and applied monthly) plus handling charge | Prevailing interest rate (calculated on a daily basis on the amount of the unauthorised overdraft and applied monthly) plus handling charge | Prevailing interest rate (calculated on a daily basis on the amount of the unauthorised overdraft and applied monthly) plus handling charge | Prevailing interest rate (calculated on a daily basis on the amount of the unauthorised overdraft and applied monthly) plus handling charge\n• For HSBC Premier/HSBC Jade | HSBC Best Lending Rate + 8% per annum\nplus HK$100 handling charge | HSBC Best Lending Rate + 8% per annum\nplus HK$100 handling charge | HSBC Best Lending Rate + 8% per annum\nplus HK$100 handling charge | HSBC Best Lending Rate + 8% per annum\nplus HK$100 handling charge | [空白/合并]\n• For AssetLink/Personal Overdraft/HSBC One/\nPersonal Integrated Account | HSBC Best Lending Rate + 8% per annum\nplus HK$120 handling charge | HSBC Best Lending Rate + 8% per annum\nplus HK$120 handling charge | HSBC Best Lending Rate + 8% per annum\nplus HK$120 handling charge | HSBC Best Lending Rate + 8% per annum\nplus HK$120 handling charge | HSBC Best Lending Rate + 8% per annum\nplus HK$120 handling charge\n• For Hong Kong dollar current / Hong Kong Dollar\nStatement Saving | 24% per annum\nplus HK$120 handling charge | 24% per annum\nplus HK$120 handling charge | 24% per annum\nplus HK$120 handling charge | 24% per annum\nplus HK$120 handling charge | [空白/合并]\n• For Super Ease account | 30% per annum\nplus HK$120 handling charge | 30% per annum\nplus HK$120 handling charge | 30% per annum\nplus HK$120 handling charge | 30% per annum\nplus HK$120 handling charge | 30% per annum\nplus HK$120 handling charge\n• For US dollar current | HSBC USD Best Lending Rate + 6% per annum\nplus HK$120 handling charge | HSBC USD Best Lending Rate + 6% per annum\nplus HK$120 handling charge | HSBC USD Best Lending Rate + 6% per annum\nplus HK$120 handling charge | HSBC USD Best Lending Rate + 6% per annum\nplus HK$120 handling charge | [空白/合并]\n• For Home Owner’s Overdraft | HSBC Best Lending Rate + 6% per annum\nplus HK$120 handling charge | HSBC Best Lending Rate + 6% per annum\nplus HK$120 handling charge | HSBC Best Lending Rate + 6% per annum\nplus HK$120 handling charge | HSBC Best Lending Rate + 6% per annum\nplus HK$120 handling charge | HSBC Best Lending Rate + 6% per annum\nplus HK$120 handling charge\n• For Revolving Credit Facility | HK$120 handling charge | HK$120 handling charge | HK$120 handling charge | HK$120 handling charge | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | Personal Customer | Personal Integrated Account | HSBC One | HSBC Premier | HSBC Jade\nEmergency encashment services | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nEach request | US$20 | US$20 | Waived | Waived | Waived\nA2. General services – overseas services | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nItem | Charge | Charge | Charge | Charge | Charge\n[空白/合并] | Personal Customer | Personal Integrated Account | HSBC One | HSBC Premier | HSBC Jade\nApply overseas HSBC account online | Waived | Waived | Waived | Waived | Waived\nAssisted overseas HSBC account opening | HK$1,600 | HK$1,600 | HK$800 | Waived | Waived",
+        "location": "PDF 第 8 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 8,
+        "bbox": [
+          39.624000549316406,
+          42.58001708984375,
+          803.05515398298,
+          394.44994562322444
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "text": "For a Super Ease account, the unauthorised overdraft interest rate is 30% per annum.",
+        "citations": [
+          {
+            "id": "34eef3ec85b14d5e864cf22d5a631d5c-158",
+            "quote": "• For Super Ease account | 30% per annum\nplus HK$120 handling charge"
+          }
+        ]
+      },
+      {
+        "text": "For a Super Ease account, the unauthorised overdraft handling charge is HK$120.",
+        "citations": [
+          {
+            "id": "34eef3ec85b14d5e864cf22d5a631d5c-158",
+            "quote": "• For Super Ease account | 30% per annum\nplus HK$120 handling charge"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "上下文整合",
+        "detail": "What is my unauthorised overdraft interest rate and handling fee? My account type is unspecified and my customer category is Super Ease.",
+        "ms": 1093
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What is my unauthorised overdraft interest rate and handling fee? My account type is unspecified and my customer category is Super Ease. Super Ease unauthorised overdraft interest rate handling fee",
+        "ms": 1093
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，15617 字符",
+        "ms": 1109
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2578
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 2578
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 2578
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 6484
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 7484
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 7484
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "34eef3ec85b14d5e864cf22d5a631d5c:p8:1",
+          "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+          "page": 8,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "0b314758bdd9afac123694b217017aa45486b7ccc13f2310c540ff2bc6844526",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "34eef3ec85b14d5e864cf22d5a631d5c:p8:2",
+          "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+          "page": 8,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "8f97d2b802ca85efe5eef907913123d0b203bb7a17320e57feafa8462a7a2216",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "34eef3ec85b14d5e864cf22d5a631d5c:p8:3",
+          "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+          "page": 8,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "69d7dd34dd5cc0d75a1df253e2f25636cd6811b86bb830d6dd9dc1d792ca1af7",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "34eef3ec85b14d5e864cf22d5a631d5c:p8:4",
+          "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+          "page": 8,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "dd0ee054a0a9f24a3d5ecafb2cf8bba725d072564f91c35233f8f1e4b74fe5ae",
+          "width": 1799,
+          "height": 829,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.624000549316406,
+            42.58001708984375,
+            497.6827056884766,
+            253.70197753906248
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "34eef3ec85b14d5e864cf22d5a631d5c:p8:5",
+          "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+          "page": 8,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "a5d06a3c3ba8623f91937197164b3227f39074f6f5469ee081e0990c640bac3d",
+          "width": 1799,
+          "height": 830,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            39.624000549316406,
+            183.32799072265627,
+            497.6827056884766,
+            394.449951171875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "34eef3ec85b14d5e864cf22d5a631d5c:p8:6",
+          "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+          "page": 8,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "81346a59aed575c9fef4020b0677e1906eabd9db3d7385969aa07e18109bc29e",
+          "width": 1799,
+          "height": 829,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.99647064208983,
+            42.58001708984375,
+            803.05517578125,
+            253.70197753906248
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "34eef3ec85b14d5e864cf22d5a631d5c:p8:7",
+          "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+          "page": 8,
+          "region": "引用区域 表格分区",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "4f29b5c81a1ba2cc57691715fc839795f36e80824877d10eca9152d64e68ea71",
+          "width": 1799,
+          "height": 830,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            344.99647064208983,
+            183.32799072265627,
+            803.05517578125,
+            394.449951171875
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "For Super Ease account: 30% per annum plus HK$120 handling charge",
+          "row_label": "For Super Ease account",
+          "column_label": "Charge",
+          "conditions": "Unauthorised overdraft: If any of the following accounts has no overdraft facility or if an overdraft exceeds its authorised limit (each occurrence). Prevailing interest rate (calculated on a daily basis on the amount of the unauthorised overdraft and applied monthly) plus handling charge. Footnote 1: If you pay or withdraw from your account which, if executed by us, would cause your account to go overdrawn or over an existing overdraft limit, we will treat this as your ad-hoc request for an unauthorised overdraft. We may agree to your request and provide you with an overdraft. The amount of the unauthorised overdraft will be subject to our prevailing interest rate calculated on a daily basis. We will also charge a handling charge for the unauthorised overdraft on each occasion. Alternatively, we may refuse your request, and impose a handling charge for considering and refusing your request on each occasion.",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        },
+        {
+          "citation_id": "v2",
+          "transcription": "For Super Ease account: 30% per annum plus HK$120 handling charge",
+          "row_label": "For Super Ease account",
+          "column_label": "Charge",
+          "conditions": "Unauthorised overdraft: If any of the following accounts has no overdraft facility or if an overdraft exceeds its authorised limit (each occurrence). Prevailing interest rate (calculated on a daily basis on the amount of the unauthorised overdraft and applied monthly) plus handling charge. Footnote 1: If you pay or withdraw from your account which, if executed by us, would cause your account to go overdrawn or over an existing overdraft limit, we will treat this as your ad-hoc request for an unauthorised overdraft. We may agree to your request and provide you with an overdraft. The amount of the unauthorised overdraft will be subject to our prevailing interest rate calculated on a daily basis. We will also charge a handling charge for the unauthorised overdraft on each occasion. Alternatively, we may refuse your request, and impose a handling charge for considering and refusing your request on each occasion.",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "Super Ease.",
+    "resolved_question": "What is my unauthorised overdraft interest rate and handling fee? My account type is unspecified and my customer category is Super Ease.",
+    "documents": [
+      {
+        "id": "34eef3ec85b14d5e864cf22d5a631d5c",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  },
+  {
+    "status": "answer",
+    "message": "The tariff guide took effect on 1 November 2023.",
+    "evidence": [
+      {
+        "id": "34eef3ec85b14d5e864cf22d5a631d5c-6",
+        "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+        "name": "20231101-guide.pdf",
+        "text": "Effective 1 November 2023",
+        "location": "PDF 第 1 页",
+        "kind": "text",
+        "risks": [],
+        "page": 1,
+        "bbox": [
+          451.5591125488281,
+          362.0278015136719,
+          604.053955078125,
+          377.3998107910156
+        ],
+        "score": 8.1177
+      }
+    ],
+    "claims": [
+      {
+        "text": "The tariff guide took effect on 1 November 2023.",
+        "citations": [
+          {
+            "id": "34eef3ec85b14d5e864cf22d5a631d5c-6",
+            "quote": "Effective 1 November 2023"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "Now a different question: when did this tariff guide take effect? tariff guide effective date",
+        "ms": 594
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，11315 字符",
+        "ms": 609
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1875
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1875
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1875
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 3328
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 3859
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 3859
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "34eef3ec85b14d5e864cf22d5a631d5c:p1:1",
+          "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+          "page": 1,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "0e6184f2c5a8bfb287ebeb10de62e0282790967396f6a38978f4ee4c6fdf3ad7",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "34eef3ec85b14d5e864cf22d5a631d5c:p1:2",
+          "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+          "page": 1,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "79ece3cb0ed1465227a35e59b53c245ce7caa61f830faeb9ee86dfce076fa2e6",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "34eef3ec85b14d5e864cf22d5a631d5c:p1:3",
+          "doc_id": "34eef3ec85b14d5e864cf22d5a631d5c",
+          "page": 1,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "774b44fde4d4e60997910dd3322981a4b098458dcf18947e8bfc58cd7218b832",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Effective 1 November 2023",
+          "row_label": "",
+          "column_label": "",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "Now a different question: when did this tariff guide take effect?",
+    "resolved_question": "Now a different question: when did this tariff guide take effect?",
+    "documents": [
+      {
+        "id": "34eef3ec85b14d5e864cf22d5a631d5c",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  }
+]

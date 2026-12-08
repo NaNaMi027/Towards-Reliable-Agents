@@ -1,0 +1,145 @@
+{
+  "id": "B-A",
+  "document": "B",
+  "question": "What does BEA charge for a facsimile? I have not specified the destination or number of pages.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "clarify",
+    "message": "Please specify the following details: location, quantity.",
+    "evidence": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-125",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "Facsimile",
+        "location": "PDF 第 4 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 4,
+        "bbox": [
+          93.64800262451172,
+          64.09757232666016,
+          325.2622375488281,
+          75.3367691040039
+        ],
+        "score": 18.5973
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-122",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nFacsimile\n1. Within Hong Kong\n• First 5 pages\n• Each subsequent page over 5 pages\n2. Outside Hong Kong | Facsimile\n1. Within Hong Kong\n• First 5 pages\n• Each subsequent page over 5 pages\n2. Outside Hong Kong | Facsimile\n1. Within Hong Kong\n• First 5 pages\n• Each subsequent page over 5 pages\n2. Outside Hong Kong | HK$20 per page (minimum HK$100)\nHK$50 per page\nHK$80 per page (minimum HK$100) | HK$20 per page (minimum HK$100)\nHK$50 per page\nHK$80 per page (minimum HK$100) | HK$20 per page (minimum HK$100)\nHK$50 per page\nHK$80 per page (minimum HK$100)",
+        "location": "PDF 第 4 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 4,
+        "bbox": [
+          90.08000030517579,
+          40.980000813802086,
+          507.7859822591146,
+          155.33001708984375
+        ],
+        "score": 13.3021
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-33",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "4. Overdue charge \nAn overdue charge will be levied by BEA if \nthe safe deposit box rental fee is not paid \nwithin 2 months from its payment due date.",
+        "location": "PDF 第 1 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "visual_content_present"
+        ],
+        "page": 1,
+        "bbox": [
+          93.64800262451172,
+          694.0276489257812,
+          305.0822448730469,
+          739.6168212890625
+        ],
+        "score": 12.2931
+      },
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-111",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "Deposit charge \nPlease refer to BEA website for details \n(click: Personal Banking/Bank Charges/ \nDeposit Charge)",
+        "location": "PDF 第 3 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 3,
+        "bbox": [
+          93.64800262451172,
+          508.2175598144531,
+          500.9267883300781,
+          542.2568359375
+        ],
+        "score": 12.0116
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What does BEA charge for a facsimile? I have not specified the destination or number of pages. BEA facsimile charge",
+        "ms": 1141
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，14570 字符",
+        "ms": 1156
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 3735
+      },
+      {
+        "stage": "交付",
+        "detail": "clarify",
+        "ms": 3735
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "missing_user_details"
+      }
+    ],
+    "question": "What does BEA charge for a facsimile? I have not specified the destination or number of pages.",
+    "resolved_question": "What does BEA charge for a facsimile? I have not specified the destination or number of pages.",
+    "documents": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 3.73
+}

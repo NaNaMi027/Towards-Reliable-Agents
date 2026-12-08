@@ -1,0 +1,98 @@
+[
+  {
+    "status": "review",
+    "message": "The candidate failed source or citation checks (invalid_citation). Please check the original source; diagnostic details are available in the exported record.",
+    "evidence": [
+      {
+        "id": "40db7b6ff8e34091bfec6d425e32c120-400",
+        "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\nFund transfer\n1. To a local BEA account\n2. To a BEA China account\n3. To a BEA UK Branch account\n4. To Thailand merchant via FPS QR Payment | Fund transfer\n1. To a local BEA account\n2. To a BEA China account\n3. To a BEA UK Branch account\n4. To Thailand merchant via FPS QR Payment | Fund transfer\n1. To a local BEA account\n2. To a BEA China account\n3. To a BEA UK Branch account\n4. To Thailand merchant via FPS QR Payment | Nil\nHK$100 (or its equivalent in other\ncurrencies)\nHK$100 (or its equivalent in other\ncurrencies)\nBEA Mobile\n1% of the payment amount | Nil\nHK$100 (or its equivalent in other\ncurrencies)\nHK$100 (or its equivalent in other\ncurrencies)\nBEA Mobile\n1% of the payment amount | Nil\nHK$100 (or its equivalent in other\ncurrencies)\nHK$100 (or its equivalent in other\ncurrencies)\nBEA Mobile\n1% of the payment amount\nRemittance\n1. Telegraphic transfer\n- Issuance\n- Cable charge\n- Commission in lieu of exchange (for\ntelegraphic transfer in HKD only)\n2. For local outward remittance\n- In HKD\n- In RMB | [空白/合并] | [空白/合并] | HK$20 (or its equivalent in other\ncurrencies) per transfer\nHK$80 (or its equivalent in other\ncurrencies) per transfer\n- 0.25% of the remittance amount\n(minimum HK$100, maximum\nHK$1,000) (or its equivalent in other\ncurrencies)\n- Waived for remitting HKD from Hong\nKong to the Chinese Mainland\nNil\nNil | [空白/合并] | [空白/合并]\nCheque\n1. Stop cheque request\n2. Cheque book delivery\n- By ordinary mail\n- By registered mail | Cheque\n1. Stop cheque request\n2. Cheque book delivery\n- By ordinary mail\n- By registered mail | Cheque\n1. Stop cheque request\n2. Cheque book delivery\n- By ordinary mail\n- By registered mail | HK$150 per instruction (or its equivalent\nin other currencies)\nNil\nHK$25 plus postage (or its equivalent in\nother currencies) | HK$150 per instruction (or its equivalent\nin other currencies)\nNil\nHK$25 plus postage (or its equivalent in\nother currencies) | HK$150 per instruction (or its equivalent\nin other currencies)\nNil\nHK$25 plus postage (or its equivalent in\nother currencies)\nStatement request (ad hoc)\n1. Deposit accounts\n- Paper statement\n- E-statement\n2. Credit card account (paper statement only) | Statement request (ad hoc)\n1. Deposit accounts\n- Paper statement\n- E-statement\n2. Credit card account (paper statement only) | Statement request (ad hoc)\n1. Deposit accounts\n- Paper statement\n- E-statement\n2. Credit card account (paper statement only) | HK$70 per statement (or its equivalent in\nother currencies)\nHK$20 per statement (or its equivalent in\nother currencies)\nHK$50 per copy | HK$70 per statement (or its equivalent in\nother currencies)\nHK$20 per statement (or its equivalent in\nother currencies)\nHK$50 per copy | HK$70 per statement (or its equivalent in\nother currencies)\nHK$20 per statement (or its equivalent in\nother currencies)\nHK$50 per copy",
+        "location": "PDF 第 15 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 15,
+        "bbox": [
+          90.05672760009766,
+          68.58001708984375,
+          507.8107055664062,
+          683.7099914550781
+        ]
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What is the charge for an ad hoc paper statement for a deposit account? ad hoc paper statement deposit account charge",
+        "ms": 797
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，16079 字符",
+        "ms": 813
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2235
+      },
+      {
+        "stage": "引句复查",
+        "detail": "表格引句未逐字匹配，按原结论重新定位证据一次",
+        "ms": 2235
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "invalid_citation",
+        "ms": 3313
+      },
+      {
+        "stage": "交付",
+        "detail": "review",
+        "ms": 3313
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "citation_gate",
+        "reason": "invalid_citation",
+        "source_risks": [
+          {
+            "id": "40db7b6ff8e34091bfec6d425e32c120-400",
+            "risks": [
+              "merged_or_empty_cells",
+              "pdf_table_alignment_unverified"
+            ]
+          }
+        ]
+      }
+    ],
+    "question": "What is the charge for an ad hoc paper statement for a deposit account?",
+    "resolved_question": "What is the charge for an ad hoc paper statement for a deposit account?",
+    "documents": [
+      {
+        "id": "40db7b6ff8e34091bfec6d425e32c120",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  }
+]

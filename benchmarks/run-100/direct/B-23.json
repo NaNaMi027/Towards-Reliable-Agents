@@ -1,0 +1,27 @@
+{
+  "id": "B-23",
+  "document": "B",
+  "question": "For a foreign-currency demand draft drawn on BEA, compare remitting in the original currency by telegraphic transfer with exchanging for original-currency notes. Give rates and minima.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"For a foreign-currency demand draft drawn on BEA: remitting in the original currency via telegraphic transfer costs 0.25% of the remittance amount (minimum HK$250); exchanging for original-currency notes costs 0.25% of the remittance amount (minimum HK$60).\", \"pages\": [14]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11134,
+    "completion_tokens": 79,
+    "total_tokens": 11213,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 254
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For a foreign-currency demand draft drawn on BEA: remitting in the original currency via telegraphic transfer costs 0.25% of the remittance amount (minimum HK$250); exchanging for original-currency notes costs 0.25% of the remittance amount (minimum HK$60).",
+    "pages": [
+      14
+    ]
+  },
+  "seconds": 0.7
+}

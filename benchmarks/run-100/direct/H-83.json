@@ -1,0 +1,27 @@
+{
+  "id": "H-83",
+  "document": "H",
+  "question": "For an HKD current account, compare the fee to stop one e-Cheque via HSBC Internet Banking and via a branch.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For an HKD current account, stopping one e-Cheque via HSBC Internet Banking is waived (no charge), while stopping one e-Cheque via a branch costs HK$150.\",\"pages\":[9]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35790,
+    "completion_tokens": 51,
+    "total_tokens": 35841,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 206
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For an HKD current account, stopping one e-Cheque via HSBC Internet Banking is waived (no charge), while stopping one e-Cheque via a branch costs HK$150.",
+    "pages": [
+      9
+    ]
+  },
+  "seconds": 0.92
+}

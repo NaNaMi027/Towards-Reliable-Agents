@@ -23,6 +23,14 @@ Open the local address printed in the terminal. The server starts at `http://127
 
 The importer accepts PDF, TXT, Markdown, CSV, DOCX and XLSX files up to 30 MiB each. It keeps the original files and their indexes in `data/`. Set `DOCUMENT_QA_DATA` before startup to choose a different directory. Online mode sends the question and selected evidence to the configured provider. The browser keeps the API key in page memory until you reload or close the page.
 
+## Follow-up questions
+
+In online mode, keep the same documents selected and continue in the question box. If the assistant asks which currency applies, a short reply such as **Hong Kong dollars** can complete the previous question. You can correct a condition in the next message or start a new topic. The execution record shows the reconstructed question for a follow-up. Download the record to compare it with your original words.
+
+The page sends up to six recent messages. Changing the document selection, applying model settings, clearing the conversation or refreshing the page starts a new context. Older indexes from the preceding release are rebuilt from the saved original on the first web question about that document.
+
+The [Chinese change and experiment log](benchmarks/context-run/experiment-notes.md) includes the paired comparisons, remaining failures and reproduction steps.
+
 ## How it checks an answer
 
 At import, the parser records where each passage came from. A PDF passage can refer to a physical page and rectangle. A spreadsheet entry can refer to a worksheet and cells. For a short document, the model can read all indexed passages. For a longer one, the assistant ranks relevant passages and includes the surrounding table when it can locate it.
@@ -30,6 +38,10 @@ At import, the parser records where each passage came from. A PDF passage can re
 The model proposes a claim and a quotation. The assistant checks that the passage exists, the quotation occurs in it and its numbers support the claim. For PDFs, **PDF 原页视觉核验** enables a separate reading of the cited page and enlarged regions. This sends images to the provider and requires an image-capable model. **测试图片读取** tests the configured model with an image. A final check assesses whether the evidence supports the answer and covers the question.
 
 A result can ask for a missing detail, report insufficient evidence, flag an out-of-scope question or request manual review. For a review, open the available source link and check the row, heading or footnote that applies. Image-only PDFs may have little searchable text. Visual checking starts from retrieved evidence.
+
+### When a charge is sent to review
+
+With PDF visual verification enabled, the release check compares named columns and charging units with the independent page reading. A value seen under a neighbouring heading, an additional price supported only by an unlinked footnote, or a waiver missing an applicable surcharge condition can send the answer to review. In that case the page shows the source and withholds the candidate. A short non-PDF quotation can also trigger review if its explicit per-account or per-occurrence basis is missing from a quoted price. See the [precision evaluation and item-level results](benchmarks/context-run/precision-notes.md).
 
 ## Tests and command-line tools
 
@@ -48,32 +60,26 @@ The command-line tool shares the web app's document store. For example, these co
 
 The [backend](app/) contains the parser, retrieval, answer checks and PDF rendering. The [web interface](web/) contains the HTML, JavaScript and styles. The bundled icons include their [Lucide licence](web/LUCIDE-LICENSE).
 
-## Run the direct PDF baseline
+## Run the paired 100-question benchmark
 
-The [question set](benchmarks/direct-80.json) contains all 80 English questions from the report. Each record gives the question ID, the question text and the source document (`H` for HSBC or `B` for BEA). The [Python runner](direct_80.py) sends each question and its original PDF directly to DeepSeek to reproduce the comparison baseline.
+The [question set](benchmarks/direct-100.json) contains 60 HSBC and 40 BEA questions. It includes 20 questions on irregular tables in the HSBC guide. Both scripts run all 100 by default.
 
-After completing the Windows setup above, run this command from the repository root.
+| Script | What it tests | Default results directory |
+|---|---|---|
+| [direct_100.py](direct_100.py) | Upload the two original PDFs to DeepSeek and attach the matching file ID to each independent question | `artifacts/direct-100/<run>/` |
+| [project_100.py](project_100.py) | Import both PDFs into a temporary index and ask the production assistant with its page checks enabled | `artifacts/project-100/<run>/` |
 
-```powershell
-.\.venv\Scripts\python.exe direct_80.py
-```
-
-The script prompts for a DeepSeek API key or reads `DEEPSEEK_API_KEY`. The terminal hides the key as you type or paste it, so paste it once and press Enter even if the prompt looks blank. The script reads the bundled [HSBC tariff guide](benchmarks/pdfs/20231101-guide.pdf) and [Bank of East Asia tariff](benchmarks/pdfs/bea.pdf) by default. To use another copy of the same documents, pass its directory with `--pdf-dir`. It checks both file hashes before uploading them.
-
-Each run uploads both PDFs to DeepSeek and makes 80 paid chat requests, 40 per bank, with up to four requests in parallel. Each question starts a fresh conversation with its PDF attached. The script uses the original English questions and prompt. DeepSeek may give different answers across runs, even with the same PDFs, questions and model settings. It bypasses the assistant's retrieval and verification steps. To use a different file-capable model, pass `--model MODEL_ID`.
-
-Open `artifacts/direct-80/<run>/results.json` for the questions, replies, cited physical pages, durations and status counts. For a row-by-row view in a spreadsheet, open the adjacent `results.csv`. Each completed request also has its own JSON file. A technical error is recorded separately from a model refusal. The status counts describe model responses. Correctness and page accuracy require comparison with the reference answers.
-
-## Run the same questions through Evidence Desk
-
-From the repository root, run the [project benchmark](project_80.py) after installing the dependencies.
+Run the scripts in PowerShell from the repository root after installing the dependencies.
 
 ```powershell
-.\.venv\Scripts\python.exe project_80.py
+.\.venv\Scripts\python.exe direct_100.py
+.\.venv\Scripts\python.exe project_100.py
 ```
 
-Enter your DeepSeek API key at the hidden prompt, or set `DEEPSEEK_API_KEY`. This is a paid online test. It imports the two bundled PDFs into a temporary index and asks the production assistant all [80 questions](benchmarks/direct-80.json), each with its own document and a fresh conversation. The assistant retrieves evidence, checks citations and numbers, reads cited PDF images where applicable, and checks whether its answer covers the question. One question can require several API calls. Use `--vision-model MODEL_ID` if your image model differs from your text model.
+Enter the DeepSeek API key at the hidden prompt and press Enter, or set `DEEPSEEK_API_KEY`. This is a paid online benchmark. A single project question can make several API calls. The scripts use the bundled PDFs under `benchmarks/pdfs` and validate both file hashes. `--count 80` selects the [original set](benchmarks/direct-80.json), and `--output` sets a new results directory. On the direct runner, `--pdf-dir` selects a directory with the same PDF editions. On the project runner, `--vision-model` selects a separate image-capable model.
 
-Results are saved under `artifacts/project-80/<run>/`. Compare `results.csv` with the direct baseline by question ID. Open an individual question's JSON file to inspect its evidence, visual checks and execution record. A review can include links for manual inspection. The CSV page column lists citations for released answers. The summary counts delivery states, while correctness requires checking the answer against the reference.
+Each run saves `results.json`, `results.csv` and one JSON record per question. Compare the outputs by question ID against the [reference answers and physical page numbers](benchmarks/reference-100.csv). The [Chinese evaluation report](benchmarks/run-100/report.md) links the paired scores and per-question records.
 
-On 27 November 2026, the project runner released 49 answers and withheld 31 across the 80 questions. Checking the 49 answers against the references gave 47 complete answers and two incomplete answers. All 49 cited the required pages without extra pages. The original report recorded 51 complete, one wrong and 28 withheld. One difference concerns scoring: both runs omitted the per-account condition in G-022, which the original score sheet accepted.
+## Final report
+
+[English report (PDF)](report/Report.pdf) and [LaTeX source](report/main.tex). The paper applies its unified scoring rubric to the 100 paired questions. The benchmark development notes retain their original scoring.

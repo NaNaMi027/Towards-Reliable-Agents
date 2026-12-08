@@ -1,0 +1,27 @@
+{
+  "id": "B-05",
+  "document": "B",
+  "question": "For a bank confirmation for audit purposes, give the base charge, its minimum and the additional charge for physical delivery by mail.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"For bank confirmation of information for audit purposes, the base charge is HK$330 per account with a minimum of HK$650. Physical delivery in the form of mailing incurs an additional HK$100 per request.\", \"pages\": [3]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11123,
+    "completion_tokens": 59,
+    "total_tokens": 11182,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 243
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For bank confirmation of information for audit purposes, the base charge is HK$330 per account with a minimum of HK$650. Physical delivery in the form of mailing incurs an additional HK$100 per request.",
+    "pages": [
+      3
+    ]
+  },
+  "seconds": 0.8
+}

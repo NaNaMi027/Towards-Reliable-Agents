@@ -1,0 +1,28 @@
+{
+  "id": "H-81",
+  "document": "H",
+  "question": "For a chargeable unauthorised overdraft on an HSBC Premier account, state the annual rate formula and the handling charge per occurrence.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For an HSBC Premier account, an unauthorised overdraft is charged at HSBC Best Lending Rate + 8% per annum, plus a HK$100 handling charge per occurrence.\",\"pages\":[8,15]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35791,
+    "completion_tokens": 53,
+    "total_tokens": 35844,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 207
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For an HSBC Premier account, an unauthorised overdraft is charged at HSBC Best Lending Rate + 8% per annum, plus a HK$100 handling charge per occurrence.",
+    "pages": [
+      8,
+      15
+    ]
+  },
+  "seconds": 0.77
+}

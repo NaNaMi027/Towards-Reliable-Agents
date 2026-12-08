@@ -1,0 +1,28 @@
+{
+  "id": "B-28",
+  "document": "B",
+  "question": "What commission in lieu of exchange is specified on BEA Online for a telegraphic transfer in HKD, and when is that commission waived?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"On BEA Online, the commission in lieu of exchange for a telegraphic transfer in HKD is 0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies). It is waived for remitting HKD from Hong Kong to the Chinese Mainland.\", \"pages\": [15, 16]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11126,
+    "completion_tokens": 87,
+    "total_tokens": 11213,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 246
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "On BEA Online, the commission in lieu of exchange for a telegraphic transfer in HKD is 0.25% of the remittance amount (minimum HK$100, maximum HK$1,000) (or its equivalent in other currencies). It is waived for remitting HKD from Hong Kong to the Chinese Mainland.",
+    "pages": [
+      15,
+      16
+    ]
+  },
+  "seconds": 1.0
+}

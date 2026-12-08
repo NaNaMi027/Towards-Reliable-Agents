@@ -1,0 +1,27 @@
+{
+  "id": "B-02",
+  "document": "B",
+  "question": "What overdue charge applies to a safe deposit box, and how long after the rental due date does it apply?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"answer\", \"message\": \"The overdue charge for a safe deposit box is HK$100 per safe deposit box per year. BEA levies this charge if the safe deposit box rental fee is not paid within 2 months from its payment due date.\", \"pages\": [1]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11120,
+    "completion_tokens": 61,
+    "total_tokens": 11181,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 240
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "The overdue charge for a safe deposit box is HK$100 per safe deposit box per year. BEA levies this charge if the safe deposit box rental fee is not paid within 2 months from its payment due date.",
+    "pages": [
+      1
+    ]
+  },
+  "seconds": 0.98
+}

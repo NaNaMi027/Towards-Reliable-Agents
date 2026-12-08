@@ -1,0 +1,122 @@
+{
+  "id": "T-092",
+  "document": "H",
+  "question": "For a mortgage outside the Government Housing Scheme, compare an HSBC Premier customer's fee for changing the repayment plan with the fee for changing the guarantor.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "not_found",
+    "message": "The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.",
+    "evidence": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-353",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "Note: The above service charges (except the cancellation fee and the charge for custody of non-discharged deeds after full loan repayment) will not be applicable to Government Housing Scheme*.",
+        "location": "PDF 第 13 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 13,
+        "bbox": [
+          39.393653869628906,
+          303.658203125,
+          569.86474609375,
+          311.3442077636719
+        ],
+        "score": 54.1305
+      },
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-356",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "1 November 2017, the cancellation fee will be subject to a minimum of HK$5,000. Effective 1 Nov 2023 Government Housing Scheme* applications are also subject to cancellation fee.",
+        "location": "PDF 第 13 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 13,
+        "bbox": [
+          40.31255340576172,
+          320.53021240234375,
+          547.0835571289062,
+          328.2162170410156
+        ],
+        "score": 43.926
+      },
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-74",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "Application fee\nChange of Mortgage Plan\nChange of repayment plan\nChange of Mortgagor/Guarantor/Mortgage Deed\nRequest for each extra copy of documents\nLease consent letter on charged property\nCustody of non-discharged deeds after full loan repayment\nIssuance of redemption statement for existing account\nLate charge\nGeneral prepayment charge",
+        "location": "PDF 第 4 页",
+        "kind": "text",
+        "risks": [],
+        "page": 4,
+        "bbox": [
+          483.44696044921875,
+          179.53529357910156,
+          668.441162109375,
+          269.5204162597656
+        ],
+        "score": 41.3358
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "For a mortgage outside the Government Housing Scheme, compare an HSBC Premier customer's fee for changing the repayment plan with the fee for changing the guarantor. HSBC Premier mortgage outside Government Housing Scheme fee changing repayment plan changing guarantor",
+        "ms": 891
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，22943 字符",
+        "ms": 1016
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1641
+      },
+      {
+        "stage": "交付",
+        "detail": "not_found",
+        "ms": 1641
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "insufficient_evidence"
+      }
+    ],
+    "question": "For a mortgage outside the Government Housing Scheme, compare an HSBC Premier customer's fee for changing the repayment plan with the fee for changing the guarantor.",
+    "resolved_question": "For a mortgage outside the Government Housing Scheme, compare an HSBC Premier customer's fee for changing the repayment plan with the fee for changing the guarantor.",
+    "documents": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 1.64
+}

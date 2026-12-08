@@ -1,0 +1,118 @@
+[
+  {
+    "status": "not_found",
+    "message": "The evidence provided to the model is insufficient to answer. This does not establish that the answer is absent from the full document.",
+    "evidence": [
+      {
+        "id": "40db7b6ff8e34091bfec6d425e32c120-32",
+        "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+        "name": "bea.pdf",
+        "text": "- 2 keys \nHK$800 (excluding the charge for the \nbox to be opened by a locksmith)",
+        "location": "PDF 第 1 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout",
+          "visual_content_present"
+        ],
+        "page": 1,
+        "bbox": [
+          93.64800262451172,
+          665.2276000976562,
+          491.09014892578125,
+          687.98681640625
+        ],
+        "score": 23.1128
+      },
+      {
+        "id": "40db7b6ff8e34091bfec6d425e32c120-296",
+        "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+        "name": "bea.pdf",
+        "text": "4. Additional handling charge for instructing full \npayment amount to BEA’s correspondent \nbank4",
+        "location": "PDF 第 11 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 11,
+        "bbox": [
+          93.64800262451172,
+          622.4876098632812,
+          310.7300720214844,
+          656.5468139648438
+        ],
+        "score": 16.102
+      },
+      {
+        "id": "40db7b6ff8e34091bfec6d425e32c120-100",
+        "doc_id": "40db7b6ff8e34091bfec6d425e32c120",
+        "name": "bea.pdf",
+        "text": "Handling charge for the opening of overseas \ncompany account",
+        "location": "PDF 第 3 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 3,
+        "bbox": [
+          93.64800262451172,
+          318.8175964355469,
+          308.4830627441406,
+          341.3367919921875
+        ],
+        "score": 14.0871
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What exact locksmith invoice amount did BEA's contractor bill me yesterday for opening my box? BEA contractor locksmith invoice amount box opening",
+        "ms": 734
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，15152 字符",
+        "ms": 734
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1781
+      },
+      {
+        "stage": "交付",
+        "detail": "not_found",
+        "ms": 1781
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v7-conversation",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "candidate",
+        "reason": "insufficient_evidence"
+      }
+    ],
+    "question": "What exact locksmith invoice amount did BEA's contractor bill me yesterday for opening my box?",
+    "resolved_question": "What exact locksmith invoice amount did BEA's contractor bill me yesterday for opening my box?",
+    "documents": [
+      {
+        "id": "40db7b6ff8e34091bfec6d425e32c120",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "id": "T-091",
+  "document": "H",
+  "question": "Compare cancelling an outward RTGS payment with requesting cancellation of an outward FPS payment. State HSBC's fee and whether another institution can levy a charge.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For cancelling an outward RTGS payment, HSBC charges HK$250 plus any additional charges levied by the beneficiary bank (per amendment/enquiry/cancellation/returned item). For an outward FPS payment cancellation request to other Participants, HSBC's handling charge is waived, but any additional charges levied by other Participants may still apply. So in both cases another institution can levy a charge, but HSBC's own fee differs: HK$250 for RTGS versus waived for FPS.\",\"pages\":[12]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35795,
+    "completion_tokens": 112,
+    "total_tokens": 35907,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 211
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For cancelling an outward RTGS payment, HSBC charges HK$250 plus any additional charges levied by the beneficiary bank (per amendment/enquiry/cancellation/returned item). For an outward FPS payment cancellation request to other Participants, HSBC's handling charge is waived, but any additional charges levied by other Participants may still apply. So in both cases another institution can levy a charge, but HSBC's own fee differs: HK$250 for RTGS versus waived for FPS.",
+    "pages": [
+      12
+    ]
+  },
+  "seconds": 0.88
+}

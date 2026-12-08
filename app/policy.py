@@ -1,8 +1,8 @@
 # 集中定义解析版本、交付策略及资源预算；这些阈值是工程规则，不代表统计正确率。
 """Engineering thresholds, not calibrated confidence probabilities."""
 # 解析版本变化后应重建索引；交付版本用于区分问答策略，无需因此重新解析。
-PARSER_VERSION = 'generic-v3-table-context'
-POLICY_VERSION = 'generic-v6-source-headings-and-regions'
+PARSER_VERSION = 'generic-v4-horizontal-spans'
+POLICY_VERSION = 'generic-v10-table-notes'
 ADVISORY_RISKS = frozenset({'visual_content_present'})
 # 每块主要正文上限及向前重叠字符数；被拆开的来源单元会标为风险。
 CHUNK_SIZE = 1800

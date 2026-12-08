@@ -1,0 +1,105 @@
+{
+  "id": "B-22",
+  "document": "B",
+  "question": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "review",
+    "message": "The candidate failed source or citation checks (invalid_citation). Please check the original source; diagnostic details are available in the exported record.",
+    "evidence": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f-345",
+        "doc_id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "text": "[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n[空白/合并] | Category | [空白/合并] | [空白/合并] | Charge per item | [空白/合并]\n[空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并] | [空白/合并]\n- In USD\n8. For local outward remittance via BEA Online\n- In HKD\n- In RMB\n- In HKD\n• Below HK$1,000,000 per transaction\n• Equal to or over HK$1,000,000 per\ntransaction\n- In RMB\n• Below CNY1,000,000 per transaction\n• Equal to or over CNY1,000,000 per\ntransaction | [空白/合并] | [空白/合并] | HK$50 (or its equivalent in USD)\nBEA Online\nNil\nNil\nBEA Corporate Online\nNil\nHK$30\nNil\nCNY30 | HK$50 (or its equivalent in USD)\nBEA Online\nNil\nNil\nBEA Corporate Online\nNil\nHK$30\nNil\nCNY30 | HK$50 (or its equivalent in USD)\nBEA Online\nNil\nNil\nBEA Corporate Online\nNil\nHK$30\nNil\nCNY30",
+        "location": "PDF 第 13 页 / 表 1",
+        "kind": "table",
+        "risks": [
+          "merged_or_empty_cells",
+          "pdf_table_alignment_unverified"
+        ],
+        "page": 13,
+        "bbox": [
+          90.06455204404634,
+          40.980000813802086,
+          507.80239341998924,
+          293.1099853515625
+        ]
+      }
+    ],
+    "claims": [],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold. BEA Corporate Online local outward remittance RMB charge CNY1,000,000 threshold",
+        "ms": 703
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，11246 字符",
+        "ms": 719
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 2360
+      },
+      {
+        "stage": "引句复查",
+        "detail": "表格引句未逐字匹配，按原结论重新定位证据一次",
+        "ms": 2360
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "invalid_citation",
+        "ms": 3985
+      },
+      {
+        "stage": "交付",
+        "detail": "review",
+        "ms": 3985
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v9-table-comparison",
+    "visual_verification": {
+      "status": "not_run",
+      "reason": "",
+      "images": [],
+      "observations": []
+    },
+    "diagnostics": [
+      {
+        "stage": "citation_gate",
+        "reason": "invalid_citation",
+        "source_risks": [
+          {
+            "id": "a4bde25ebdca4413901e9beab44cf31f-345",
+            "risks": [
+              "merged_or_empty_cells",
+              "pdf_table_alignment_unverified"
+            ]
+          }
+        ]
+      }
+    ],
+    "question": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold.",
+    "resolved_question": "For local outward remittance via BEA Corporate Online in RMB, compare the charge just below CNY1,000,000 with the charge at exactly that threshold.",
+    "documents": [
+      {
+        "id": "a4bde25ebdca4413901e9beab44cf31f",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": []
+  },
+  "seconds": 3.98
+}

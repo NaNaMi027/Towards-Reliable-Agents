@@ -1,0 +1,192 @@
+{
+  "id": "G-001",
+  "document": "H",
+  "question": "What is the effective date of this tariff guide?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "The tariff guide is effective 1 November 2023.",
+    "evidence": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798-6",
+        "doc_id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "text": "Effective 1 November 2023",
+        "location": "PDF 第 1 页",
+        "kind": "text",
+        "risks": [],
+        "page": 1,
+        "bbox": [
+          451.5591125488281,
+          362.0278015136719,
+          604.053955078125,
+          377.3998107910156
+        ],
+        "score": 16.1926
+      }
+    ],
+    "claims": [
+      {
+        "text": "The tariff guide is effective 1 November 2023.",
+        "citations": [
+          {
+            "id": "3eff28e1edac4167b9b708b835298798-6",
+            "quote": "Effective 1 November 2023"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，751 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What is the effective date of this tariff guide? tariff guide effective date",
+        "ms": 687
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，18597 字符",
+        "ms": 703
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1234
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1234
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1234
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 2625
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 3171
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 3171
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v8-qualifier-check",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p1:1",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 1,
+          "region": "整页",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "0e6184f2c5a8bfb287ebeb10de62e0282790967396f6a38978f4ee4c6fdf3ad7",
+          "width": 1684,
+          "height": 1191,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p1:2",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 1,
+          "region": "上半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "79ece3cb0ed1465227a35e59b53c245ce7caa61f830faeb9ee86dfce076fa2e6",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            357.1656005859375
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "3eff28e1edac4167b9b708b835298798:p1:3",
+          "doc_id": "3eff28e1edac4167b9b708b835298798",
+          "page": 1,
+          "region": "下半页（含重叠）",
+          "source_sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+          "image_sha256": "774b44fde4d4e60997910dd3322981a4b098458dcf18947e8bfc58cd7218b832",
+          "width": 1684,
+          "height": 715,
+          "page_rect": [
+            0.0,
+            0.0,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "clip": [
+            0.0,
+            238.11040039062502,
+            841.8900146484375,
+            595.2760009765625
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Effective 1 November 2023",
+          "row_label": "",
+          "column_label": "",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What is the effective date of this tariff guide?",
+    "resolved_question": "What is the effective date of this tariff guide?",
+    "documents": [
+      {
+        "id": "3eff28e1edac4167b9b708b835298798",
+        "name": "20231101-guide.pdf",
+        "sha256": "49e44aae002f5947b7e1103c4c8cd3169348615f0c7328ecf10bd67a7864be57",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      1
+    ]
+  },
+  "seconds": 3.17
+}

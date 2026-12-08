@@ -1,0 +1,27 @@
+{
+  "id": "T-093",
+  "document": "H",
+  "question": "For a mortgage outside the Government Housing Scheme, what is the listed price for an extra confirmation of outstanding balance for a Personal Customer versus an HSBC One customer?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For a mortgage outside the Government Housing Scheme, an extra copy of a confirmation of outstanding balance costs HK$150 for a Personal Customer and is waived for an HSBC One customer.\",\"pages\":[13]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35795,
+    "completion_tokens": 48,
+    "total_tokens": 35843,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 211
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For a mortgage outside the Government Housing Scheme, an extra copy of a confirmation of outstanding balance costs HK$150 for a Personal Customer and is waived for an HSBC One customer.",
+    "pages": [
+      13
+    ]
+  },
+  "seconds": 0.92
+}

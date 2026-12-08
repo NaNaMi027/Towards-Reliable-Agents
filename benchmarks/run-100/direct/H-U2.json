@@ -1,0 +1,27 @@
+{
+  "id": "H-U2",
+  "document": "H",
+  "question": "On what exact future date will HSBC next revise the below-balance fee after this edition?",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"not_found\",\"message\":\"The document does not state any future date on which HSBC will next revise the below-balance fee after this edition. It only says the charges were correct at release but remain subject to change, and gives this edition's effective date of 1 November 2023.\",\"pages\":[2]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35782,
+    "completion_tokens": 68,
+    "total_tokens": 35850,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 198
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The document does not state any future date on which HSBC will next revise the below-balance fee after this edition. It only says the charges were correct at release but remain subject to change, and gives this edition's effective date of 1 November 2023.",
+    "pages": [
+      2
+    ]
+  },
+  "seconds": 1.06
+}

@@ -1,0 +1,27 @@
+{
+  "id": "B-U",
+  "document": "B",
+  "question": "Using only this schedule, what exact annual rental in HK dollars does my specific safe deposit box cost? I have not supplied my branch rental schedule.",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"not_found\", \"message\": \"The fee schedule does not state a specific annual safe deposit box rental amount. It says the annual fee per box and the deposit per box (including 2 keys) are to be determined by referring to the rental schedule provided by the relevant branch. Since you have not supplied your branch rental schedule, the exact annual rental cannot be determined from this document.\", \"pages\": [1]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11127,
+    "completion_tokens": 88,
+    "total_tokens": 11215,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 247
+  },
+  "delivered": {
+    "status": "not_found",
+    "message": "The fee schedule does not state a specific annual safe deposit box rental amount. It says the annual fee per box and the deposit per box (including 2 keys) are to be determined by referring to the rental schedule provided by the relevant branch. Since you have not supplied your branch rental schedule, the exact annual rental cannot be determined from this document.",
+    "pages": [
+      1
+    ]
+  },
+  "seconds": 0.92
+}

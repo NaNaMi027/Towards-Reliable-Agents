@@ -1,0 +1,217 @@
+{
+  "id": "B-04",
+  "document": "B",
+  "question": "What does BEA charge for a balance certificate?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "delivered": {
+    "status": "answer",
+    "message": "BEA charges HK$200 per balance certificate.",
+    "evidence": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d-90",
+        "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "text": "Balance certificate \nHK$200 per certificate",
+        "location": "PDF 第 3 页",
+        "kind": "text",
+        "risks": [
+          "complex_layout"
+        ],
+        "page": 3,
+        "bbox": [
+          93.64800262451172,
+          138.76760864257812,
+          424.1722412109375,
+          150.00682067871094
+        ],
+        "score": 35.3065
+      }
+    ],
+    "claims": [
+      {
+        "text": "BEA charges HK$200 per balance certificate.",
+        "citations": [
+          {
+            "id": "8b80671750174d64ae5342bce8f08f0d-90",
+            "quote": "Balance certificate \nHK$200 per certificate"
+          }
+        ]
+      }
+    ],
+    "trace": [
+      {
+        "stage": "文档选择",
+        "detail": "1 份文档，505 个片段",
+        "ms": 0
+      },
+      {
+        "stage": "问题规划",
+        "detail": "What does BEA charge for a balance certificate? BEA balance certificate fee",
+        "ms": 625
+      },
+      {
+        "stage": "证据选择",
+        "detail": "关键词命中 12 个片段；BM25 检索，候选 36 个片段，19254 字符",
+        "ms": 640
+      },
+      {
+        "stage": "候选回答",
+        "detail": "已获取结构化候选，尚未交付用户",
+        "ms": 1406
+      },
+      {
+        "stage": "引用与解析闸门",
+        "detail": "passed",
+        "ms": 1406
+      },
+      {
+        "stage": "原页视觉核验",
+        "detail": "读取引用页原图，独立识别后与候选数据对照",
+        "ms": 1406
+      },
+      {
+        "stage": "图文核验结果",
+        "detail": "passed：逐条图文对应通过",
+        "ms": 3828
+      },
+      {
+        "stage": "语义复核",
+        "detail": "通过",
+        "ms": 4406
+      },
+      {
+        "stage": "交付",
+        "detail": "answer",
+        "ms": 4406
+      }
+    ],
+    "mode": "live",
+    "policy": "generic-v10-table-notes",
+    "visual_verification": {
+      "status": "passed",
+      "reason": "逐条图文对应通过",
+      "images": [
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:1",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "整页",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "80f42308fc2a523d15f5dc5d8756ec13674398e46b8bb53bcb8546b8b18a1a4c",
+          "width": 1191,
+          "height": 1684,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:2",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "上半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "c3b2f51ba352e40d84515444e833d18d63ab4e21a8614031d2ccf9f2ccc8c6ab",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            505.00799560546875
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:3",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "下半页（含重叠）",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "18d93ea56e3d2991efe12344b3bc6022fddf50a68f9007ca7d225d50415cb80a",
+          "width": 1191,
+          "height": 1011,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            0.0,
+            336.6719970703125,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "coordinate_unit": "PDF points"
+        },
+        {
+          "image_id": "8b80671750174d64ae5342bce8f08f0d:p3:4",
+          "doc_id": "8b80671750174d64ae5342bce8f08f0d",
+          "page": 3,
+          "region": "引用区域 8b80671750174d64ae5342bce8f08f0d-90",
+          "source_sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+          "image_sha256": "30061f55eb75ad8701629dc845e382448bf47829015108cd48d5f47ee9b035a5",
+          "width": 1371,
+          "height": 94,
+          "page_rect": [
+            0.0,
+            0.0,
+            595.4400024414062,
+            841.6799926757812
+          ],
+          "clip": [
+            87.64800262451172,
+            132.76760864257812,
+            430.1722412109375,
+            156.00682067871094
+          ],
+          "coordinate_unit": "PDF points"
+        }
+      ],
+      "observations": [
+        {
+          "citation_id": "v1",
+          "transcription": "Balance certificate | HK$200 per certificate",
+          "row_label": "Balance certificate",
+          "column_label": "Charge per item",
+          "conditions": "",
+          "legible": true,
+          "unambiguous": true,
+          "needs_other_page": false
+        }
+      ]
+    },
+    "diagnostics": [],
+    "question": "What does BEA charge for a balance certificate?",
+    "resolved_question": "What does BEA charge for a balance certificate?",
+    "documents": [
+      {
+        "id": "8b80671750174d64ae5342bce8f08f0d",
+        "name": "bea.pdf",
+        "sha256": "ddb065f42e83eaf7ff27c8b948de37c5d4bdde74f576f5b7bfd5f8efb596d2b2",
+        "parser_version": "generic-v4-horizontal-spans"
+      }
+    ],
+    "pages": [
+      3
+    ]
+  },
+  "seconds": 4.41
+}

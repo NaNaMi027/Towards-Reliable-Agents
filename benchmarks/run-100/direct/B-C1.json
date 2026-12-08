@@ -1,0 +1,27 @@
+{
+  "id": "B-C1",
+  "document": "B",
+  "question": "I need a single quote to send an outward telegraphic transfer, but I have not said which channel or account I use. What is the fee?",
+  "file": "bea.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\": \"clarify\", \"message\": \"The outward telegraphic transfer fee depends on the channel and account type, which you haven't specified. From the document: via branch, SupremeGold account is HK$50 handling fee plus cable charge, while other accounts are HK$200 handling fee plus cable charge; via BEA Online / BEA Mobile it is HK$20 handling fee plus HK$80 cable charge; via BEA Corporate Online it is HK$20 handling fee plus HK$100 cable charge. Please specify your channel (branch, BEA Online/Mobile, or BEA Corporate Online) and account type so I can give the exact fee.\", \"pages\": [11]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 11128,
+    "completion_tokens": 141,
+    "total_tokens": 11269,
+    "prompt_tokens_details": {
+      "cached_tokens": 10880
+    },
+    "prompt_cache_hit_tokens": 10880,
+    "prompt_cache_miss_tokens": 248
+  },
+  "delivered": {
+    "status": "clarify",
+    "message": "The outward telegraphic transfer fee depends on the channel and account type, which you haven't specified. From the document: via branch, SupremeGold account is HK$50 handling fee plus cable charge, while other accounts are HK$200 handling fee plus cable charge; via BEA Online / BEA Mobile it is HK$20 handling fee plus HK$80 cable charge; via BEA Corporate Online it is HK$20 handling fee plus HK$100 cable charge. Please specify your channel (branch, BEA Online/Mobile, or BEA Corporate Online) and account type so I can give the exact fee.",
+    "pages": [
+      11
+    ]
+  },
+  "seconds": 1.28
+}

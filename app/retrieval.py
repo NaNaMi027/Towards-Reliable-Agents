@@ -1,7 +1,11 @@
 # 候选证据选择：短资料提供全文，长资料使用 BM25 关键词检索并补充邻近片段；检索分数不代表可信度。
 import re
 from rank_bm25 import BM25Okapi
+from .footnotes import marked_symbols, note_bodies
 from .policy import CONTEXT_CHARS, MAX_CONTEXT_BLOCKS, RETRIEVAL_K
+
+
+NOTE_START = re.compile(r"^\s*(?:\[\d{1,2}\]|\(\d{1,2}\)|\d{1,2}[.)]?|[*†‡])\s+[^\W\d_]", re.UNICODE)
 
 
 # 提取英文数字词和中文相邻双字，作为查询与文档共用的分词规则。
@@ -51,6 +55,30 @@ def select_context(blocks, query):
             if block['id'] not in seen:
                 ordered.append(block)
                 seen.add(block['id'])
+    # Footnote wording need not contain any query keywords. A numbered note
+    # on a leading PDF page can qualify a row several blocks earlier.
+    pages = list(dict.fromkeys((h['doc_id'], h['page']) for h in hits if h.get('page')))[:3]
+    for doc_id, page in pages:
+        query_words = set(tokens(query))
+        markers = set()
+        for hit in ordered:
+            if hit['doc_id'] == doc_id and hit.get('page') == page:
+                markers.update(marked_symbols(hit['text'], query_words))
+        if markers:
+            for block in blocks:
+                if (block['doc_id'] == doc_id and block.get('page') == page and block.get('kind') == 'text'
+                        and block['id'] not in seen and any(symbol in markers for symbol, _ in note_bodies(block['text']))):
+                    ordered.append(block)
+                    seen.add(block['id'])
+        added = 0
+        for block in blocks:
+            if (block.get('page') == page and block['doc_id'] == doc_id and block['id'] not in seen
+                    and block.get('kind') == 'text' and NOTE_START.match(block['text'])):
+                ordered.append(block)
+                seen.add(block['id'])
+                added += 1
+                if added >= 4:
+                    break
     positions = {b['id']: i for i, b in enumerate(blocks)}
     for hit in hits:
         i = positions[hit['id']]

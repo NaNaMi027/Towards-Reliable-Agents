@@ -1,0 +1,27 @@
+{
+  "id": "T-089",
+  "document": "H",
+  "question": "For an outward RTGS transfer that the bank can execute as RTGS, compare the listed HSBC branch charge for HSBC One with the branch charge for HSBC Premier. Quote only the bank's standard branch fees.",
+  "file": "20231101-guide.pdf",
+  "model": "deepseek-flash",
+  "raw": "{\"status\":\"answer\",\"message\":\"For an outward RTGS payment to another local bank made via HSBC branches, the standard branch charge is HK$180 for HSBC One and HK$160 for HSBC Premier.\",\"pages\":[12]}",
+  "returned_model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 35807,
+    "completion_tokens": 49,
+    "total_tokens": 35856,
+    "prompt_tokens_details": {
+      "cached_tokens": 35584
+    },
+    "prompt_cache_hit_tokens": 35584,
+    "prompt_cache_miss_tokens": 223
+  },
+  "delivered": {
+    "status": "answer",
+    "message": "For an outward RTGS payment to another local bank made via HSBC branches, the standard branch charge is HK$180 for HSBC One and HK$160 for HSBC Premier.",
+    "pages": [
+      12
+    ]
+  },
+  "seconds": 0.75
+}
